@@ -3297,6 +3297,9 @@ hash = "314ba32c128268e05722d5e0dd7d5a6b71b1fe55fb6eeb23730126222e891565"
 file = "kubejs/server_scripts/tags/tooltip_assignments.js"
 hash = "2a61f98609eaa670d881da51130d20b54b2755ca6d2753564cb966f63ff1f954"
 
+[[files]]
+file = "kubejs/startup_scripts/dragon_egg.js"
+hash = "e83eec0cc026fcc83a28ddbfbd36fd8768e8e4119f2904b7612e0d6b8dfc98d3"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
