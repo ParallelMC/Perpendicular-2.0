@@ -793,6 +793,10 @@ file = "kubejs/data/architects_palette/separated_leaves/twisted.json"
 hash = "ab03a904f0edda23b265616b21b1c427cd31ae4377313223b694111bdd7c13a9"
 
 [[files]]
+file = "kubejs/data/astralsorcery/enchantment/scorching_heat.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "kubejs/data/astralsorcery/kubejs/recipe_components.json"
 hash = "954d5a049dddb0f625662177ed7a36f1212d6010e964bcacda18eb693a65c062"
 
@@ -831,6 +835,10 @@ hash = "3b5c9416d9969dd8d616cb9d2e465423e55a765e9880fcef28fe620a5d6010c0"
 [[files]]
 file = "kubejs/data/astralsorcery/kubejs/recipe_schema/lumen_generation.json"
 hash = "ed215b56aff008dfb8fc7a891e99e6d78086337c6b3d6d79af81025cdc7113ad"
+
+[[files]]
+file = "kubejs/data/astralsorcery/loot_modifiers/smelt_loot.json"
+hash = "1d47e4f1b6ea8cc272925f661a466342de313363ee9912635b3c24c0df160ed7"
 
 [[files]]
 file = "kubejs/data/betterarcheology/kubejs/recipe_schema/identifying.json"
@@ -1263,6 +1271,18 @@ hash = "aadbee4658a7dd186c4aa9cfd3822baacaf8d6adaa23cb8ee280c23e0ddc5161"
 [[files]]
 file = "kubejs/data/ghosts/separated_leaves/haunted.json"
 hash = "f82fdd03b03a0fcb5cc131809f6608c4d5baab28777e8230273c04e0a0f503ea"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/enchantment/coin_magnet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/enchantment/money_mending.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/enchantment/money_mending_chocolate.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "kubejs/data/lilis_pottery/kubejs/recipe_schema/firing.json"
