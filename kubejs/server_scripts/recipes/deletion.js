@@ -50,20 +50,6 @@ const itemsToRemove = [
     'enderio:powered_spawner',
     'enderio:broken_spawner', // Broken spawner drops disabled in the config
 
-    // Teleportation items
-    'astralsorcery:celestial_gateway',
-    'dimdoors:rift_signature',
-    'dimdoors:stabilized_rift_signature',
-    'dimdoors:fuzzy_fireball',
-
-    /* Turns out removing the teleposer recipe breaks the guidebook.
-    'neovitae:teleposer',
-    'neovitae:teleposer_focus',
-    'neovitae:sigil_teleposition',
-    'neovitae:enhanced_teleposer_focus',
-    'neovitae:reinforced_teleposer_focus',
-    */
-
     // Backpack upgrades (incentivize using drawers for storage instead)
     'sophisticatedbackpacks:stack_upgrade_omega_tier',
     'sophisticatedbackpacks:inception_upgrade',
@@ -75,6 +61,10 @@ const itemsToRemove = [
     'productivelib:upgrade_productivity_4',
     'productivelib:upgrade_block',
 
+    // Cap wallets at Netherite
+    'lightmanscurrency:wallet_nether_star',
+    'lightmanscurrency:wallet_ender_dragon',
+
     // Plushies are reserved for Bountiful rewards
     'plushie_buddies:fabric',
     'plushie_buddies:sewing_needle',
@@ -83,6 +73,8 @@ const itemsToRemove = [
 ]
 
 ServerEvents.recipes((event) => {
+    // Include custom wallet upgrades whose result is resolved at craft time.
+    event.remove({ id: /^lightmanscurrency:wallet\/.*wallet_nether_star$/ })
     event.remove({ input: itemsToRemove });
     event.remove({ output: itemsToRemove });
 });
@@ -121,9 +113,12 @@ ServerEvents.tags('item', event => {
     //event.add("c:hidden_from_recipe_viewers", itemsToRemove);
 })
 
-
 // Remove items from loot tables
 if (Platform.isLoaded("lootjs")) {
+    LootJS.modifiers(event => {
+        event.removeGlobalModifiers('lightmanscurrency:additions/ender_dragon_wallet_in_end_cities')
+        event.removeGlobalModifiers('lightmanscurrency:additions/netherite_wallet_in_bastions')
+    })
     LootJS.lootTables(event => {
         const tables = event.modifyLootTables(/.*/)
         itemsToRemove.forEach(id => tables.removeItem(id))

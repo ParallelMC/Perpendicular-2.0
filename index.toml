@@ -126,7 +126,7 @@ hash = "801f639e552c1acbb2444fb19ff8501237b64af859cda89376f6712e8d8390b7"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "c133ff594ff2b8512803d389bf39af8da9a734bec32a16c3b3734b4bd6b7afc6"
+hash = "15f235ee618866741a94a15fe10444b79ccbae0cd5b9f178a25671abb42461e5"
 
 [[files]]
 file = "config/darkerdepths-common.toml"
@@ -287,6 +287,18 @@ hash = "06d7599f7e1cd4295752680089bbb0cd1878f6984b00bdd82156f5893f7db6c0"
 [[files]]
 file = "config/jaopca/modules/storage_blocks.toml"
 hash = "a199f053742eb8871529fbbb7eaab27001a76db7bb840403fd51808ed220263a"
+
+[[files]]
+file = "config/lightmanscurrency-common.txt"
+hash = "1b01bd1b4a2bd1063baaa45842671e74947b4449ee8062cb890c6f4b259b896b"
+
+[[files]]
+file = "config/lightmanscurrency-server.txt"
+hash = "40b8b622b41345cc54396e334e4f5b9aebeaa72a6a4872ca34806a96d1db6c85"
+
+[[files]]
+file = "config/lightmanscurrency/SeasonalEvents.json"
+hash = "2e7e38eda411b2471241917e4db6a48dd10383e5916bba37659bbf07df086d06"
 
 [[files]]
 file = "config/lmft.json"
@@ -3214,7 +3226,7 @@ hash = "7e1baa72c83f252eb23da32e5a674c1555b878ddc7dd1f4316b060afd1349655"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
-hash = "a2d2dd3b4d61d4ebca937ed3ffb9e98ecc6b1ae9adbb863662a873032de10ff0"
+hash = "c571875a8ea09e5d0db027e7d42c3d39aa63cdb0080bb5c0165cdd985cefa884"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/disk_coloring.js"
@@ -3274,7 +3286,7 @@ hash = "62aa95ab64e37c7902c92ac914d7702328e63e003033047d02294867df499016"
 
 [[files]]
 file = "kubejs/server_scripts/tags/curios.js"
-hash = "24336dacc668595a62ebcfe39eb617e349914b4b1a1f25c1fcd93ddce5d69388"
+hash = "49b5f2d57e6773891f6566e4f11fc13079d86562ea939fffedada2b08f14a247"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"
@@ -4631,6 +4643,11 @@ hash = "e235d461621514323d7bac5db8b30dec1188581ee570f378bdc699f424471289"
 metafile = true
 
 [[files]]
+file = "mods/lc-tech.pw.toml"
+hash = "29d5b049a27240bfbd1b98dd4436aeecd60e832f845de2b3e3a98113d720501a"
+metafile = true
+
+[[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "76806236c79f5437953100c618c15aaba2c4e349e29d83113286bb808c687683"
 metafile = true
@@ -4648,6 +4665,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "f7925cdfd85ec09fc2bd47d8329950cc571ee038c6a68238305f161dc36cff90"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "97291195318f55fa24d48f5a4a64b52f7ca55efab09cb6fa240b7a9b29259042"
 metafile = true
 
 [[files]]
@@ -5321,11 +5343,6 @@ hash = "746a0e1ae29d1109c27f80308e696118837541502b3b58bee8dc8697d01c916e"
 metafile = true
 
 [[files]]
-file = "mods/spuds-shops.pw.toml"
-hash = "5da381322f532c6454a5efcb36834aa1ac6cd1c79a2096cabf27843becbb1c4e"
-metafile = true
-
-[[files]]
 file = "mods/starcatcher.pw.toml"
 hash = "6629c4a15204274d1e660931e35d93837f75ec7357253afac4d0d8b4df489843"
 metafile = true
@@ -5572,6 +5589,10 @@ hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
 [[files]]
 file = "resourcepacks/Perpendicular Language Overrides/assets/curios/lang/en_us.json"
 hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
+
+[[files]]
+file = "resourcepacks/Perpendicular Language Overrides/assets/lightmanscurrency/lang/en_us.json"
+hash = "6cef4973d3aff8228b8dbef4d1ddf5d914a6823e86d9a3e58d5b283b5944a12b"
 
 [[files]]
 file = "resourcepacks/Perpendicular Language Overrides/assets/productivebees/lang/en_us.json"

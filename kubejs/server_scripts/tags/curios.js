@@ -12,7 +12,8 @@ ServerEvents.tags('item', event => {
         'merequester:wireless_requester_terminal',
         /ae2wtlib:wireless.*terminal/,
         'extendedae:wireless_ex_pat',
-        'advanced_ae:wireless_quantum_crafter_terminal'
+        'advanced_ae:wireless_quantum_crafter_terminal',
+        'lightmanscurrency:portable_atm'
     ]
     wirelessTerminals.forEach((entry) => {
         event.remove('curios:curio', entry)
