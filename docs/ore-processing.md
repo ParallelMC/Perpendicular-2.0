@@ -100,7 +100,7 @@ The custom Cinderhearth recipes require the late-game pure-resource advancement.
 
 ## Nonmetal gem and mineral routes
 
-**Lines (14):** diamond, emerald, coal, quartz, ruby, spinel, turquoise, Tropicraft azurite, eudialyte, zircon, Aether zanite, ambrosium, lapis, and redstone. Amber has a direct-output route described below. Uranium, Spectrum's native gemstones, and other unlisted materials are not part of this custom concentrate family.
+**Lines (14):** diamond, emerald, coal, quartz, ruby, spinel, turquoise, Tropicraft azurite, eudialyte, zircon, Aether zanite, ambrosium, lapis, and redstone. Ruby includes Crossroads Ruby Ore, Nether Ruby Ore, Molten Ruby Ore and Jaden's Nether Expansion Soul Ruby Ore; Rubinated Blackstone remains excluded. Amber has a direct-output route described below. Uranium, Spectrum's native gemstones, and other unlisted materials are not part of this custom concentrate family.
 
 ### Amber (direct output)
 

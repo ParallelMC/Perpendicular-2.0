@@ -3171,7 +3171,7 @@ hash = "68119d6320998aa0c65c2fb206781f615a2101ffbb3ac955e45329a03d8c5d22"
 
 [[files]]
 file = "kubejs/server_scripts/ore_processing/gems.js"
-hash = "4bd635e04b78a05030b1a471a51ff26bc7693a99ef27999242d44d1c26a515d3"
+hash = "1d3c9d1debea65c0eea41751c8417849394b551363fe54ce3e02ae3e73c53da3"
 
 [[files]]
 file = "kubejs/server_scripts/ore_processing/metals.js"

@@ -1,6 +1,6 @@
 // priority: 5
 // Keep inputs narrower than unification tags. In particular, c:ores/ruby
-// includes rubinated blackstone and ores that drop molten ruby nuggets.
+// includes rubinated blackstone, which is not a full ruby ore.
 const perpGemLines = {
     diamond: {out: 'minecraft:diamond', rough: 'diamond', batch: 3},
     emerald: {out: 'minecraft:emerald', rough: 'emerald', batch: 3},
@@ -9,7 +9,8 @@ const perpGemLines = {
     coal: {out: 'minecraft:coal'},
     quartz: {out: 'minecraft:quartz', ores: ['minecraft:nether_quartz_ore',
         'netherdescent:blue_nether_quartz_ore', 'thaumaturge:ore_quartz', 'thaumaturge:deepslate_ore_quartz']},
-    ruby: {out: 'rubinated_nether:ruby', ores: ['crossroads:ore_ruby', 'rubinated_nether:nether_ruby_ore']},
+    ruby: {out: 'rubinated_nether:ruby', ores: ['crossroads:ore_ruby', 'rubinated_nether:nether_ruby_ore',
+        'netherexp:soul_ruby_ore', 'rubinated_nether:molten_ruby_ore']},
     spinel: {out: 'caverns_and_chasms:spinel', ores: ['caverns_and_chasms:spinel_ore', 'caverns_and_chasms:deepslate_spinel_ore']},
     turquoise: {out: 'caverns_and_chasms:turquoise', ores: ['caverns_and_chasms:turquoise_ore', 'caverns_and_chasms:deepslate_turquoise_ore']},
     azurite: {out: 'tropicraft:azurite_gem', ores: ['tropicraft:azurite_ore']},
