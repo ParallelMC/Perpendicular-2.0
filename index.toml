@@ -632,6 +632,9 @@ hash = "fdec607a305f4bde8d9823aa3c7ececc15836c614bcab7dfb48dc15317665040"
 file = "kubejs/client_scripts/emi_cleanup.js"
 hash = "5ec6c892d082b00e1bba6b9b9ebb142306a746638476881405d91718e972b87a"
 
+[[files]]
+file = "kubejs/client_scripts/emi_flight_potions.js"
+hash = "288878484b5df1dec9bf9c5cc5369c0a3ce9cc10695316b8e6ef1c1a57516eb6"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
@@ -1576,6 +1579,10 @@ hash = "7843ce92d2e476cb3f539f77efacd9cd940e797974eacc116ad8cd865c81604a"
 [[files]]
 file = "kubejs/data/neovitae/kubejs/recipe_schema/sentient_downgrade.json"
 hash = "542fbfca99fe736c8c04faab66c4a0d34326a3bc190110e54fd69f7a6677c1db"
+
+[[files]]
+file = "kubejs/data/neovitae/modonomicon/books/guide/entries/tabula_vitae/flask_flight.json"
+hash = "d5eb24f327051645319a1b07c047bb28f0d79dbd56f1c8addab44b668dd58561"
 
 [[files]]
 file = "kubejs/data/netherdescent/separated_leaves/arisian.json"
@@ -3199,6 +3206,8 @@ hash = "c31ab508474ba68a39dee716fb136ea201af2f92a44884af177c2f33efdd0878"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/cross_mod.js"
+hash = "66b4241b7e16a6de1a545e67b3ce7da90b6d3b6adf938b41153f8be97475ed4e"
+
 [[files]]
 file = "kubejs/server_scripts/recipes/custom_items.js"
 hash = "7e1baa72c83f252eb23da32e5a674c1555b878ddc7dd1f4316b060afd1349655"
@@ -3318,6 +3327,10 @@ hash = "940190e34bb5195f5c4ef6f0c34ca56c48878b367ec6caa5a99ae068d596f90a"
 [[files]]
 file = "kubejs/startup_scripts/items/aetherium_alloy.js"
 hash = "2b553358c775ed0ff121c48b68b289beb608ebce8cd835f5288381c975ca9a04"
+
+[[files]]
+file = "kubejs/startup_scripts/items/flight_flask.js"
+hash = "3af9de0734433b286b43b9d5937b80ca8e02f6082ae616322fe2460354c88bcd"
 
 [[files]]
 file = "kubejs/startup_scripts/items/for_all_essence.js"

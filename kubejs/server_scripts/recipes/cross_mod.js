@@ -47,6 +47,112 @@ ServerEvents.recipes(event => {
     event.replaceInput({id: 'immersive_aircraft:gyroscope'}, 'minecraft:compass', 'simulated:gyroscopic_mechanism');
 
     // -----------------
+    // Gate flight items behind Aetherium Alloy
+    // -----------------
+
+    // Flight/gliding methods not included:
+    // Immersive Aircraft
+    // Mounts: Aether moas, phyg, flying cow; Better Horses glidewing harness
+    // Aether valkyrie armor (very short duration)
+    // Crossroads whirligig (vertical ascent only)
+    // Localized flight/gliding methods (e.g., Soaring Skies ritual, table of elevation)
+    // Levitation effect-applying items (e.g., Staff of Levity)
+
+    // Neo Vitae flight flask
+    // Keep the guidebook's original recipe ID. Combinations retain this duration.
+    const flightRecipeId = 'neovitae:flask/suspended_to_flight'
+    event.remove({id: flightRecipeId})
+    event.recipes.neovitae.flask_effect_transform(
+        [{effect: 'neovitae:flight', duration: 1200}],
+        ['neovitae:combinational_catalyst'],
+        ['neovitae:suspended', 'minecraft:levitation'],
+        1000, 200, 1
+    ).id(flightRecipeId)
+    const flightUpgrades = [
+        'length_flight',
+        'length_average_flight',
+        'potency_flight',
+        'potency_average_flight'
+    ]
+    flightUpgrades.forEach(id => event.remove({id: `neovitae:flask/${id}`}))
+
+
+    // Elytra variants: Crossroads propelled wingpack, Oritech boosted elytra
+    // Nerfed by Elytra Tuning mod
+
+    // Oritech jetpacks
+    // Less powerful than the flight augment but also less expensive
+
+    // Oritech flight augment
+    // This is the crafting gate; the research is gated separately behind 2 ∀ Essence
+    // This is the most expensive flight item because it is permanent once applied
+
+    // Quantum armor flight card
+    // The quantum armor is gated separately behind ∀ Essence
+
+    // Neo Vitae tome of unbounded flight
+
+    // -----------------
+    // Gate teleportation items behind Stabilized Rift
+    // -----------------
+    
+    // Teleportation items not included:
+    // Time rewinding items (Crossroads time rewinder, Rewind effect)
+    // Crossroads stargate (used as a base item for the Rift; allowing it earlier because it's more complicated to use than the other options)
+    // Short-range teleportation (e.g., staff of traveling, traversal wand)
+    // Ender pearls (stasis chambers still possible)
+
+    // Dimensional Doors
+    // Oak door is the exception, since it doesn't create a pocket dimension
+
+    // AE2 spatial storage
+
+    // Spectrum ender splice
+    // A high price to pay for a consumable item, but it can be used anywhere so it's very powerful
+    // By the time you can craft this, you'll also be able to make it last longer with Unbreaking and work cross-dimensionally with Resonance
+    
+    // Astral sorcery gateways
+    // Make 2 of them so they can connect
+
+    // Neo Vitae teleposer
+    // Make 2 of them so they can connect
+
+    // Teleposer
+    // Make 2 of them so they can connect
+
+    // Oritech teleport augment
+    // This is the crafting gate; the research is gated separately
+
+    // -----------------
+    // Gate general endgame items behind ∀ Essence
+    // -----------------
+
+    // Quantum Armor
+    // Even un-upgraded, quantum armor has more armor toughness than any other gear in the pack
+    // Also makes for a good endgame goal
+
+    // Tome of Deus Sanguinis
+    // Grants up to 90% damage reduction when fully upgraded
+
+    // Oritech research
+    // The augments are permanent and very powerful. Fully unlocking the research will be the most expensive thing in the modpack for a reason
+    // We won't require essence for researching every augment, just those that gate the most powerful ones
+
+    // Flash Steps (large speed boost)
+    // Hyper Mining Speed
+    // Reactive Plating (+6 armor)
+    // Luck (boosts all loot tables)
+    // Portal (return to the enhancement table anytime)
+    // Weapon Reach
+
+    // -----------------
+    // Miscellaneous Oritech augments
+    // -----------------
+
+    // Since the augments make Oritech super powerful, we will require items from other mods even before we hit the endgame gates
+
+
+    // -----------------
     // Shared ingredients for specific functions
     // -----------------
 
@@ -101,10 +207,6 @@ ServerEvents.recipes(event => {
     // Memory essence from other XP fluids
     event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 100), Fluid.of('sophisticatedcore:xp_still', 100)).id(`perpendicular:mixing/memory_essence_from_sophisticatedcore`)
     event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 100), Fluid.of('neovitae:liquified_experience_source', 100)).id(`perpendicular:mixing/memory_essence_from_neovitae`)
-    
-    // Convert Fauna and Orchestra penguin feathers to Friends and Foes
-    event.shapeless('friendsandfoes:penguin_feather', 'faunaandorchestra:penguin_feather').id('perpendicular:crafting/penguin_feather_conversion_1');
-    event.shapeless('faunaandorchestra:penguin_feather', 'friendsandfoes:penguin_feather').id('perpendicular:crafting/penguin_feather_conversion_2');
 
     // Convert TFMG asphalt to Dreams & Desires asphalt.
     event.shapeless('dndesires:asphalt', 'tfmg:asphalt').id('perpendicular:crafting/asphalt_conversion');
@@ -151,8 +253,19 @@ ServerEvents.recipes(event => {
     // Since Naturalist snails are gone, rework shellstone to use seashells
     event.replaceInput({ id: 'naturalist:shellstone' }, 'naturalist:snail_shell', '#perpendicular:seashells');
 
+
     // -----------------
-    // Make items more useful
+    // Make modded gems more useful
+    // -----------------
+
+
+    // -----------------
+    // Make modded ores more useful
+    // -----------------
+
+
+    // -----------------
+    // Make miscellaneous items more useful
     // -----------------
 
     // Fur
@@ -164,10 +277,21 @@ ServerEvents.recipes(event => {
     // Bandages
     event.replaceInput({id: 'icys-better-horses:horse_medkit_gear'}, '#minecraft:wool', '#perpendicular:healing_bandages')
 
-    // Ruby laser
-    event.shapeless('simulated:optical_sensor', ['create:brass_casing', 'rubinated_nether:ruby_laser']).id('perpendicular:crafting/optical_sensor');
+    // Ruby laser (removed in Rubinated Nether update)
+    // event.shapeless('simulated:optical_sensor', ['create:brass_casing', 'rubinated_nether:ruby_laser']).id('perpendicular:crafting/optical_sensor');
 
     // Shell horn recipe for Captain Cornelia re-summoning
     event.shapeless('aquamirae:shell_horn', ['create_aquatic_ambitions:spiky_shell', 'takesapillage:ravager_horn', 'upgrade_aquatic:thrasher_tooth']).id('perpendicular:crafting/shell_horn');
 
+    // Eye blocks
+    event.remove({ id: 'neovitae:dungeon/dungeon_eye' });
+    event.shapeless('neovitae:dungeon_eye', ['neovitae:dungeon_stone', 'minecraft:glowstone', 'netherman:eye_block']).id('perpendicular:crafting/dungeon_eye');
+    event.remove({ id: 'neovitae:dungeon/dungeon_eye_c' });
+    event.shapeless('neovitae:dungeon_eye_c', ['neovitae:dungeon_stone_c', 'minecraft:glowstone', 'netherman:eye_block']).id('perpendicular:crafting/dungeon_eye_c');
+    event.remove({ id: 'neovitae:dungeon/dungeon_eye_d' });
+    event.shapeless('neovitae:dungeon_eye_d', ['neovitae:dungeon_stone_d', 'minecraft:glowstone', 'netherman:eye_block']).id('perpendicular:crafting/dungeon_eye_d');
+    event.remove({ id: 'neovitae:dungeon/dungeon_eye_st' });
+    event.shapeless('neovitae:dungeon_eye_st', ['neovitae:dungeon_stone_st', 'minecraft:glowstone', 'netherman:eye_block']).id('perpendicular:crafting/dungeon_eye_st');
+    event.remove({ id: 'neovitae:dungeon/dungeon_eye_v' });
+    event.shapeless('neovitae:dungeon_eye_v', ['neovitae:dungeon_stone_v', 'minecraft:glowstone', 'netherman:eye_block']).id('perpendicular:crafting/dungeon_eye_v');
 });
