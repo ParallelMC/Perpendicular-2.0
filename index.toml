@@ -3269,6 +3269,10 @@ file = "kubejs/server_scripts/recipes/unify_items.js"
 hash = "70c3a99b79272b40acaa230882e699d6a010fd6d8fa896a36b5054ea4f1fbab5"
 
 [[files]]
+file = "kubejs/server_scripts/riftcoin_daily.js"
+hash = "1b790897c34932b876cc8408fa677b8f42722a0c1280ec7f09deba2268d27d18"
+
+[[files]]
 file = "kubejs/server_scripts/starter_items.js"
 hash = "6e89a31fd8b4f73801d2e46956b3ceeabf2a741c71acc83a1910a0092038b451"
 
