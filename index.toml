@@ -3326,7 +3326,7 @@ hash = "8a830efda7e4e87f8581fee4be362715c060c21e5a08cc92f2b8854e1d422ef6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "809a09f90a718d74f986da130950c879b62532c2012280df9792d9b5b9f5ec74"
+hash = "bdf0b3636188134db9436e771b5258d42389596d9d987abe81d5f74b358b4fb0"
 
 [[files]]
 file = "kubejs/server_scripts/tags/magnetic_blocks.js"
