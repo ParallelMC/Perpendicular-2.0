@@ -601,6 +601,10 @@ file = "kubejs/assets/jaopca/models/item/metallic/washed_ores.json"
 hash = "96bc96bfdfe530e077153d11efafaaccc9fce94ea8742cb77beb637beeded46b"
 
 [[files]]
+file = "kubejs/assets/minecraft/atlases/blocks.json"
+hash = "29fa97525f49e8150f95be46d7adcc15577696ac9ee30e026deab112e2ff2fb1"
+
+[[files]]
 file = "kubejs/assets/moresnifferflowers/lang/en_us.json"
 hash = "320c59fc81befb2c2841b7e6e12854ec6ee2290eed187744eadb3e78036e06f1"
 
@@ -3195,7 +3199,9 @@ hash = "c31ab508474ba68a39dee716fb136ea201af2f92a44884af177c2f33efdd0878"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/cross_mod.js"
-hash = "f8207b639d6feb4da43a24d9bb4263511d9ab879eb0f64b5060e7c96ad06b029"
+[[files]]
+file = "kubejs/server_scripts/recipes/custom_items.js"
+hash = "7e1baa72c83f252eb23da32e5a674c1555b878ddc7dd1f4316b060afd1349655"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
@@ -3310,8 +3316,12 @@ file = "kubejs/startup_scripts/items/aether_concentrates.js"
 hash = "940190e34bb5195f5c4ef6f0c34ca56c48878b367ec6caa5a99ae068d596f90a"
 
 [[files]]
-file = "kubejs/startup_scripts/eccentric_tome.js"
-hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
+file = "kubejs/startup_scripts/items/aetherium_alloy.js"
+hash = "2b553358c775ed0ff121c48b68b289beb608ebce8cd835f5288381c975ca9a04"
+
+[[files]]
+file = "kubejs/startup_scripts/items/for_all_essence.js"
+hash = "83e6b466402ea0001802d7feb607c87f5095b3d5aa00cedab53341db2f5c0260"
 
 [[files]]
 file = "kubejs/startup_scripts/items/gliding_potion.js"
@@ -3324,6 +3334,10 @@ hash = "9cbc065d843cd0b81cb61364436a3ded95eff7aeb7090009d12040b6dd094058"
 [[files]]
 file = "kubejs/startup_scripts/items/rewind_potion.js"
 hash = "6fe5d58ca431a11969fbec5f03771af42d36364de9be5c38714f97d6d9995739"
+
+[[files]]
+file = "kubejs/startup_scripts/items/stabilized_rift.js"
+hash = "d6652b7457c767016a9a3c63412ef3457c8c93dc8c11c3e542b0bd7785c104fc"
 
 [[files]]
 file = "kubejs/startup_scripts/villager_trades.js"
