@@ -1,6 +1,13 @@
 global.ECCENTRIC_TOME_DATA = {
     "eccentrictome:tome_data": {
         "books": {
+            "adorablehamsterpets": [{
+                "components": {
+                    "patchouli:book": "adorablehamsterpets:hamster_tips_guide_book"
+                },
+                "count": 1,
+                "id": "adorablehamsterpets:hamster_guide_book"
+            }],
             "advancedperipherals": [{
                 "components": {
                     "patchouli:book": "advancedperipherals:manual"

@@ -1,0 +1,13 @@
+name = "Adorable Hamster Pets"
+filename = "adorablehamsterpets-3.7.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "852abb4e937e1b257815b7338a0feecdc8608fbb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10784643
+project-id = 1306061

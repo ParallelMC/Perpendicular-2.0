@@ -142,7 +142,7 @@ hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
-hash = "b1a0c3d3ff0b47cf2dfd75d14726eedcb9ce4ff51b35999f6f6a1952e187b2eb"
+hash = "998863321d65f6ab53ec60a58b3e354f228fd789c29db43f00f4e0c6144ee71d"
 
 [[files]]
 file = "config/elytra-trims.json"
@@ -3295,11 +3295,12 @@ hash = "314ba32c128268e05722d5e0dd7d5a6b71b1fe55fb6eeb23730126222e891565"
 
 [[files]]
 file = "kubejs/server_scripts/tags/tooltip_assignments.js"
-hash = "6bda6ef086375743c30403f73df7f4fad70f1922515df527cbc6b3265d21be7d"
+hash = "2a61f98609eaa670d881da51130d20b54b2755ca6d2753564cb966f63ff1f954"
+
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
-hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
+hash = "896c30158d15f43d3f4708ed63c2ca9634ab460b863eeed46b68f6651be4402e"
 
 [[files]]
 file = "kubejs/startup_scripts/items/aether_concentrates.js"
@@ -3338,6 +3339,11 @@ metafile = true
 [[files]]
 file = "mods/accessories.pw.toml"
 hash = "ee096237cb56c7923b21340657cf9e041230875c837ff5ce02bf8e747dcccd7c"
+metafile = true
+
+[[files]]
+file = "mods/adorable-hamster-pets.pw.toml"
+hash = "445d7262924f19c6d30f04aa4188e5156837825b4061a0d8565d3104b3596050"
 metafile = true
 
 [[files]]
