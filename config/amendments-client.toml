@@ -1,6 +1,5 @@
 [general]
 	tooltip_hints = true
-	custom_configured_screen = true
 	#Makes dynamically generated assets depend on texture packs too and not just vanilla files
 	texture_pack_support = false
 	#Allowed Values: ALWAYS, CACHED, CACHED_ZIPPED, NEVER
@@ -13,7 +12,7 @@
 	# Default: 1.2
 	# Range: 0.0 ~ 5.0
 	text_color_multiplier = 1.2
-	#A list of sign blocks that will NOT be affected by the pixel consistent sign setting. Use full registry names separated by commas
+	#A list of sign blocks that will NOT be affected by the pixel consistent sign setting
 	sign_blacklist = []
 
 [projectiles]
@@ -29,8 +28,10 @@
 	dragon_fireball_trail = true
 	#Makes 3D charges tumble in the air when moving
 	charges_tumble = true
-	#Makes 3D snowballs and slimeballs (supp compat) tumble in the air when moving
+	#Makes 3D snowballs, slimeballs (supp compat) and mud balls (environmental compat) tumble in the air when moving
 	projectiles_tumble = true
+	#Makes snowballs leave a trail of snowflakes and spawn more of them on hit
+	extra_particles = true
 
 	[projectiles.dragon_fireball]
 		#Makes dragon's breath particles emissive to better match new visuals
@@ -81,8 +82,6 @@
 [lantern]
 	#Makes wall lantern use a simple block model instead of the animated tile entity renderer. This will make them render much faster but will also remove the animationNote that this option only affect lanterns close by as the one far away render as fast by default
 	fast_lanterns = false
-	#Renders the swaying wall lantern through the item renderer so its shading comes from the model's normals instead of the block model's baked per-face shading. This makes the lantern shade correctly no matter which wall it faces, at the cost of losing block ambient occlusion. Only affects the animated (close-up) renderer
-	entity_shading = true
 	#Size lanterns when held in hand
 	# Default: 0.625
 	# Range: 0.0 ~ 2.0
@@ -111,6 +110,17 @@
 	#Makes jukebox disc spin while playing
 	disc_spin = true
 
+	[jukebox.disc_spin_pivot]
+		# Default: 8.0
+		# Range: 0.0 ~ 16.0
+		x = 8.0
+		# Default: 15.25
+		# Range: 0.0 ~ 16.0
+		y = 15.25
+		# Default: 8.0
+		# Range: 0.0 ~ 16.0
+		z = 8.0
+
 [misc]
 	#Gives a special animation to torches when held in hand
 	torch_item_holding = true
@@ -122,11 +132,36 @@
 	torch_item_flame = false
 	#Gives a special animation to supplementaries candle holders when held in hand
 	candle_holder_item_holding = true
-	#Size lanterns when held in hand
-	# Default: 0.625
-	# Range: 0.0 ~ 2.0
-	handle_holder_item_size = 0.625
 	#Makes Torch and Lantern holding animation be fixed, not changing with player facing
 	fixed_holding_animations = false
 	#Prevents campfire smoke from rendering if there is a solid block above it
 	campfire_smoke_through_blocks = false
+	#Gives the villager trade buttons the same look loom and stonecutter buttons have
+	villager_trade_buttons = true
+	#Size of candle holders when held in hand
+	# Default: 0.625
+	# Range: 0.0 ~ 2.0
+	candle_holder_item_size = 0.625
+	#Shuts up the experimental settings warning screen
+	disable_experimental_warning = true
+
+	[misc.treading_water_swim]
+		#Players and humanoid mobs move their arms and legs like swimming when upright in water
+		enabled = true
+		#Spread legs a bit sideways while swimming upright
+		leg_splay = false
+
+[hotbar]
+	#Raises the hotbar by 2 pixels. could have issues with mods that add hotbar stuff
+	raise_bar = false
+
+	[hotbar.slot_animation]
+		#Makes the selected hotbar slot slide to its new position. Higher is faster, 0 for vanilla behavior
+		# Default: 2.5
+		# Range: 0.0 ~ 5.0
+		speed = 2.5
+		#If the hotbar slot animation wraps around the edges
+		wrap = true
+		#Draws the sliding selection in front of or behind the items. AUTO puts it behind when the selection texture has a background
+		#Allowed Values: AUTO, FOREGROUND, BACKGROUND
+		layer = "AUTO"
