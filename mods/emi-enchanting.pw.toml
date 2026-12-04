@@ -1,0 +1,12 @@
+name = "EMI Enchanting"
+side = "client"
+filename = "emi_enchanting-0.1.2+1.21+neoforge.jar"
+
+[update.curseforge]
+file-id = 5733125
+project-id = 936713
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "02ad74769ffcec259fd9bb14a1760593f6182b5c"

@@ -1,0 +1,12 @@
+name = "Better Third Person"
+side = "client"
+filename = "BetterThirdPerson-neoforge-1.9.0.jar"
+
+[update.curseforge]
+file-id = 5833474
+project-id = 435044
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "e91af996b413bb498e276bf410d0deff52a34a74"
