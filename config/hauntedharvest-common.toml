@@ -65,8 +65,6 @@
 [general]
 	#Enable Creative Tab
 	creative_tab = true
-	#Enables custom Configured config screen
-	custom_configured_screen = true
 
 [features]
 	corn = true
