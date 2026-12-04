@@ -1,13 +1,13 @@
 name = "Shield Expansion"
-filename = "shieldexp-neoforge-1.21.1-1.4.1.jar"
+filename = "shieldexp-neoforge-1.21.1-1.4.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2b67d77f60e51cc811cee903972c14d6ad3b2f74"
+hash = "2c61e2f207b3ecd41767bc8f6296d9f9c43796eb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8054624
+file-id = 8884525
 project-id = 583318

@@ -1,13 +1,13 @@
 name = "Hats Renewed"
-filename = "HatsRenewed-21.1.1-mc1.21.1-neoforge.jar"
+filename = "HatsRenewed-21.1.3-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "97ff359e8528c545db7305cfdffd0090a9a771df"
+hash = "a04e14931f77bc1d9dd7fe852c8fb193fb01483a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8422518
+file-id = 9413165
 project-id = 1526345

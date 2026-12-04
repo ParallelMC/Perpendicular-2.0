@@ -1,13 +1,13 @@
 name = "Dap ur Homies"
-filename = "DAP ur Homie (bully ur homie).jar"
+filename = "dap-ur-homie-1.21.1-neoforge-3.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b7defafb25dfb49092081aebc22ac7a39f98cb98"
+hash = "b59118fe160c66ae147b68eac447e073d556c9ce"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8062696
+file-id = 9480989
 project-id = 1423094

@@ -1,13 +1,13 @@
 name = "Create Propulsion: Simulated"
-filename = "createpropulsion-1.1.5.jar"
+filename = "createpropulsion-2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "928e9428ee92d07426c296b04a7fffb1e737e290"
+hash = "102e89bb34be37f7e856d8f27903bcb67d08dc8e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8496246
+file-id = 9949658
 project-id = 1522736

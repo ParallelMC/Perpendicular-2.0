@@ -1,13 +1,13 @@
 name = "Ping It!"
-filename = "pings-neoforge-2.0.4.jar"
+filename = "pings-neoforge-2.0.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hdLwGiza/versions/her9SLEf/pings-neoforge-2.0.4.jar"
+url = "https://cdn.modrinth.com/data/hdLwGiza/versions/v1H3jjtB/pings-neoforge-2.0.5.jar"
 hash-format = "sha512"
-hash = "5519ad4ee9d98c3c5a15f39d17d0a2597d798e88079f322587813233482652abd8b4126957178124584c0532a160095f6f044819e349d1ab4fceafab5e941ee7"
+hash = "0da8e22d704150858409353c67a23208cd832f29ab93ebdbb679142f4d7ca3a7bebb887098b7167dbd2ea426d3d632444599a8bad425f5e0785f8951bc7ff4c9"
 
 [update]
 [update.modrinth]
 mod-id = "hdLwGiza"
-version = "her9SLEf"
+version = "v1H3jjtB"

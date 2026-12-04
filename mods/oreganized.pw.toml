@@ -1,13 +1,13 @@
 name = "Oreganized"
-filename = "Oreganized 1.21.1-5.1.2.jar"
+filename = "Oreganized-5.5.0-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1258156217420f377f0768557fb11f09c1505375"
+hash = "efe73d6e60e443293fee1029c73f5f67de2eff04"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7707160
+file-id = 10014937
 project-id = 769203

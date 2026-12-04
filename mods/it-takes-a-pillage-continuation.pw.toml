@@ -1,13 +1,13 @@
 name = "It Takes a Pillage Continuation"
-filename = "takesapillage-neoforge-1.0.12+mc1.21.1.jar"
+filename = "takesapillage-neoforge-1.0.13-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8362c45471e934ecc714e66f746c757d81d49bea"
+hash = "af7f49a9856baf944a297c1f88a201ff3b31756a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8249194
+file-id = 9773807
 project-id = 1111063

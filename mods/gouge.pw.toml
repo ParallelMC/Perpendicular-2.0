@@ -1,13 +1,13 @@
 name = "Gouge"
-filename = "gouge-1.6-mc1.21.1-neoforge.jar"
+filename = "gouge-1.8.5-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "afa9d94d1c6fcab57cb0cf5b8c651f5094888a53"
+hash = "c4721cc5c86e0b70109a6c3b328a635626b74522"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8900451
+file-id = 9817834
 project-id = 1632398

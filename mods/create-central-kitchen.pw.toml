@@ -1,13 +1,13 @@
 name = "Create: Central Kitchen"
-filename = "create-central-kitchen-2.5.0.jar"
+filename = "create-central-kitchen-2.6.2b.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "caa89b624caad7a9304872a236e74ea4c143972c"
+hash = "796355e592455c84c4eee8b7cd998734a9500c0d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8221844
+file-id = 9104646
 project-id = 820977

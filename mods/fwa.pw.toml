@@ -1,12 +1,13 @@
-name = "Fancy World Animations"
+name = "Fancy World Animations [FWA]"
+filename = "fwa-1.21.1-neoforge-1.3.10.jar"
 side = "client"
-filename = "fwa+1.21.1-neoforge-1.2.31.jar"
-
-[update.curseforge]
-file-id = 8221257
-project-id = 1452982
 
 [download]
-mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "a896f8442b9ffa62345b1fcfb868dd86a894d3e1"
+hash = "cce4dcc01733228ca300aa0a4243caee8e1ee15a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9777751
+project-id = 1452982

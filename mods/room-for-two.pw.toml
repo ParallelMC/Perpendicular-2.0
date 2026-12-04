@@ -1,13 +1,13 @@
 name = "Room For Two"
-filename = "roomfortwo-neoforge-1.21.1-0.2.0.jar"
+filename = "roomfortwo-neoforge-1.21.1-0.3.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YZlvzIFq/versions/T7zzN9HQ/roomfortwo-neoforge-1.21.1-0.2.0.jar"
+url = "https://cdn.modrinth.com/data/YZlvzIFq/versions/SYn93Izi/roomfortwo-neoforge-1.21.1-0.3.1.jar"
 hash-format = "sha512"
-hash = "fcde5bd83da3f3e537a2bac1785c58bb4c3556814879712a77da578642acb62df971be9446a54c2a2321382908cc3a6461be5eea376a57559888bce8f31a036e"
+hash = "ade53aef00da0cfaced1f503e0ee3ded2e80c86e9f59d4030b1f7dc78f6f09c85e941d392baab2fc1c412698f5b94218d26d06e86fcbeacf93c5ca1f104afeda"
 
 [update]
 [update.modrinth]
 mod-id = "YZlvzIFq"
-version = "T7zzN9HQ"
+version = "SYn93Izi"

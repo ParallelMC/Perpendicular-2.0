@@ -1,13 +1,13 @@
 name = "Dramatic Doors"
-filename = "DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar"
+filename = "DramaticDoors-NeoQuiFab-1.21.1-3.3.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "548a6af5f638023095f1b2fc6dea456805b6b38b"
+hash = "63cbc9af567895ddb304ced9895fa0230de03e17"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6479044
+file-id = 9539855
 project-id = 380617

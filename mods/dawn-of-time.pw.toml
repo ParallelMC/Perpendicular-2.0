@@ -1,13 +1,13 @@
 name = "Dawn Of Time"
-filename = "dawnoftimebuilder-neoforge-1.21.1-1.6.6.jar"
+filename = "dawnoftimebuilder-neoforge-1.21.1-1.6.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e738eb11a0073e676914c166d7cfe7c09ce5bc0f"
+hash = "036d1c310e7412e87cc3695ff67b0a3ba97567c2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8004650
+file-id = 9265285
 project-id = 312359

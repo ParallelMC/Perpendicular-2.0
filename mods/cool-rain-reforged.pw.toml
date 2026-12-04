@@ -1,12 +1,13 @@
 name = "Cool Rain Reforged"
+filename = "coolrain-1.21.1-NeoForge-1.0.2.jar"
 side = "client"
-filename = "coolrain-1.21.1-NeoForge-1.0.1.jar"
-
-[update.curseforge]
-file-id = 7270449
-project-id = 1346978
 
 [download]
-mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "a15df749534b7b2003282ffb5950dcf3767d1243"
+hash = "2f41f15cb7b6c46aeeae95c29c1f3a9c1d53f327"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8819888
+project-id = 1346978

@@ -1,13 +1,13 @@
 name = "Deselect"
-filename = "deselect-2.0.2-neoforge.jar"
+filename = "deselect-2.0.3-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Nhnv41SN/versions/KOmWNWyc/deselect-2.0.2-neoforge.jar"
+url = "https://cdn.modrinth.com/data/Nhnv41SN/versions/3lYfifre/deselect-2.0.3-neoforge.jar"
 hash-format = "sha512"
-hash = "749d94367b6d86fe1644324fa7b7436909072bbdacbc6e0cfbef59cc4138db830986046faedaee926336b0ff7d27fce750ae55bde65d908b83a7a76ba24da861"
+hash = "a21bdb2738094f98a870229f8be0df9c2a30b014e473798f3eab52a3e65d9772721d0704b2a68e21a65ad353ad5f6850692c5f09374f88ce60a72f66c3108b5d"
 
 [update]
 [update.modrinth]
 mod-id = "Nhnv41SN"
-version = "KOmWNWyc"
+version = "3lYfifre"

@@ -1,13 +1,13 @@
 name = "Cult of Azazel"
-filename = "cultofazazelneoforge-1.1.4.9a.jar"
+filename = "cultofazazelneoforge-1.1.4.12.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ffd5e9518e1fe0240e6acd3de83474aa6781fa1e"
+hash = "fae73bb61db8d7b0f3dc5d7d446db8344679ac30"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8406696
+file-id = 8655331
 project-id = 1571005

@@ -1,13 +1,13 @@
 name = "Nether Descent"
-filename = "Nether-Descent-NeoForge-1.0.4-mc1.21.1.jar"
+filename = "Nether-Descent-NeoForge-1.0.14-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "878a2686ff0b3de4eb7a2133cf3bd6e0f73bddd2"
+hash = "cd79b881a918b88a141d1fd99ce47a1d7ebe6e9e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8378147
+file-id = 9632946
 project-id = 1357097

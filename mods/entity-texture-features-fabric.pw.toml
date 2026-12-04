@@ -1,13 +1,13 @@
 name = "[ETF] Entity Texture Features - [Fabric & Forge]"
-filename = "entity_texture_features_1.21-neoforge-7.1.jar"
+filename = "entity_texture_features-7.2.8-1.21-neoforge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "56de40b237ff44dbf1bb68844e0f118607902684"
+hash = "f783bb7fee47232bf71c1e47537b3918cb8ee65d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7930620
+file-id = 9883831
 project-id = 568563
