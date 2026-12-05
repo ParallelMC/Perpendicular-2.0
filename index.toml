@@ -46,11 +46,11 @@ hash = "0367dec2e7b8def9f1beaa7f3ec8979174cb41f2dd7b404641ae96e1da7e0481"
 
 [[files]]
 file = "config/amendments-client.toml"
-hash = "2324dedfb86481a2a62a3251cfecc68da4b8b102e273a1c49d426354c2c4fc1b"
+hash = "d4dd91ae7638584791c4d64b32c2c32ae41d39d9a52e6ab90e50468a1a166ec9"
 
 [[files]]
 file = "config/amendments-common.toml"
-hash = "cbc5625b49009e01a63151372c3f04546aec1e7ada4137b57e54e71c00fe003d"
+hash = "9955999c8786428b48e82b0de42f3a398799ba1bd6a1c7460f47056b1420d754"
 
 [[files]]
 file = "config/armorstatues-client.toml"
@@ -249,6 +249,10 @@ file = "config/supplementaries-common.toml"
 hash = "65b3b1a6738b19636421919f6eb6ffcf7c13a2bea98b6fb666d981fb781199f8"
 
 [[files]]
+file = "config/vista-client.toml"
+hash = "bf041a23e167e33d0b436dc1ae5f9a7acdcb4f9e1da9223f9f76c7759ef31ad8"
+
+[[files]]
 file = "config/vista-common.toml"
 hash = "9d5fd8689ddadbf6f078e1532704bec1174f17ec638dc1739d4d384112187d45"
 
@@ -303,6 +307,10 @@ hash = "17dcc06df8ef70948ac2ea52c2e1b2320def5f83cc7be3ddeec8bba38e884d4d"
 [[files]]
 file = "config/yosbr/config/lambdynlights.toml"
 hash = "4c3a9bcd187162a3bd7f34492f879ced5db9a9a1f8acb2f127c7b9d5326e6221"
+
+[[files]]
+file = "config/yosbr/config/particular-common.toml"
+hash = "835a402e4a185aaa650c968fecdd6d88328dd65094f8bffb92cb9fa0f1deca77"
 
 [[files]]
 file = "config/yosbr/config/reliable_advancements.json"

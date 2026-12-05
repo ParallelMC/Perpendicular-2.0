@@ -149,7 +149,7 @@
 		#Players and humanoid mobs move their arms and legs like swimming when upright in water
 		enabled = true
 		#Spread legs a bit sideways while swimming upright
-		leg_splay = false
+		leg_splay = true
 
 [hotbar]
 	#Raises the hotbar by 2 pixels. could have issues with mods that add hotbar stuff
