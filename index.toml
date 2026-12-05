@@ -70,7 +70,7 @@ hash = "14deff04e2067a4a36af2780dfa8661ebfdfd46798df0ef02232de78b33b8f2a"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "9ff291a8bc4498e57fbcfdda9a2cbddbdc7ced4bc287433613fc7f540b21bd52"
+hash = "f35a3a7e066346584aebc38e495feae6588c9d95f5e33ac1a3943a570f0b7be9"
 
 [[files]]
 file = "config/bettercapes/config.json"
