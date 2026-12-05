@@ -217,6 +217,10 @@ file = "config/ribbits-neoforge-1_21_1.toml"
 hash = "d00fa1d4a060d6cee1dabf94903b74a5a1e718e1756fb8876ea179a6f86b33f2"
 
 [[files]]
+file = "config/sable-common.toml"
+hash = "232cc029657c0a1aaf916783bf4e5eb0865de07eb46d5068b1aa4074d457057a"
+
+[[files]]
 file = "config/sawmill-common.toml"
 hash = "9e5185124a9392f151c1970675884ac2ee732dffea42463a5747b1a1245d4aaa"
 
