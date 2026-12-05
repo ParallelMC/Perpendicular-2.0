@@ -1,0 +1,13 @@
+name = "LittleTiles"
+filename = "LittleTiles_BETA_v1.6.0-pre242_mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c4616675d3b35372fa4c9df5d059c095d3111b2e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9847150
+project-id = 257818

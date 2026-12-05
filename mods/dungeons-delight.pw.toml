@@ -1,13 +1,13 @@
 name = "Dungeons Delight"
-filename = "neoforge-dungeonsdelight-1.21.1-1.5.0.jar"
+filename = "neoforge-dungeonsdelight-1.21.1-1.5.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4af9a593d66594e7b5d4b17a567c5819050d0083"
+hash = "ee24aa33e9a2c5ec771e0548d8c85ea04ebc0d02"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8041434
+file-id = 9614702
 project-id = 1258923

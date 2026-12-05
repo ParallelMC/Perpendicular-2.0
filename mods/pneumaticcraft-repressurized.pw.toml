@@ -1,13 +1,13 @@
 name = "PneumaticCraft: Repressurized"
-filename = "pneumaticcraft-repressurized-8.2.22+mc1.21.1.jar"
+filename = "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "dd89e496a3ce85cd280f882820f69265ee5a2953"
+hash = "bced402c1224d948554b1e8fcca2aa002c00864f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8478689
+file-id = 9363728
 project-id = 281849

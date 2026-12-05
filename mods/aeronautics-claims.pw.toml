@@ -1,13 +1,13 @@
-name = "Create Aeronautics: Claims (FTB/OPAC)"
-filename = "aeroclaims-0.9.3.jar"
+name = "Create Aeronautics: Claims "
+filename = "aeroclaims-0.9.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "49375d2a522ab2a02cf1be68e33b5f8abe5006ea"
+hash = "2c7fc26273d7648e15d264e9c9f005c538868a37"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8493955
+file-id = 9221909
 project-id = 1514529

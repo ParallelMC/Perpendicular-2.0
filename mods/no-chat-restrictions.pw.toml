@@ -1,12 +1,13 @@
 name = "No Chat Restrictions"
+filename = "NoChatRestrictions-NeoForge-MC1.21.11-v1.0.3.jar"
 side = "client"
-filename = "NoChatRestrictions-NeoForge-MC1.21.11-v1.0.0.jar"
-
-[update.curseforge]
-file-id = 7544190
-project-id = 1442925
 
 [download]
-mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "9e564afb3c2e69fecf401f54f51f4bce335aea28"
+hash = "553654f8f037c6ad419176f38f02ad4775a733e5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9017051
+project-id = 1442925

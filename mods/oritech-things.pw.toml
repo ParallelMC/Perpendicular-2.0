@@ -1,13 +1,13 @@
 name = "Oritech Things"
-filename = "oritechthings-0.0.44.jar"
+filename = "oritechthings-0.0.48.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6043b83afa16fe8fa87e276ebcfa2b481a4468ad"
+hash = "95c16f0dc932b87db679d390bc39f8adad75e183"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8241992
+file-id = 9254766
 project-id = 1166849

@@ -1,13 +1,13 @@
 name = "Piglin Proliferation"
-filename = "piglinproliferation-1.21.1-2.0.15.jar"
+filename = "piglinproliferation-1.21.1-2.0.16.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e6573a4e1132f4cad59476405502a2f5a7d84767"
+hash = "796da3c70e43c5fec367059f3bd898cea18afd63"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8282482
+file-id = 9104126
 project-id = 657831

@@ -1,13 +1,13 @@
 name = "DragonLib"
-filename = "dragonlib-neoforge-1.21.1-beta-3.0.28.jar"
+filename = "dragonlib-3.1.0-beta.2-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "32ad20ba9a28629ecf47e0bfeb911f6c53bd1b7c"
+hash = "a71c9682b92b5170f527cc6cdb636397bf324b1d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8176502
+file-id = 9928647
 project-id = 946163

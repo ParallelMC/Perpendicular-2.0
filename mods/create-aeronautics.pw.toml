@@ -1,13 +1,13 @@
 name = "Create Aeronautics"
-filename = "create-aeronautics-bundled-1.21.1-1.3.0.jar"
+filename = "create-aeronautics-bundled-1.21.1-1.3.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a2b08963ebc9f331f52c626aebcd65013e100d69"
+hash = "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8240058
+file-id = 9711672
 project-id = 676721

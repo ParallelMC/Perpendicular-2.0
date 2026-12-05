@@ -1,0 +1,328 @@
+[playerConfig]
+	#.
+	customPlayerGroups = []
+	#The number of additional player groups that you can create on top of the base limit.
+	bonusPlayerGroups = 0
+	#The bonus space (in entries) you have available for your player groups on top of the base space. The space is shared by all your player groups.
+	bonusPlayerGroupSpace = 0
+	#.
+	lastPermissionValues = []
+	version = 18
+
+	[playerConfig.claims]
+		#The current sub-config ID used for new chunk claims.
+		usedSub = "main"
+		#The current sub-config ID used for new server chunk claims.
+		usedServerSub = "main"
+		#The current sub-config ID used for new party chunk claims.
+		usedPartySub = "main"
+		#When not empty, used as the name for your claimed chunks.
+		name = ""
+		#Used as the color for your claims. Set to 0 to use the default automatic color.
+		color = 0
+		#When enabled, the mod tries to protect your claimed chunks from other players. Workarounds are possible, especially with mods.
+		protectClaimedChunks = true
+		#The number of additional chunk claims that you can make on top of the normal limit.
+		bonusChunkClaims = 0
+		#The number of additional chunk claim forceloads that you can make on top of the normal limit.
+		bonusChunkForceloads = 0
+		#The number of additional claiming anchors that you can make on top of the normal limit. The wilderness (sub-)config bonus gets added to (or subtracted from) every player.
+		bonusAnchors = 0
+		#The additional range to add to (or subtract from) the base claiming anchor range at which player chunk claims could be made. The wilderness (sub-)config bonus gets added to (or subtracted from) every player.
+		bonusAnchorRange = 0
+		#When enabled, if you own a primary party and party-owned claims are enabled, every single player in your party will be able to claim/unclaim as the party (as you), without checking party ranks like normally.
+		#This option is almost exclusively meant for servers that don't care about claim protection.
+		wholePartyCanClaim = false
+		#When enabled, this player is allowed to make claims.
+		allowedToClaim = true
+		#When enabled, this player is allowed to mark new claimed chunks for forceloading.
+		allowedToAddForceloads = true
+
+		[playerConfig.claims.protection]
+			#When enabled, claimed chunk protection includes protection against fluids (e.g. lava) flowing into the protected chunks from outside. This does not protect wilderness.
+			fluidBarrier = true
+			#When enabled, claimed chunk protection includes protection against being affected by pistons outside of the protected chunks. This does not protect wilderness.
+			pistonBarrier = true
+			#When enabled, the item use protection is extended to some right-click held item use in chunks directly next to the claimed ones. Item use affected by this is usually things that still work while looking at the sky (not block or entity) or item use with custom ray-tracing for blocks/fluids/entities (e.g. placing things on water), but also any item use of "additional banned items" configured on the server. Item use protection exceptions (e.g. food, potions etc) still apply.
+			neighborChunksItemUse = true
+			#When enabled, claimed chunk protection includes protection against dispensers that are "touching" and facing the protected chunks from outside. This does not protect wilderness.
+			dispenserBarrier = true
+			#When a player group is chosen, claimed chunk protection includes protection for items and experience that have been dropped on a player death, if the player is in the group, even if the standard item pickup is allowed. The protected items are only accessible to the player that dropped them and the entity/player that killed the player.
+			playerDeathLoot = "N"
+			#Override the value of the vanilla "mob griefing" game rule with either block, entity or dropped item protection in the protected chunks and their neighbors.
+			#By default, all "mob griefing" game rule checks, except for evokers (sheep conversion spell) and for most item pickups, are overridden with the block protection option. By default, the game rule is not overridden for item pickups (e.g. piglins picking up gold) because the basic item protection is already enough for most cases. When using the Forge version of the mod, this can be used for modded mobs. The main server config can be used to change which options are checked (even all 3) for specific mobs. Fabric/Quilt does not fire an event for all mob griefing rule checks. Fabric/Quilt modded mobs would simply check the game rule directly, which cannot be overridden by this mod.
+			overrideMobGriefingRule = true
+
+			[playerConfig.claims.protection.exceptions]
+				#The chosen group gets full access to the chunks claimed with this config.
+				fullAccess = "P"
+				#When a player group is chosen, claimed chunk protection makes an exception for players in the group breaking or otherwise interacting with blocks. Block placing is usually additionally controlled by the item use protection.
+				blocksByPlayers = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for any mob breaking/placing blocks (e.g. endermen). Chunks directly next to the protected chunks are also partially protected for certain mechanics. Protection should work for all vanilla mob behavior. Modded mob behavior is likely not to be protected. Feel free to set the vanilla game rule for mob griefing for extra safety. Keep in mind that creeper explosions are also affected by the explosion-related options.
+				#When a player group is chosen it is checked for the mob's owner.
+				blocksByMobs = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for any non-living entity breaking/placing blocks. Protection should work for vanilla entity behavior, unless another mod breaks it. Modded entity behavior is likely not to be protected. Keep in mind that explosions use separate explosion-related options.
+				#When a player group is chosen it is checked for the entity's owner.
+				blocksByOther = "N"
+				#When enabled, instead of always simply using the direct "Allow Blocks By Mobs/Other" option for block interactions coming from non-player entities, if the entity (e.g. an arrow) has an owner (e.g. a player), then the block exception option corresponding to the owner is used (e.g. "Allow Blocks By Players").
+				#Chunk access is always tested against the owner, whether this is enabled or not.
+				blocksRedirect = true
+				#When enabled, claimed chunk protection makes an exception for blocks being exploded. Keep in mind that creeper explosions are also affected by the block mob protection.
+				blocksByExplosions = false
+				#When enabled, claimed chunk protection allows fire spread.
+				fireSpread = false
+				#When a player group is chosen, claimed chunk protection makes an exception for enchantments such as frost walking affecting blocks by players in the group or entities owned by any player in the group.
+				blocksByEnchantments = "N"
+				#When enabled, claimed chunk protection makes an exception for crop trample (falling on crops destroys them).
+				cropTrample = false
+				#When a player group is chosen, claimed chunk protection makes an exception for buttons being pressed by projectiles owned by the players in the group.
+				buttonsByProjectiles = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for target blocks (the vanilla block called that) being hit by projectiles owned by the players in the group.
+				targetsByProjectiles = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for pressure plates being pressed by players in the group.
+				platesByPlayers = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for pressure plates being pressed by any mob.
+				#When a player group is chosen it is checked for the mob's owner.
+				platesByMobs = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for pressure plates being pressed by any non-living entity.
+				#When a player group is chosen it is checked for the entity's owner.
+				platesByOther = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for tripwires being triggered by players in the group.
+				tripwireByPlayers = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for tripwires being triggered by any mob.
+				#When a player group is chosen it is checked for the mob's owner.
+				tripwireByMobs = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for tripwires being triggered by any non-living entity.
+				#When a player group is chosen it is checked for the entity's owner.
+				tripwireByOther = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for players in the group interacting with protected entities.
+				entitiesByPlayers = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for any mob interacting with protected entities. Chunks directly next to the protected chunks are also partially protected from certain interactions.
+				#When a player group is chosen it is checked for the mob's owner.
+				entitiesByMobs = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for any non-living entity (e.g. arrows, falling anvils, activated TNT) interacting with protected entities.
+				#When a player group is chosen it is checked for the entity's owner.
+				entitiesByOther = "N"
+				#When enabled, instead of always simply using the direct "Allow Entities By Mobs/Other" option for entity attacks/interactions coming from non-player entities, if the attacking entity (e.g. an arrow) has an owner (e.g. a player), then the entity exception option corresponding to the owner is used (e.g. "Allow Entities By Players").
+				#Chunk access is always tested against the owner, whether this is enabled or not.
+				entitiesRedirect = true
+				#When enabled, claimed chunk protection makes an exception for protected entities in the chunks being affected by explosions. Explosions directly activated by the chunk owner are unprotected by default.
+				entitiesByExplosions = false
+				#When enabled, claimed chunk protection makes an exception for protected entities in the chunks being hurt by fire.
+				entitiesByFire = false
+				#When enabled, claimed chunk protection makes an exception for village raids. The protection stops raiders from spawning inside the protected chunks, from entering them and from hurting protectable entities, even if entity protection is turned off.
+				raids = false
+				#When enabled, claimed chunk protection makes an exception for players interacting with players, including combat. Just non-combat interaction can be allowed through an entity exception group (option Interact (Players) by default).
+				playersByPlayers = true
+				#When enabled, claimed chunk protection makes an exception for players being attacked by mobs.
+				playersByMobs = true
+				#When enabled, claimed chunk protection makes an exception for players being attacked by non-living entities.
+				playersByOther = true
+				#When enabled, instead of always simply using the direct "Allow Players By Mobs/Other" option for entity attacks/iteractions coming from non-player entities, if the attacking entity (e.g. an arrow) has an owner (e.g. a player), then the entity protection option corresponding to the owner is used (e.g. "Allow Players By Players").
+				playersRedirect = true
+				#When a player group is chosen, claimed chunk protection makes an exception for lightning directly caused by players (e.g. with the trident) affecting blocks and entities. Chunks directly next to the protected chunks are also partially protected.
+				playerLightning = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for chorus fruit teleportation.
+				chorusFruitTeleport = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for nether portal usage by players.
+				netherPortalsPlayers = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for nether portal usage by any mob. Even after the exception is turned on, a recently stopped entity is still on a short cooldown. You must let it finish without constantly retrying to push it through the portal, which restarts the cooldown.
+				#When a player group is chosen it is checked for the mob's owner.
+				netherPortalsMobs = "N"
+				#When option Every is chosen, claimed chunk protection makes an exception for nether portal usage by any non-living entity. Even after the exception is turned on, a recently stopped entity is still on a short cooldown. You must let it finish without constantly retrying to push it through the portal, which restarts the cooldown.
+				#When a player group is chosen it is checked for the entity's owner.
+				netherPortalsOther = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for right-click held item use. Allowed item use means also being able to place blocks on blocks that you can interact with, e.g. exception blocks, even if block protection is enabled! Right-click item use can also break blocks, if that is the item's right-click mechanic. Some item use in a chunk might also be prevented by neighbor item use protection in neighbor chunks.
+				itemUse = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for item tossing by players in the group.
+				#Dying can be used to circumvent the protection, so it is recommended to enable keepInventory or use a gravestone mod.
+				itemTossPlayers = "E"
+				#When option Every is chosen, claimed chunk protection makes an exception for item tossing by any mob. Some modded mob tossing isn't protected to begin with. It requires the tossing mob to be set as the item's thrower.
+				#Modded mobs are pretty likely to do it themselves or have it done by this mod. Otherwise, the toss won't be prevented.
+				#When a player group is chosen it is checked for the mob's owner.
+				itemTossMobs = "E"
+				#When option Every is chosen, claimed chunk protection makes an exception for item tossing by any non-living entity. The protection requires the tossing entity to be set as the item's thrower. Some modded entities might not be protected from to begin with.
+				#When a player group is chosen it is checked for the entity's owner.
+				itemTossOther = "E"
+				#When enabled, instead of always simply using the direct "Allow Mob/Other Item Toss" option for item tosses coming from non-player entities, if the tossing entity (e.g. a special arrow) has an owner (e.g. a player), then the item toss protection option corresponding to the owner is used (e.g. "Allow Player Item Toss").
+				itemTossRedirect = true
+				#When a player group is chosen, claimed chunk protection makes an exception for loot being dropped when mobs are killed by players in the group. Any non-living entity spawned on a mob's death is considered loot.
+				mobLoot = "E"
+				#When a player group is chosen, claimed chunk protection makes an exception for players picking up items they don't own.
+				itemPickupPlayers = "E"
+				#When option Every is chosen, claimed chunk protection makes an exception for any mob picking up items it doesn't own. Protection might not work for some mobs. Chunks directly next to the protected chunks are also partially protected for certain mobs.
+				#When a player group is chosen it is checked for the mob's owner.
+				itemPickupMobs = "E"
+				#When enabled, instead of always simply using the direct "Allow Items By Mobs" option for item pickups coming from mobs, if the mob (e.g. an allay) has an owner (e.g. a player), then the item protection option corresponding to the owner is used (e.g. "Allow Items By Players").
+				itemPickupRedirect = false
+				#When a player group is chosen, claimed chunk protection makes an exception for players picking up experience orbs they don't own.
+				xpPickup = "E"
+				#When enabled, claimed chunk protection allows the natural spawning of hostile mobs.
+				naturalSpawnHostile = true
+				#When enabled, claimed chunk protection allows the natural spawning of friendly mobs.
+				naturalSpawnFriendly = true
+				#When enabled, claimed chunk protection allows hostile mob spawners to operate.
+				spawnersHostile = true
+				#When enabled, claimed chunk protection allows friendly mob spawners to operate.
+				spawnersFriendly = true
+				#When a player group is chosen, claimed chunk protection makes an exception for projectiles owned by any player in the group spawning hostile mobs when they land (e.g. endermites). Protection might not work with projectiles from mods that don't implement this mod's API.
+				projectileHitHostileSpawn = "N"
+				#When a player group is chosen, claimed chunk protection makes an exception for projectiles owned by any player in the group spawning non-hostile mobs when they land (e.g. chicken). Protection might not work with projectiles from mods that don't implement this mod's API.
+				projectileHitFriendlySpawn = "N"
+				#When a player group is chosen, every player in the group can reclaim the chunk(s)
+				#that use this (sub-)config as their own. This is mainly meant for land plots you want other
+				#players to be able to take from you.
+				reclaimable = "N"
+				#If touching claims aren't allowed by default on the server, you can claim next to claims owned
+				#by the players in the chosen group if they can also claim next to yours.
+				#Chunks next to claims can be partially protected against item use, mob griefing and more, so you can
+				#accidentally prevent yourself from doing certain things in your own claim.
+				canClaimNextTo = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.barrier]
+							#When option Nobody is chosen, claimed chunk protection prevents the following entities from entering the claim (except wilderness): minecraft:player. Choose a player group to allow some to pass based on who owns them.
+							Players = "E"
+							#When option Nobody is chosen, claimed chunk protection prevents the following entities from entering the claim (except wilderness): minecraft:ender_pearl. Choose a player group to allow some to pass based on who owns them.
+							Ender_Pearls = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.interact]
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following entities: minecraft:villager, minecraft:wandering_trader.
+							#Choose a player group to limit who can benefit from the exception.
+							Traders = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following entities: minecraft:armor_stand.
+							#Choose a player group to limit who can benefit from the exception.
+							Armor_Stands = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.handInteract]
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with an empty hand with the following entities: minecraft:item_frame.
+							#Choose a player group to limit who can benefit from the exception.
+							Item_Frames = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.break]
+							#When option Every is chosen, claimed chunk protection makes an exception for destruction of the following entities: minecraft:cow, minecraft:mooshroom, minecraft:sheep, minecraft:chicken, minecraft:pig, minecraft:rabbit, minecraft:goat.
+							#Choose a player group to limit who can benefit from the exception.
+							Livestock = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.blockAccess]
+							#When option Every is chosen, claimed chunk protection makes an exception for unlimited block access by the following entities: minecraft:villager.
+							#Choose a player group to limit who can benefit from the exception.
+							#For certain block interactions, the claimed neighbor chunks must also allow the block access.
+							Villagers = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.entityAccess]
+							#When option Every is chosen, claimed chunk protection makes an exception for unlimited entity access by the following entities: minecraft:zombie, minecraft:zombie_villager, minecraft:husk, minecraft:drowned.
+							#Choose a player group to limit who can benefit from the exception.
+							#For certain entity interactions, the claimed neighbor chunks must also allow the entity access.
+							Zombies = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.playerAccess]
+							#When option Every is chosen, claimed chunk protection makes an exception for unlimited player access by the following entities: minecraft:zombie, minecraft:zombie_villager, minecraft:husk, minecraft:drowned.
+							#Choose a player group to limit who can benefit from the exception.
+							#For certain player interactions, the claimed neighbor chunks must also allow the player access.
+							Zombies = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.droppedItemAccess]
+							#When option Every is chosen, claimed chunk protection makes an exception for unlimited dropped item access by the following entities: minecraft:villager.
+							#Choose a player group to limit who can benefit from the exception.
+							#For certain dropped item interactions, the claimed neighbor chunks must also allow the dropped item access.
+							Villagers = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for unlimited dropped item access by the following entities: minecraft:piglin.
+							#Choose a player group to limit who can benefit from the exception.
+							#For certain dropped item interactions, the claimed neighbor chunks must also allow the dropped item access.
+							Piglins = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for unlimited dropped item access by the following entities: minecraft:fox.
+							#Choose a player group to limit who can benefit from the exception.
+							#For certain dropped item interactions, the claimed neighbor chunks must also allow the dropped item access.
+							Foxes = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.block.interact]
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:lever, #minecraft:buttons.
+							#Choose a player group to limit who can benefit from the exception.
+							Controls = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: #minecraft:doors, #minecraft:fence_gates, #forge:fence_gates, #minecraft:trapdoors.
+							#Choose a player group to limit who can benefit from the exception.
+							Doors = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:chest, minecraft:trapped_chest, #forge:chests/wooden.
+							#Choose a player group to limit who can benefit from the exception.
+							Chests = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:barrel, #forge:barrels.
+							#Choose a player group to limit who can benefit from the exception.
+							Barrels = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:ender_chest, #forge:chests/ender.
+							#Choose a player group to limit who can benefit from the exception.
+							Ender_Chests = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: #minecraft:shulker_boxes.
+							#Choose a player group to limit who can benefit from the exception.
+							Shulker_Boxes = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:furnace, minecraft:blast_furnace, minecraft:smoker.
+							#Choose a player group to limit who can benefit from the exception.
+							Furnaces = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:hopper.
+							#Choose a player group to limit who can benefit from the exception.
+							Hoppers = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:dispenser, minecraft:dropper.
+							#Choose a player group to limit who can benefit from the exception.
+							Dispenser-like = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: #minecraft:anvil.
+							#Choose a player group to limit who can benefit from the exception.
+							Anvils = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:stonecutter.
+							#Choose a player group to limit who can benefit from the exception.
+							Stonecutters = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:grindstone.
+							#Choose a player group to limit who can benefit from the exception.
+							Grindstones = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:cartography_table.
+							#Choose a player group to limit who can benefit from the exception.
+							Cartography_Tables = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:lectern.
+							#Choose a player group to limit who can benefit from the exception.
+							Lecterns = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:smithing_table.
+							#Choose a player group to limit who can benefit from the exception.
+							Smithing_Tables = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:loom.
+							#Choose a player group to limit who can benefit from the exception.
+							Looms = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:jukebox.
+							#Choose a player group to limit who can benefit from the exception.
+							Jukeboxes = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: #minecraft:beds.
+							#Choose a player group to limit who can benefit from the exception.
+							Beds = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:beacon.
+							#Choose a player group to limit who can benefit from the exception.
+							Beacons = "N"
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following blocks: minecraft:enchanting_table.
+							#Choose a player group to limit who can benefit from the exception.
+							Enchanting_Tables = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.block.break]
+							#When option Every is chosen, claimed chunk protection makes an exception for destruction of the following blocks: #minecraft:crops.
+							#Choose a player group to limit who can benefit from the exception.
+							Crops = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.item.interact]
+							#When option Every is chosen, claimed chunk protection makes an exception for interaction with the following items: minecraft:written_book, minecraft:writable_book.
+							#Choose a player group to limit who can benefit from the exception.
+							Books = "N"
+
+		[playerConfig.claims.forceload]
+			#When enabled, the chunks you have marked for forceloading are forceloaded.
+			#If the forceload limit has changed and you have more chunks marked than the new limit, then some of the chunks won't be forceloaded. Unmark any chunks until you are within the limit to ensure that all marked chunks are forceloaded.
+			enabled = true
+			#When enabled, the chunks you have marked for forceloading stay loaded even when you are offline (can significantly affect server performance!).
+			#If your forceload limit is affected by your FTB Ranks rank/permissions, then you need to login at least once after a server (re)launch for it to take effect while you are offline.
+			offlineForceload = false
+
+	[playerConfig.parties]
+		#When not empty, used in some places as the name for the parties that you create.
+		name = ""
+		#When enabled, your position in the game is shared with players from the same party as you, which can be used by other mods, e.g. to display party members on a map.
+		shareLocationWithParty = true
+		#When enabled, your position in the game is shared with the mutual ally parties of the party that you are in, which can be used by other mods, e.g. to display party members on a map.
+		shareLocationWithMutualAllyParties = false
+		#When enabled, the sharable positions of players from the same party as you are shared with your game client, which can be used by other mods, e.g. to display party members on a map.
+		receiveLocationsFromParty = true
+		#When enabled, the sharable positions of players from the mutual ally parties of the party that you are in are shared with your game client, which can be used by other mods, e.g. to display allies on a map.
+		receiveLocationsFromMutualAllyParties = false

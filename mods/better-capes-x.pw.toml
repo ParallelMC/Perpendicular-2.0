@@ -1,12 +1,13 @@
 name = "Cape | Better Capes"
+filename = "BetterCapes-1.6.2+1.21.1.jar"
 side = "client"
-filename = "BetterCapes-1.5.1.1+1.21.1.jar"
-
-[update.curseforge]
-file-id = 7818025
-project-id = 921429
 
 [download]
-mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "89d88cd6589990e8202ab422635c45e7194a3fd9"
+hash = "f87b16851431e9b4cf6ea6c5a7128cbfbafed02d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8766058
+project-id = 921429

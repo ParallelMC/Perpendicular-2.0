@@ -1,13 +1,13 @@
 name = "Immersive Paintings"
-filename = "immersive_paintings-neoforge-1.21.1-0.7.8.jar"
+filename = "immersive_paintings-neoforge-1.21.1-0.8.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2a8ddb25e4206f3ca11fdffec3bdbde1ff1e6ae8"
+hash = "b3e38ffcba8c639c2ac08074b6ddf7698f26cba4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8194870
+file-id = 10043937
 project-id = 639584

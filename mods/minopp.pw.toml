@@ -1,13 +1,13 @@
 name = "Mino++"
-filename = "minopp-1.4.0+1.21.1+neoforge.jar"
+filename = "minopp-1.5.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4QitwNm0/versions/oNb733MS/minopp-1.4.0%2B1.21.1%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/4QitwNm0/versions/TcPBp8ux/minopp-1.5.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "ee2bc51647bea76306e44beac96cb33d64438f5d0af4cf14b617548a4e1fee80a8c98f722373bf6a5a1c24641d8394331a520b675950e6998f227d4928dcd33c"
+hash = "afe063f795df4d4a9225fac0bc3756e2f5740d98229f91dd56861acd9c4e767297f1f3208d490d4bd279225642db8511b46bed8d02df55c4e62da754d6273ccc"
 
 [update]
 [update.modrinth]
 mod-id = "4QitwNm0"
-version = "oNb733MS"
+version = "TcPBp8ux"

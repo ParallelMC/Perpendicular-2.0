@@ -1,13 +1,13 @@
 name = "Sawmill"
-filename = "sawmill-neoforge-1.21-1.7.7.jar"
+filename = "sawmill-1.21-1.9.3-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3e6c78fb964fd6d0f3ddb67f4ca479c659fa346c"
+hash = "837365cf40ac5cede94ba96d091b5dd1c17d16bc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8279292
+file-id = 9782035
 project-id = 964817

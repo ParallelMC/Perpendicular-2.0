@@ -1,12 +1,13 @@
 name = "Particle Rain"
+filename = "particlerain-4.0.4-1.21.1-neoforge.jar"
 side = "client"
-filename = "particlerain-4.0.0-beta.10+1.21.1-neoforge.jar"
-
-[update.curseforge]
-file-id = 8055433
-project-id = 421897
 
 [download]
-mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "df2800c721e8a588dde48bc4b426707eccf712b6"
+hash = "0a8c52eea34e3bf9edcc7b2b03d1f8a100cb71be"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9707371
+project-id = 421897

@@ -1,13 +1,13 @@
 name = "Elytra Trims"
-filename = "elytratrims-neoforge-3.10.0+1.21.1.jar"
+filename = "elytratrims-neoforge-3.10.1-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a1f6f2efba02ad8908b3ed83a57f77a5dc752ddf"
+hash = "c8442723202c5cb03f3f72b2649bb5b93cc8fef9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8011736
+file-id = 9781553
 project-id = 876199

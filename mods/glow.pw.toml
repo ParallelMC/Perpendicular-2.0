@@ -1,13 +1,13 @@
 name = "Glow"
-filename = "glow-1.3.1.jar"
+filename = "glow-1.3.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "edef7d25a3eb1542639a4fc85dad46531fb19141"
+hash = "e03adde2d176c96b964756a404ac7022424d95b1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8467188
+file-id = 9125748
 project-id = 1318311

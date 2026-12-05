@@ -1,13 +1,13 @@
 name = "Immersive Furniture"
-filename = "immersive_furniture-neoforge-0.3.0+1.21.1.jar"
+filename = "immersive_furniture-neoforge-0.5.0-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3db498c8909bd38df8b7bf3c5a1fbb5c705dd851"
+hash = "c9daf4c065d53bd3555e82297b84cd415c6d7456"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8458243
+file-id = 9777712
 project-id = 1283531

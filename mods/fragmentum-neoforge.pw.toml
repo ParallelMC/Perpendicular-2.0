@@ -1,13 +1,13 @@
-name = "Fragmentum [NeoForge Edition]"
-filename = "fragmentum-neoforge-1.21.1-2.2.4.jar"
+name = "Fragmentum 🧩 NeoForge"
+filename = "fragmentum-5.5.0-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bba9111b9029c272afde9f102d0dac7cf5a3c77b"
+hash = "c3d3cca9723de591ddfba64a5b17f8ad960f86b5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8141338
+file-id = 9938083
 project-id = 1123977

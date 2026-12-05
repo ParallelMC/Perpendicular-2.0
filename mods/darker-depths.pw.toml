@@ -1,13 +1,13 @@
 name = "Darker Depths"
-filename = "darkerdepths-2.1.4.jar"
+filename = "darkerdepths-2.1.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d745f44aa58ba7c88c7c4310a5fae9deb53193b9"
+hash = "748a1c3694df35ae8373dc293725e3aff13e9831"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8189243
+file-id = 8628964
 project-id = 460681

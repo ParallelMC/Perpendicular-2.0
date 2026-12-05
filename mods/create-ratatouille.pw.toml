@@ -1,13 +1,13 @@
 name = "Create: Ratatouille"
-filename = "create_ratatouille-1.21.1-1.4.0.jar"
+filename = "create_ratatouille-1.21.1-1.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "443f8625eb7df0c56bfef86f8dcc982d295f566c"
+hash = "50a1b9ce5ce964b59d240d597ba517b85f9d2506"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8405597
+file-id = 9873274
 project-id = 983234

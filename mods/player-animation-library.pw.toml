@@ -1,13 +1,13 @@
 name = "Player Animation Library"
-filename = "PlayerAnimationLibNeoforge-1.1.5+mc.1.21.1.jar"
+filename = "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b3d92b62406a73cb504c2099bc3d2ad4cdc8a40b"
+hash = "856b2e281b405dab7ca1584a7e9d053e76cc268b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8454212
+file-id = 8674792
 project-id = 1283899

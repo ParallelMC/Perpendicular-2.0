@@ -1,13 +1,13 @@
 name = "Scholar"
-filename = "scholar-neoforge-1.21.1-1.2.3.jar"
+filename = "scholar-neoforge-1.21.1-1.2.11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0177a835b9d1d885a7f83a30fa70988e0d1f77c5"
+hash = "1626f5fca6bc5a45d315b97eda1420d5397a306f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8278034
+file-id = 9745263
 project-id = 961802

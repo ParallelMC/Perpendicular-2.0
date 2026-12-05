@@ -1,13 +1,13 @@
 name = "Reliable Advancements"
-filename = "reliable_advancements-neoforge-1.21.1-4.0.2.jar"
+filename = "reliable_advancements-6.4.0-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ca447de57685f22b00e419408c045659b90616b9"
+hash = "4b7f048548a379a88c6231b50ad246a43dc8a04b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8308483
+file-id = 9707985
 project-id = 1527472
