@@ -37,6 +37,14 @@ file = "config/allurement-common.toml"
 hash = "eda656f8fb8ae687b532aaf8a301db25e6738d4ac7c6d3a48bb559ea5897b2ee"
 
 [[files]]
+file = "config/almostunified/placeholders.json"
+hash = "7108532075362636f3b31840330960336bbfdced5c94f23779b0a306faabf1b5"
+
+[[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "0367dec2e7b8def9f1beaa7f3ec8979174cb41f2dd7b404641ae96e1da7e0481"
+
+[[files]]
 file = "config/amendments-client.toml"
 hash = "2324dedfb86481a2a62a3251cfecc68da4b8b102e273a1c49d426354c2c4fc1b"
 
@@ -49,12 +57,12 @@ file = "config/armorstatues-client.toml"
 hash = "cb98a5467ef44850efdb731d41647c3a8cd44dcefe3154362ae9c96ee28a52e2"
 
 [[files]]
-file = "config/ars_nouveau-client.toml"
-hash = "187c652a21a01ae3411581e8bedde617c45e2fd73ead06784a79fd6b40589435"
+file = "config/astralsorcery-client.toml"
+hash = "24a9024d3f9a76e760bb48ff1dd9eb395661bde3b896f88b340fe0782a7621da"
 
 [[files]]
-file = "config/ars_nouveau-common.toml"
-hash = "4295d4bd1fbb64607a6dda6c2f094991f7a005d1fa26e29bd785143ffa21c1ac"
+file = "config/astralsorcery.toml"
+hash = "c514dc19a6b4a62b6d9af7f19f86ab809872ae1a86b3cede1223d7b98906fde2"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -123,10 +131,6 @@ hash = "b5ae6e664c45562ae2b708b488abe247d2b8bf596dd71179bf7eb5b20f070f30"
 [[files]]
 file = "config/fluxnetworks-server.toml"
 hash = "11d1f9d11380870878e48e164d8a6b9ed56c83753f6a071b52c6abed137c156d"
-
-[[files]]
-file = "config/fowlplay.json5"
-hash = "0a5518d617c7f0f1dd7f8ff531b336a07c15fe79c2dd109034ebad5568ed777e"
 
 [[files]]
 file = "config/friendsandfoes.json"
@@ -253,6 +257,10 @@ file = "config/watut-common.toml"
 hash = "b0b8ba8eefe29512d0f97467035c5f0a54875933dbe6d9a6d254343bc4fbdaa2"
 
 [[files]]
+file = "config/wwoo/config.json5"
+hash = "404801ba51c23926701b4f5138444cfb520a60abdad89b9389e4ac5aacc08333"
+
+[[files]]
 file = "config/yosbr/config/ambientsounds-client.json"
 hash = "98a3e4654f7f01f3cc880b4685fcfa142c8327a64e52359b87a2dc2c2c971af8"
 
@@ -293,16 +301,8 @@ file = "config/yosbr/config/jade/plugins.json"
 hash = "17dcc06df8ef70948ac2ea52c2e1b2320def5f83cc7be3ddeec8bba38e884d4d"
 
 [[files]]
-file = "config/yosbr/config/jeed-client.toml"
-hash = "4f270b4fb3f985233e84b05511d1445693a5f5f7e5921dbed1d6dc2ac92470f9"
-
-[[files]]
 file = "config/yosbr/config/lambdynlights.toml"
 hash = "4c3a9bcd187162a3bd7f34492f879ced5db9a9a1f8acb2f127c7b9d5326e6221"
-
-[[files]]
-file = "config/yosbr/config/leawind_third_person.json"
-hash = "4e23509fb85380c91bcf0cd7787e43161e244d652e439c5053a058a0ac6c8a90"
 
 [[files]]
 file = "config/yosbr/config/reliable_advancements.json"
