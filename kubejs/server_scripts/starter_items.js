@@ -19,33 +19,34 @@ KuEvents.playerStarterItems(event => {
         "id":"aether:book_of_lore"
        }
       ],
-      "adorablehamsterpets":[
-       {
-        "id":"adorablehamsterpets:hamster_guide_book",
-        "components":{
-         "patchouli:book":"adorablehamsterpets:hamster_tips_guide_book"
-        },
-        "count":1
-       }
-      ],
-      "blocksyouneed":[
-       {
-        "count":1,
-        "id":"blocksyouneed_luna:book_of_need"
-       }
-      ],
+      // TODO: PUT BACK WHEN ADORABLE HAMSTER PETS GETS RE-ADDED
+    //   "adorablehamsterpets":[
+    //    {
+    //     "id":"adorablehamsterpets:hamster_guide_book",
+    //     "components":{
+    //      "patchouli:book":"adorablehamsterpets:hamster_tips_guide_book"
+    //     },
+    //     "count":1
+    //    }
+    //   ],
+      // "blocksyouneed":[ //<M-R> 
+      //  {
+      //   "count":1,
+      //   "id":"blocksyouneed_luna:book_of_need"
+      //  }
+      // ],
       "ae2":[
        {
         "count":1,
         "id":"ae2:guide"
        }
       ],
-      "ars_nouveau":[
-       {
-        "count":1,
-        "id":"ars_nouveau:worn_notebook"
-       }
-      ],
+      // "ars_nouveau":[ //<M-R> 
+      //  {
+      //   "count":1,
+      //   "id":"ars_nouveau:worn_notebook"
+      //  }
+      // ],
       "neovitae":[
        {
         "id":"neovitae:guide_book",

@@ -341,8 +341,104 @@ file = "defaultconfigs/openpartiesandclaims-expired-claim-config.toml"
 hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 
 [[files]]
+file = "kubejs/server_scripts/dungeon_loot.js"
+hash = "e89d59717b7f5a50cc62d53f1dc05f94bf18c5e382f37fa8d28ad49a1439832a"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/create.js"
+hash = "825d529e1b080b3ac52f9e8e4ac026ac9af0f0f83f13084ea3c8e51157135b6f"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/enderio.js"
+hash = "e04dd38162624ed3d0f451dfbc6856346a50bfe5368bdc3c548b144bd7daf71d"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/farmersdelight.js"
+hash = "491137f50b62612f3989d99dcefeda319f27a669753d319a3bcd86fd5cc7ff02"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/functionalstorage.js"
+hash = "f70ffb316a8ae0accff4940d2aa63469e71f8b6d5262e06955473dbac9dccdc3"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/old/crossroads.disabled"
+hash = "12a6e8be951ba5c08bec3f6cd8eef88a3b5a8f407c2cdcdfc13b77533b37824d"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/old/industrialforegoing.disabled"
+hash = "734a46d9069d47fdbd41547ef469f08df7bf9e140107b8d4dea447a3fdf5ebd5"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/old/meadow.disabled"
+hash = "89e4dba6e1aa267cd381f92015d72789eb35bb96d1f19dffe7b5f5767cd33322"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/old/refurbished_furniture.disabled"
+hash = "fda2dc0eaf1fe485542f75acc5689458923467ef3294f467f8f475515e4c382b"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/old/tconstruct.disabled"
+hash = "dfbaa4e68962900055229c325245f8960cc850a205fe5062c0bf916c24d8000c"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/old/thermal.disabled"
+hash = "8510e0363383c90994005e5e40be1e111c18d5301f1c6c5db4ce33362f4ade7e"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/oritech.js"
+hash = "5f3d4840cca186725b969ff6bd94d3a1d9f48c047063cbeb695497538178ffda"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/remove.js"
+hash = "3712004443ffed5dc11e92c41fa482934dda1d6e9d07fee9abe0a2d0631c1f41"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/replace.js"
+hash = "7da86ce658f9e6879d294f001f774094ac961d5dda59de5c35e50578a74bf63f"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/shaped.js"
+hash = "9bfd88282bd35d8f257c51a62179912371a17d2933dfaf31aa04cc4b9df76519"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/shapeless.js"
+hash = "2082b2b07c6800c11e04d18318dcf2838aeda4b8c47f284dfd3f0f7398b47f4b"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/stonecutting.js"
+hash = "0793b0b75ec5c0507b12f0548dcc5183c8d4fd62cfa3ef77b2b25d54a4b6d211"
+
+[[files]]
 file = "kubejs/server_scripts/remove_maps_from_nml_pots.js"
 hash = "510751f8aa5849c5c8542dc8d013ba33d25bdb6bbf8f854c0b7c00b69bac01d3"
+
+[[files]]
+file = "kubejs/server_scripts/starter_items.js"
+hash = "b58ccee04e7fb60681a91a763ab773a609b5e76757d315ebd88999172d7df1da"
+
+[[files]]
+file = "kubejs/server_scripts/tags/README.txt"
+hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
+
+[[files]]
+file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
+hash = "32a5505ca216a31f74f7e2accffddd084bea8ad132e88344acd7890d86eca9c2"
+
+[[files]]
+file = "kubejs/server_scripts/tags/block_tags.js"
+hash = "82c247daa934eaf28ec741fe61d0c4eb8849d806b7995f3fd873b6cc5d939153"
+
+[[files]]
+file = "kubejs/server_scripts/tags/entity_type_tags.js"
+hash = "72b4cd8cbffb380d6531554d4e4094cc85feb77ac5faf195aa2e7da3e2453511"
+
+[[files]]
+file = "kubejs/server_scripts/tags/fluid_tags.js"
+hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
+
+[[files]]
+file = "kubejs/server_scripts/tags/item_tags.js"
+hash = "08e040ca5e089c7341be24e5d2a541d6739446350821b3cd39279f0b88be94a0"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"

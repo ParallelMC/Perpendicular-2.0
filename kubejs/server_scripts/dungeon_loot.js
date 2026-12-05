@@ -18,19 +18,19 @@ LootJS.modifiers((event) => {
     ];
 
     DUNGEON_LOOT_TABLES.forEach((lootTable) => event.addTableModifier(lootTable).removeLoot([
-        // Ars Nouveau
-        'ars_nouveau:source_gem',
-        'ars_nouveau:wilden_horn',
-        'ars_nouveau:wilden_spike',
-        'ars_nouveau:wilden_wing',
-        'ars_nouveau:starbuncle_shards',
-        'ars_nouveau:whirlisprig_shards',
-        'ars_nouveau:drygmy_shard',
-        'ars_nouveau:wixie_shards',
-        'ars_nouveau:amplify_arrow',
-        'ars_nouveau:split_arrow',
-        'ars_nouveau:pierce_arrow',
-        /ars_nouveau:ritual/,
+        // Ars Nouveau // Ars Nouveau isn't in the pack
+        // 'ars_nouveau:source_gem',
+        // 'ars_nouveau:wilden_horn',
+        // 'ars_nouveau:wilden_spike',
+        // 'ars_nouveau:wilden_wing',
+        // 'ars_nouveau:starbuncle_shards',
+        // 'ars_nouveau:whirlisprig_shards',
+        // 'ars_nouveau:drygmy_shard',
+        // 'ars_nouveau:wixie_shards',
+        // 'ars_nouveau:amplify_arrow',
+        // 'ars_nouveau:split_arrow',
+        // 'ars_nouveau:pierce_arrow',
+        // /ars_nouveau:ritual/,
         // Botania
         //'botania:manasteel_ingot', //Botania isn't in the pack.
         //'botania:lexicon',

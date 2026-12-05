@@ -20,7 +20,7 @@ ServerEvents.recipes(event => {
     // -----------------
 
     //This thing is really cool, But for every one placed it creates a dim just named a UUID (Like how compact did.); And it has alot of rendering crashes last I checked.
-    'ars_nouveau:planarium',
+    // 'ars_nouveau:planarium', //<M-R> 
     
     // Disable oxidization through smelting
     ///essentials:copper_oxidize/, //<M-R>
@@ -343,7 +343,7 @@ ServerEvents.recipes(event => {
     'productivebees:centrifuge/fluids/honeycomb_tea',
     'productivebees:centrifuge/fluids/honeycomb_chocolate',
     'productivebees:centrifuge/ae2/honeycomb_fluix',
-    'productivebees:centrifuge/ars_nouveau/honeycomb_arcane',
+    // 'productivebees:centrifuge/ars_nouveau/honeycomb_arcane', //<M-R> 
     /* //<M-R>
     'productivebees:centrifuge/botania/honeycomb_elementium',
     'productivebees:centrifuge/botania/honeycomb_manasteel',

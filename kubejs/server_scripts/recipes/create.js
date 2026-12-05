@@ -9,8 +9,10 @@ ServerEvents.recipes(event => {
 
     // Memory essence from items
     event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 540), 'create:experience_block').heated().id(`${MIXING_PREFIX}memory_essence_from_experience_block`)
-    event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 60), 'ars_nouveau:experience_gem').heated().id(`${MIXING_PREFIX}memory_essence_from_experience_gem`)
-    event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 240), 'ars_nouveau:greater_experience_gem').heated().id(`${MIXING_PREFIX}memory_essence_from_greater_experience_gem`)
+    /*
+    event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 60), 'ars_nouveau:experience_gem').heated().id(`${MIXING_PREFIX}memory_essence_from_experience_gem`) //<M-R> 
+    event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 240), 'ars_nouveau:greater_experience_gem').heated().id(`${MIXING_PREFIX}memory_essence_from_greater_experience_gem`) //<M-R> 
+    */
 
     // Memory essence from other XP fluids
     //event.recipes.create.mixing(Fluid.of('pneumaticcraft:memory_essence', 1000), Fluid.of('enderio:xp_juice', 1000)).id(`${MIXING_PREFIX}memory_essence_from_xp_juice`) //Likes to crash, Simpler to remove
