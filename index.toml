@@ -2089,7 +2089,7 @@ metafile = true
 
 [[files]]
 file = "mods/platform.pw.toml"
-hash = "529739eddc795f4dec97e0bbd1eda3f03112945e7686368e384dd8ea09d4e1d0"
+hash = "608dae3f9b6c55c0e171d1902fcd5d4a31c963990b809b839eb1777bbd21600d"
 metafile = true
 
 [[files]]
@@ -2524,7 +2524,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillabackport.pw.toml"
-hash = "0cca3b8902efba386b8883fba95f87f336b2dd85a69bc9230cdd8c7eaae999f3"
+hash = "aac4880f75c2a2c157cce6d23df69c04235c84e672e0c8d3d63b0e03608bb1fa"
 metafile = true
 
 [[files]]
