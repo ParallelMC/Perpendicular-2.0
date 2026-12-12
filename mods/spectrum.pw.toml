@@ -1,0 +1,13 @@
+name = "Spectrum"
+filename = "spectrum-1.13.1-1.21.1-neo.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "789b868bb6fd3d8664abb25c44dd2466f2c4ee92"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10079079
+project-id = 556967

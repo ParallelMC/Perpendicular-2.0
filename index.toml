@@ -1073,11 +1073,6 @@ hash = "50d2f0dabc282b3980680da752ccf054750e8e7abdc6b73a742ed559f592ae58"
 metafile = true
 
 [[files]]
-file = "mods/databank.pw.toml"
-hash = "df84f9d64a961ce5b2bfa546319f35bfa047715a106b175d95241514329775d2"
-metafile = true
-
-[[files]]
 file = "mods/dawn-of-time.pw.toml"
 hash = "7ca2c11d11ab528b609a79d0c7da832ed388dc991710f898eaa4fe33b8a2ab92"
 metafile = true
@@ -1290,11 +1285,6 @@ metafile = true
 [[files]]
 file = "mods/ex-pattern-provider.pw.toml"
 hash = "730b3d902ab6820070125a617bd22811e38948758d2a0a01d14b0fec92696d9b"
-metafile = true
-
-[[files]]
-file = "mods/exclusions-lib.pw.toml"
-hash = "b9363f3ba7f2ac384cca83c42054485d1b6473d114064cf3aec7933924932bc2"
 metafile = true
 
 [[files]]
@@ -2048,11 +2038,6 @@ hash = "72f8478a0a7ccb13f3f40dee602159d45f728039cb46add705b7c8254f06a146"
 metafile = true
 
 [[files]]
-file = "mods/pastel.pw.toml"
-hash = "aef91b49956d6a5ddb71b2b0b8b60fffb045de7af8ebd9ec8946b2d579ed8f4c"
-metafile = true
-
-[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
@@ -2205,6 +2190,11 @@ metafile = true
 [[files]]
 file = "mods/responsive-shields.pw.toml"
 hash = "168b1267f867490db2bb885b5b186baf42e0db803c55f0e54d99857c13a083fd"
+metafile = true
+
+[[files]]
+file = "mods/revelationary.pw.toml"
+hash = "a64b6ec2c1254118495f4dcd0a2e513f31b8ef208142aa1133a037172ab0d179"
 metafile = true
 
 [[files]]
@@ -2400,6 +2390,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "6d9eaf43c14c66465e87bf03cc5cb5ecef57b3f2e8063c52f6332d33689d30be"
+metafile = true
+
+[[files]]
+file = "mods/spectrum.pw.toml"
+hash = "860ac8f3f895326d9bacf0ae386a80ad529e893cda4129247dd564871c4b0016"
 metafile = true
 
 [[files]]
