@@ -1,0 +1,65 @@
+[
+  {
+    "mob": [
+	  "friendsandfoes:crab",
+	  "quark:crab"
+	],
+    "result": "deny"
+  },
+  {
+    "mob": "friendsandfoes:glare",
+    "result": "deny"
+  },
+  {
+    "mob": "friendsandfoes:moobloom",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:bass",
+    "result": "deny"
+  },
+  {
+    "mob": "nomansland:deer",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:tortoise",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:rat",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:piranha",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:dragonfly",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:snail",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:starfish",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:mole",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:turtle",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:dolphin",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:tropical_fish",
+    "result": "deny"
+  }
+]
