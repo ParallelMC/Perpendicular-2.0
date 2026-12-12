@@ -70,7 +70,7 @@ hash = "14deff04e2067a4a36af2780dfa8661ebfdfd46798df0ef02232de78b33b8f2a"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f35a3a7e066346584aebc38e495feae6588c9d95f5e33ac1a3943a570f0b7be9"
+hash = "3c11d79c38391e860ed1b7d118abfccbcbcf478b6294bd08baf5fb77c52b7ddc"
 
 [[files]]
 file = "config/bettercapes/config.json"
@@ -149,6 +149,10 @@ file = "config/immersive_optimization.json"
 hash = "d7cbbc8505532ed27d9f2949b0b858fa0d0a4960e5b306e93df4e03800aac783"
 
 [[files]]
+file = "config/incontrol/spawn.json"
+hash = "29cb47b04e4df98d2333e8086cb3bd54918ef88dd01bdd9105a1ed4633af673c"
+
+[[files]]
 file = "config/lmft.json"
 hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
 
@@ -193,10 +197,6 @@ file = "config/openpartiesandclaims-server.toml"
 hash = "c7ba1ce1cda10b31a3b309e4105ee231cb359d14afa892ce87bf93f65b9f0bbb"
 
 [[files]]
-file = "config/pastel.json5"
-hash = "6fededb973faeb3e897494a9c80ef89d8e6e00d5cbed07d8ab14dc768ade3a4e"
-
-[[files]]
 file = "config/personality-client.toml"
 hash = "f1271233c4be74be5fdde8de7fd15c32b72f558ec963c363f1179112422cc8bd"
 
@@ -231,6 +231,10 @@ hash = "b1c986e16f374fcbe9cd0f8a19327af34fa0e2feacbadb63cc3781bcf7b4d912"
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
 hash = "a0ccf814ff680b01981d5c4cbe91562ddbe9ff05fed966578c207e9e6a38ea5a"
+
+[[files]]
+file = "config/spectrum-startup.toml"
+hash = "35d3e397b918df6ed22a203ae6768ab9f1158443bfb8dc8c77b1b85f120a9956"
 
 [[files]]
 file = "config/spelunkery-common.toml"
