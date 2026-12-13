@@ -1,0 +1,13 @@
+name = "FTB Quests Entity Visualization"
+filename = "ftbquestsentityvis-1.13.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc8bef39171288534969b6179af319f82556f862"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10129600
+project-id = 1529246

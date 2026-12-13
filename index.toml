@@ -848,6 +848,11 @@ hash = "1cb3db95dbf424de74a4572994d7b32fc8560dc31e0495d10825f195b2103462"
 metafile = true
 
 [[files]]
+file = "mods/certain-questing-additions.pw.toml"
+hash = "7f40f72125f27060f9d49822dc11fd20e4a1bef348f21f116dcbf0cc0e69311c"
+metafile = true
+
+[[files]]
 file = "mods/chain-reaction-creepers.pw.toml"
 hash = "970a3d3873c252492b60f075cd39d43cd205c33440267864cc1271d815f14985"
 metafile = true
@@ -1420,6 +1425,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
 hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-entity-visualization.pw.toml"
+hash = "f7dc8ef5130f390881e1db75f04fa4b470438683d9e1464eede31b1eb4888016"
 metafile = true
 
 [[files]]
