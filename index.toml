@@ -137,6 +137,42 @@ file = "config/friendsandfoes.json"
 hash = "057ed17d6bdf40f027d70d6eb5694bd371bf1f1d6ca84400122e8da375ec0ba9"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "ddd7518de726f0ca162715098a43b7fa91fd0033547f665ca5eff57fedba480b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/basics.snbt"
+hash = "84a831987304294f600c33899457ab5a2e1129c5d75adf8033267e7fadbe7a59"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/basicsftb.snbt"
+hash = "dfc03290b911f43abb4c255d5be72d0e8d683d2be456d4b1c579775aef08ae00"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mycomputer.snbt"
+hash = "9e03b864babd3843181ac80954fb82b2efe828e17ee5629e2ea9fba3a1594cdb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/readme.snbt"
+hash = "f01ae621c7c817d370a10638e28804f1218c3e39e0d9225ca24df1cdc2234155"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/recycle_bin_base.snbt"
+hash = "4f5c122b9facac64766e062b7bdd076a1e3bedd3a5c567bf4db557e8ef0fd1ea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/showcase_main.snbt"
+hash = "df32cff3f56989fd33d2e8cb944e36b20b3731fdb5de31cfbbd92aad0b8564fb"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "df92fd6b31e38ecbe9761f6ca2260e1b19eb9bcce38e9116565733ad47078b76"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "de2fcd506490587f5484e3b4ab66730a0699c334cc7064eb21b937f31c8accf4"
+
+[[files]]
 file = "config/hauntedharvest-common.toml"
 hash = "b7a987ce7e57ddbd48ca247aac44da09f0b302a6febbc799fac23951731501b2"
 
