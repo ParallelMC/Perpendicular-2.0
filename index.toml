@@ -113,6 +113,10 @@ file = "config/dummmmmmy-common.toml"
 hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
+file = "config/eccentrictome-common.toml"
+hash = "fa0a6950e6a7ffe9d5d7857a71dd476c124ed770e079179ddd64b0a332b8de89"
+
+[[files]]
 file = "config/enderscape.json5"
 hash = "ca0521eff909c2af2e0f03572baa3f0f2b831b2dca469725ee23186f176f96cd"
 
@@ -450,7 +454,7 @@ hash = "7da86ce658f9e6879d294f001f774094ac961d5dda59de5c35e50578a74bf63f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
-hash = "9bfd88282bd35d8f257c51a62179912371a17d2933dfaf31aa04cc4b9df76519"
+hash = "7d6d3840691795f5907807d074f4f5b71efbe56a956a2df0835d85ad8714f35b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
@@ -2045,6 +2049,11 @@ metafile = true
 [[files]]
 file = "mods/open-parties-and-claims.pw.toml"
 hash = "9bc581a73855a1dbd2b40147e8259eec7e863b0586aee5d3f9be5dba98a19967"
+metafile = true
+
+[[files]]
+file = "mods/oracle-index.pw.toml"
+hash = "f2ea5669ce659e483f35a1265598ba6b286c1e9e93b406dfdba705b51d012261"
 metafile = true
 
 [[files]]
