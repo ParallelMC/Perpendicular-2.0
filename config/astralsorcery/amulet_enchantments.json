@@ -1,0 +1,370 @@
+[
+  {
+    "enchantment": "allurement:alleviating",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:antidote",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:aqua_affinity",
+    "weight": 2
+  },
+  {
+    "enchantment": "farmersdelight:backstabbing",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:bane_of_arthropods",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:big_catch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:blast_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:breach",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:channeling",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:clovers_favor",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:density",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:depth_strider",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:disarming",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:efficiency",
+    "weight": 10
+  },
+  {
+    "enchantment": "spectrum:exuberance",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:feather_falling",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:fire_aspect",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:fire_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:first_strike",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:flame",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:fortune",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:foundry",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:frost_walker",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:ghasted",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:gravity",
+    "weight": 2
+  },
+  {
+    "enchantment": "gouge:grip",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:illagers_bane",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:impaling",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:improved_critical",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:indestructible",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:inertia",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:inexorable",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:infinity",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:inventory_insertion",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:knockback",
+    "weight": 2
+  },
+  {
+    "enchantment": "allurement:launch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:looting",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:loyalty",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:luck_of_the_sea",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:lure",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:mending",
+    "weight": 2
+  },
+  {
+    "enchantment": "gouge:momentum",
+    "weight": 2
+  },
+  {
+    "enchantment": "omnicrossbow:multichambered",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:multishot",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:multishot",
+    "weight": 2
+  },
+  {
+    "enchantment": "allurement:obedience",
+    "weight": 2
+  },
+  {
+    "enchantment": "omnicrossbow:omni",
+    "weight": 1
+  },
+  {
+    "enchantment": "nova_structures:outreach",
+    "weight": 5
+  },
+  {
+    "enchantment": "betterarcheology:penetrating_strike",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:pest_control",
+    "weight": 1
+  },
+  {
+    "enchantment": "nova_structures:photosynthesis",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:piercing",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:piercing",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:power",
+    "weight": 10
+  },
+  {
+    "enchantment": "nova_structures:power",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:projectile_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:protection",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:punch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:quick_charge",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:razing",
+    "weight": 5
+  },
+  {
+    "enchantment": "allurement:reeling",
+    "weight": 2
+  },
+  {
+    "enchantment": "allurement:reforming",
+    "weight": 2
+  },
+  {
+    "enchantment": "dimdoors:rending",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:resonance",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:respiration",
+    "weight": 5
+  },
+  {
+    "enchantment": "dungeonsdelight:ricochet",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:riptide",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:serendipity_reel",
+    "weight": 2
+  },
+  {
+    "enchantment": "dungeonsdelight:serrated_strike",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:sharpness",
+    "weight": 10
+  },
+  {
+    "enchantment": "gouge:shimmy",
+    "weight": 2
+  },
+  {
+    "enchantment": "allurement:shockwave",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:silk_touch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:smite",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:sniping",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:soul_speed",
+    "weight": 1
+  },
+  {
+    "enchantment": "allurement:spread_of_ailments",
+    "weight": 2
+  },
+  {
+    "enchantment": "gouge:spring",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:steadfast",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:sweeping_edge",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:swift_sneak",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:thorns",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:tight_grip",
+    "weight": 2
+  },
+  {
+    "enchantment": "dimdoors:transcendent",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:traveler",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:treasure_hunter",
+    "weight": 2
+  },
+  {
+    "enchantment": "dimdoors:trepidation",
+    "weight": 2
+  },
+  {
+    "enchantment": "betterarcheology:tunneling",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:unbreaking",
+    "weight": 10
+  },
+  {
+    "enchantment": "allurement:vengeance",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:wind_burst",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:wither_coated",
+    "weight": 2
+  }
+]

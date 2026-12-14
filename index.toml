@@ -65,6 +65,10 @@ file = "config/astralsorcery.toml"
 hash = "c514dc19a6b4a62b6d9af7f19f86ab809872ae1a86b3cede1223d7b98906fde2"
 
 [[files]]
+file = "config/astralsorcery/amulet_enchantments.json"
+hash = "7173b7767a7936bafc649168a17abac22a89061331471aebdbfa9ad77af21e3b"
+
+[[files]]
 file = "config/asyncparticles/asyncparticles.json"
 hash = "14deff04e2067a4a36af2780dfa8661ebfdfd46798df0ef02232de78b33b8f2a"
 
