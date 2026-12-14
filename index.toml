@@ -2060,7 +2060,7 @@ metafile = true
 
 [[files]]
 file = "mods/oracle-index.pw.toml"
-hash = "f2ea5669ce659e483f35a1265598ba6b286c1e9e93b406dfdba705b51d012261"
+hash = "0d34a4b309108405b1b90ea39eabf6d5b477df496c4cd4db490794f05ad1831e"
 metafile = true
 
 [[files]]
