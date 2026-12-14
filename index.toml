@@ -193,6 +193,10 @@ file = "config/incontrol/spawn.json"
 hash = "29cb47b04e4df98d2333e8086cb3bd54918ef88dd01bdd9105a1ed4633af673c"
 
 [[files]]
+file = "config/item_descriptions.toml"
+hash = "2ffa9864d45f11cebaa3c191ad0b8529618a5a5417763820a10a9ef21f843b3d"
+
+[[files]]
 file = "config/lmft.json"
 hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
 
@@ -1273,11 +1277,6 @@ metafile = true
 [[files]]
 file = "mods/emotecraft-forge.pw.toml"
 hash = "41da9deeec5e9e6f3369f890a9f459d3dae3edf59c7072cb7c5dd26b953bf7d7"
-metafile = true
-
-[[files]]
-file = "mods/enchantment-descriptions.pw.toml"
-hash = "2e137ea0702d21a9be7943d997bedf98f2c47751a621341081020a2bb53db4ae"
 metafile = true
 
 [[files]]
