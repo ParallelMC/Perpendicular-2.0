@@ -92,7 +92,7 @@ ServerEvents.recipes(event => {
     'ae2:tools/certus_quartz_wrench',
     'ae2:tools/nether_quartz_wrench',
     'enderio:yeta_wrench',
-    //'etcetera:wrench', //<M-R>
+    'etcetera:wrench', //Functionality covered by Supplementaries wrench
 
     // Cheeses 
     /* //<M-R>

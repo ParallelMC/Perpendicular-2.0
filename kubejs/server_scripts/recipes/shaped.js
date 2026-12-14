@@ -58,6 +58,10 @@
             "count":1,
             "id":"patchouli:guide_book"
           }],
+          "pulsetech":[{
+            "count":1,
+            "id":"pulsetech:datasheet"
+          }],
           // Only including the main Spectrum guidebook. The others are meant to be found in structures
           "spectrum":[{
             "count":1,

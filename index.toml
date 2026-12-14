@@ -118,7 +118,7 @@ hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
-hash = "fa0a6950e6a7ffe9d5d7857a71dd476c124ed770e079179ddd64b0a332b8de89"
+hash = "2bb3e4af7d94c4cc681da3dd1a98eb8aa3fefe1d9d25bb14702f9bcfe5db7cf3"
 
 [[files]]
 file = "config/enderscape.json5"
@@ -214,7 +214,7 @@ hash = "5897e7e64cdf5292208bdfb6f99b63f396507a55af5b7fc5af5687a207430b9b"
 
 [[files]]
 file = "config/morphtool-common.toml"
-hash = "bcc8c198b3935a5d90240f7c0bb3ff3930c50b7d2cb9aae1c35d84ed5b584e46"
+hash = "f4401b55faa009dabef6d6be360ca2e08517431b08e45df1c5216745eea20069"
 
 [[files]]
 file = "config/netherexp-common.toml"
@@ -458,7 +458,7 @@ hash = "5f3d4840cca186725b969ff6bd94d3a1d9f48c047063cbeb695497538178ffda"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "3712004443ffed5dc11e92c41fa482934dda1d6e9d07fee9abe0a2d0631c1f41"
+hash = "62e89bc352a5454418f6f1f4c21c1c692b74e45b4bc47d023183550ecda66704"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
@@ -466,7 +466,7 @@ hash = "7da86ce658f9e6879d294f001f774094ac961d5dda59de5c35e50578a74bf63f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
-hash = "7d6d3840691795f5907807d074f4f5b71efbe56a956a2df0835d85ad8714f35b"
+hash = "f2ebd6e0aadab52452a56de1f52e88b0d28b06dc062edd4b6ab194c7decdf18e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
@@ -506,7 +506,7 @@ hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "08e040ca5e089c7341be24e5d2a541d6739446350821b3cd39279f0b88be94a0"
+hash = "22032cb4b76baf8c1bbedc5c0d71f8713034b4f88386e7090e58b5c50b9f1795"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"

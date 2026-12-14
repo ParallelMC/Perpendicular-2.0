@@ -33,36 +33,48 @@ ServerEvents.tags('item', event => {
 
   // Morph-O-Tool wrench-like items
   event.add('perpendicular:morph_tools', [
-    //'ad_astra:wrench', //<M-R>
+    'advanced_ae:throughput_monitor_configurator',
     'ae2:memory_card',
     'ae2:network_tool',
-    'ars_nouveau:dominion_wand',
+    'astralsorcery:wand',
+    'astralsorcery:linking_tool',
     'betterp2p:advanced_memory_card',
-    /* //<M-R>
-    'botania:dreamwood_wand',
-    'botania:obedience_stick',
-    'botania:twig_wand',
-    */
+    'caverns_and_chasms:tuning_fork',
     'create:wrench',
-    //'crossroads:omnimeter', //<M-R>
-    /* //<M-R>
-    'essentials:circuit_wrench',
-    'essentials:linking_tool',
-    'essentials:wrench',
-    */
+    'faunaandorchestra:baton',
     'fluxnetworks:flux_configurator',
     'functionalstorage:configuration_tool',
     'functionalstorage:linking_tool',
+    'immersive_furniture:mallet',
+    'littletiles:wrench',
+    'neovitae:node_router',
+    'neovitae:ritual_reader',
+    'oritech:wrench',
+    'oritech:target_designator',
+    'oritechthings:advanced_target_designator',
+    'pneumaticcraft:camo_applicator',
     'pneumaticcraft:logistics_configurator',
     'pneumaticcraft:pneumatic_wrench',
+    'spectrum:paintbrush',
+    'supplementaries:wrench',
+    'tfmg:electricians_wrench',
+    'tfmg:screwdriver',
+    'thaumaturge:golem_bell',
+    'tracks:suspension_key'
     /* //<M-R>
+    'ad_astra:wrench',
+    'botania:dreamwood_wand',
+    'botania:obedience_stick',
+    'botania:twig_wand',
+    'crossroads:omnimeter',
+    'essentials:circuit_wrench',
+    'essentials:linking_tool',
+    'essentials:wrench',
     'rats:cheese_stick',
     'rats:patrol_staff',
     'rats:radius_stick',
     'refurbished_furniture:wrench',
-   */
-    'supplementaries:wrench',
-    //'thermal:wrench' //<M-R>
+    'thermal:wrench'
   ]);
 
   // Unify cheeses
