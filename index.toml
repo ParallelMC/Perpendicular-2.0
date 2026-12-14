@@ -134,7 +134,7 @@ hash = "935c9d91fee3d74a6b6c06d18510f2ccba2fdd66ff769b07fe09cc8752d403b8"
 
 [[files]]
 file = "config/figura.json"
-hash = "b5ae6e664c45562ae2b708b488abe247d2b8bf596dd71179bf7eb5b20f070f30"
+hash = "519a5b99e7087591202a74bb4bf115d23a455845108f1a73985473d9ff770ddd"
 
 [[files]]
 file = "config/fluxnetworks-server.toml"
