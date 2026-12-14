@@ -246,7 +246,7 @@ hash = "d18c7fdaa52b97b82573aebd448b554d109cac31c16012e1c6ccc52fafd697a3"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "c278c2c6fa82c7a2995ad76d07eca830d56bbb9495bf98d11f4de1b0b83a1a08"
+hash = "33b90df97f7f650f3523e6941b7ac46c5ae0cac2417da7a2e26c914be0daf2dc"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -395,6 +395,10 @@ hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 [[files]]
 file = "defaultconfigs/openpartiesandclaims-expired-claim-config.toml"
 hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
+
+[[files]]
+file = "kubejs/assets/perpendicular/lang/en_us.json"
+hash = "05bb2b77fe2c62c9bc2da2104837523513aaeb62140c0ce7a199b6455447a5e5"
 
 [[files]]
 file = "kubejs/server_scripts/dungeon_loot.js"
