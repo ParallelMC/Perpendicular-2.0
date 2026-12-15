@@ -1,13 +1,13 @@
 name = "Reconnectible Chains"
-filename = "connectiblechains-2.7.0-1.21.1-neoforge.jar"
+filename = "connectiblechains-2.6.1-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9949a98b6a0e435381424d79880e4420c9cd442b"
+hash = "0380d98765d20269c91deb3a88e5d76240a35f21"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10271702
+file-id = 9820289
 project-id = 1451848

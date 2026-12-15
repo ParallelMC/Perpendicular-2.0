@@ -2179,7 +2179,7 @@ metafile = true
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
-hash = "29a5f1fc5bea56bd33a7fd5a3add430556fd611a4b38b1b32ce58808fdd87140"
+hash = "99bf66191f989bf4b946684e62e608b3e4400afb91f9f82d9494c0adc74adeb9"
 metafile = true
 
 [[files]]
