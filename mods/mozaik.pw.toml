@@ -1,0 +1,13 @@
+name = "mozaik"
+filename = "mozaik-neoforge-1.21.1-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f3a9cb0be2a8dc841c07ce7d650f134440b19d95"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8992279
+project-id = 1674791

@@ -1,0 +1,13 @@
+name = "Foxes & Stuff"
+filename = "foxesstuff-neoforge-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cc2f44caf4d346046fe96292d44800edd6e13d01"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9321128
+project-id = 1730525

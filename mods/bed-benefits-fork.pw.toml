@@ -1,0 +1,13 @@
+name = "Bed Benefits [Fork]"
+filename = "bed_benefits-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d599463252826e7e07a255f1f318d3c432048c19"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8097796
+project-id = 1544672

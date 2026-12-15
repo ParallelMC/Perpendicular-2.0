@@ -1,0 +1,12 @@
+name = "SkinTotem"
+side = "client"
+filename = "skintotem-neoforge-1.0.1-1.21.1.jar"
+
+[update.curseforge]
+file-id = 8351505
+project-id = 1594275
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "6600c53d4a4d75eb236efe7c33d5865b023500fa"

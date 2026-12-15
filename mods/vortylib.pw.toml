@@ -1,0 +1,13 @@
+name = "VortyLib"
+filename = "vortylib-neoforge-1.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6f4957c3b0a0b14f1df147127679bdb04b2491f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10315208
+project-id = 1578928

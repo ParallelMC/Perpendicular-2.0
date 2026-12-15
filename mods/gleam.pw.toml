@@ -1,0 +1,12 @@
+name = "Gleam"
+side = "client"
+filename = "Gleam-1.21.1-1.1.0.0-NeoForge.jar"
+
+[update.curseforge]
+file-id = 8866536
+project-id = 1680660
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "6c0f3eff7fddf4ceab7bdf4f1ddc8bb03c8a22d6"
