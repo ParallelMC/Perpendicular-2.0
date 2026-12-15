@@ -9,6 +9,10 @@ file = "config/Advancedperipherals/world.toml"
 hash = "ac77f45f66fdf15e304cab406c467dec8db02b72b88f438c456b34b729561819"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8"
+
+[[files]]
 file = "config/adorablehamsterpets/main.toml"
 hash = "82799f5c9132d622e789f00df923a46fcfd53abf3915ae13a263dab8e33a4ed0"
 
@@ -294,7 +298,7 @@ hash = "9ff648adb37e981e3c064df2ea840d7a740d89397cfb7c58f428d6dbd0424b37"
 
 [[files]]
 file = "config/stylisheffects-client.toml"
-hash = "58a2387b1b19971f54da1b6014b371a81f357ec014c3de5ccdaedeae8ba9d944"
+hash = "c6f444d772580c79d8e7e4352419c5cc7c53724f11a429773e9b08a1e67875fe"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -511,6 +515,11 @@ hash = "22032cb4b76baf8c1bbedc5c0d71f8713034b4f88386e7090e58b5c50b9f1795"
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
 hash = "080f71eb7923d39fdf97ed1880ddc79e0c636a267f3f0cb9a27731f84810e3af"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "ee096237cb56c7923b21340657cf9e041230875c837ff5ce02bf8e747dcccd7c"
 metafile = true
 
 [[files]]
@@ -936,11 +945,6 @@ metafile = true
 [[files]]
 file = "mods/coroutil.pw.toml"
 hash = "8ff227007d3ea2f499193f04410000892bcc35b87572ae74d3f19494c6572368"
-metafile = true
-
-[[files]]
-file = "mods/cosmetic-armor-reworked.pw.toml"
-hash = "b65ee01fec17228645121952de6dec75053b0b4c59a8c8036d6fa7829819f3f9"
 metafile = true
 
 [[files]]
