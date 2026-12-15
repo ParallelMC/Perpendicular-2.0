@@ -204,10 +204,10 @@ ServerEvents.recipes(event => {
     //'sullysmod:grindstone_polishing/cataclysm/polished_endstone_from_endstone', //<M-R>
     /somemoreblocks.*shingles/,
     ///bbb:.*ladder/, //<M-R>
-    'twigs:cracked_bricks',
-    'twigs:cracked_polished_tuff_bricks',
-    'twigs:cracked_polished_calcite_bricks',
-    'somemoreblocks:amethyst_bricks',
+    // 'twigs:cracked_bricks', //<M-R>
+    // 'twigs:cracked_polished_tuff_bricks', //<M-R>
+    // 'twigs:cracked_polished_calcite_bricks', //<M-R>
+    'somemoreblocks:amethyst_bricks', 
     'somemoreblocks:cracked_amethyst_bricks',
     'somemoreblocks:cut_amethyst',
     'somemoreblocks:cracked_cut_amethyst',
@@ -226,7 +226,7 @@ ServerEvents.recipes(event => {
     // Copper blocks
     /friendsandfoes:.*copper_button/,
     /friendsandfoes:.*lightning_rod/,
-    /twigs:.*copper_pillar/,
+    // /twigs:.*copper_pillar/, //<M-R>
 
     //Misc entities
     //'tconstruct:gadgets/fancy_frame/clear', //<M-R>
@@ -476,10 +476,10 @@ ServerEvents.recipes(event => {
     'caverns_and_chasms:mossy_cobblestone_brick_slab',
     'caverns_and_chasms:mossy_cobblestone_brick_wall',
     //'v_slab_compat:caverns_and_chasms/mossy_cobblestone_brick_vertical_slab', //<M-R>
-    'twigs:mossy_bricks',
-    'twigs:mossy_brick_stairs',
-    'twigs:mossy_brick_slab',
-    'twigs:mossy_brick_wall',
+    // 'twigs:mossy_bricks', //<M-R>
+    // 'twigs:mossy_brick_stairs', //<M-R>
+    // 'twigs:mossy_brick_slab', //<M-R>
+    // 'twigs:mossy_brick_wall', //<M-R>
     //'v_slab_compat:twigs/mossy_brick_vertical_slab', //<M-R>
     'create:diorite_pillar',
     'create:cut_diorite_bricks',
@@ -525,10 +525,10 @@ ServerEvents.recipes(event => {
     'create:cut_tuff_brick_slab',
     'create:cut_tuff_brick_wall',
     //'v_slab_compat:create/cut_tuff_brick_vertical_slab', //<M-R>
-    'twigs:polished_tuff_bricks',
-    'twigs:polished_tuff_brick_stairs',
-    'twigs:polished_tuff_brick_slab',
-    'twigs:polished_tuff_brick_wall',
+    // 'twigs:polished_tuff_bricks', //<M-R>
+    // 'twigs:polished_tuff_brick_stairs', //<M-R>
+    // 'twigs:polished_tuff_brick_slab', //<M-R>
+    // 'twigs:polished_tuff_brick_wall', //<M-R>
     //'v_slab_compat:twigs/polished_tuff_brick_vertical_slab', //<M-R>
     'caverns_and_chasms:polished_tuff',
     'caverns_and_chasms:polished_tuff_stairs',
@@ -538,9 +538,9 @@ ServerEvents.recipes(event => {
     'create:polished_cut_tuff_slab',
     'create:polished_cut_tuff_wall',
     //'v_slab_compat:create/polished_cut_tuff_vertical_slab', //<M-R>
-    'twigs:polished_tuff',
-    'twigs:polished_tuff_stairs',
-    'twigs:polished_tuff_slab',
+    // 'twigs:polished_tuff', //<M-R>
+    // 'twigs:polished_tuff_stairs', //<M-R>
+    // 'twigs:polished_tuff_slab', //<M-R>
     'architects_palette:tuff_pillar',
     'create:tuff_pillar',
     'create:cut_calcite_bricks',
@@ -548,10 +548,10 @@ ServerEvents.recipes(event => {
     'create:cut_calcite_brick_slab',
     'create:cut_calcite_brick_wall',
     //'v_slab_compat:create/cut_calcite_brick_vertical_slab', //<M-R>
-    'twigs:polished_calcite_bricks',
-    'twigs:polished_calcite_brick_stairs',
-    'twigs:polished_calcite_brick_slab',
-    'twigs:polished_calcite_brick_wall',
+    // 'twigs:polished_calcite_bricks', //<M-R>
+    // 'twigs:polished_calcite_brick_stairs', //<M-R>
+    // 'twigs:polished_calcite_brick_slab', //<M-R>
+    // 'twigs:polished_calcite_brick_wall', //<M-R>
     //'v_slab_compat:twigs/polished_calcite_brick_vertical_slab', //<M-R>
     'caverns_and_chasms:polished_calcite',
     'caverns_and_chasms:polished_calcite_stairs',
@@ -561,9 +561,9 @@ ServerEvents.recipes(event => {
     'create:polished_cut_calcite_slab',
     'create:polished_cut_calcite_wall',
     //'v_slab_compat:create/polished_cut_calcite_vertical_slab', //<M-R>
-    'twigs:polished_calcite',
-    'twigs:polished_calcite_stairs',
-    'twigs:polished_calcite_slab',
+    // 'twigs:polished_calcite', //<M-R>
+    // 'twigs:polished_calcite_stairs', //<M-R>
+    // 'twigs:polished_calcite_slab', //<M-R>
     'architects_palette:calcite_pillar',
     'create:calcite_pillar',
     'architects_palette:polished_packed_ice',
