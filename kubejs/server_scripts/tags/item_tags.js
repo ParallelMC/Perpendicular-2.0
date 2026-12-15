@@ -130,39 +130,61 @@ ServerEvents.tags('item', event => {
   //event.add('c:ores/uranium', 'alexscaves:radrock_uranium_ore'); //<M-R>
 
   // -----------------
-  // Curios
+  // Curios and accessories
   // -----------------
-  
-  // AE2 terminals don't work with hotkey in curios slot
-  //event.remove('curios:curio', 'expatternprovider:wireless_ex_pat'); //<M-R>
-  
-  // Move prestigious palm to hand slot
-  //event.remove('curios:charm', 'eidolon:prestigious_palm') //<M-R>
-  //event.add('curios:hands', 'eidolon:prestigious_palm') //<M-R>
 
-  // Configure curios to fit in a few different slots
+  // Add dedicated slot for wireless terminals
+  const wirelessTerminals = [
+    /ae2:wireless.*terminal/,
+    'merequester:wireless_requester_terminal',
+    /ae2wtlib:wireless.*terminal/,
+    'extendedae:wireless_ex_pat',
+    'advanced_ae:wireless_quantum_crafter_terminal'
+  ]
+  wirelessTerminals.forEach((entry) => {
+    event.remove('curios:curio', entry)
+    event.add('curios:wireless_terminal', entry)
+  });
+  
+  // Restrict portable AE2 cells to the main inventory, for consistency with the AE2 addons
   event.remove('curios:curio', [
+    /ae2:portable_item_cell/,
+    /ae2:portable_fluid_cell/
+  ]);
+
+  // Allow glasses in both the face and head slots
+  event.add('curios:face', [
+    'advancedperipherals:smart_glasses',
+    'advancedperipherals:smart_glasses_netherite',
+    'create:goggles',
+    'thaumaturge:goggles_revealing'
+  ]);
+
+  event.add('curios:head', [
+    'spectrum:glow_vision_goggles'
+  ]);
+
+  // Restrict backpacks to the curios back slot
+  event.remove('accessories:back', [
+    /sophisticatedbackpacks:.*backpack/
+  ]);
+
+  // Add more options for the waist and talisman slots
+  event.remove('curios:hands', 'netherman:chance_totem')
+  event.remove('curios:ring', 'netherman:chance_totem')
+  event.remove('curios:curio', 'pneumaticcraft:memory_stick')
+  event.add('curios:belt', 'pneumaticcraft:memory_stick')
+  event.add('curios:charm', 'pneumaticcraft:memory_stick')
+  event.add('curios:waist', [
     'pneumaticcraft:memory_stick',
-    //'ad_astra_giselle_addon:oxygen_can', //<M-R>
-    //'ad_astra_giselle_addon:netherite_oxygen_can' //<M-R>
+    'supplementaries:quiver',
+    'supplementaries:key'
   ]);
-
-  event.add('curios:back', [
-    //'ad_astra_giselle_addon:oxygen_can', //<M-R>
-    //'ad_astra_giselle_addon:netherite_oxygen_can' //<M-R>
-  ]);
-
-  event.add('curios:bundle', [
-    //'crossroads:leyden_jar', //<M-R>
+  event.add('curios:talisman', [
     'pneumaticcraft:memory_stick',
-    //'ad_astra_giselle_addon:oxygen_can', //<M-R>
-    //'ad_astra_giselle_addon:netherite_oxygen_can' //<M-R>
+    'minecraft:totem_of_undying',
+    'friendsandfoes:totem_of_freezing',
+    'friendsandfoes:totem_of_illusion',
+    'netherman:chance_totem'
   ]);
-  
-  event.add('curios:belt', [
-    //'crossroads:leyden_jar', //<M-R>
-    'pneumaticcraft:memory_stick'
-  ])
-
-  //event.add('curios:spellbook', 'aether_redux:solar_emblem') //<M-R>
 });

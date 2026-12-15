@@ -409,6 +409,14 @@ file = "defaultconfigs/openpartiesandclaims-expired-claim-config.toml"
 hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 
 [[files]]
+file = "kubejs/assets/accessories/lang/en_us.json"
+hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
+
+[[files]]
+file = "kubejs/assets/curios/lang/en_us.json"
+hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
+
+[[files]]
 file = "kubejs/assets/perpendicular/lang/en_us.json"
 hash = "cb11cf04649a30fbe6ad8d001c38df1375438d61e7b8df33a172551ad34e24ac"
 
@@ -518,7 +526,7 @@ hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "22032cb4b76baf8c1bbedc5c0d71f8713034b4f88386e7090e58b5c50b9f1795"
+hash = "377c9a5a2886828ba6db0bb7ebbd4db97db1c6f2d7906f34b27c8e3171189e8f"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
