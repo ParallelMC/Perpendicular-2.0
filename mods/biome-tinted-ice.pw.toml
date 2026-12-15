@@ -1,0 +1,12 @@
+name = "Biome Tinted Ice"
+side = "client"
+filename = "biometintedice-1.21.1_1.0.1.jar"
+
+[update.curseforge]
+file-id = 9001060
+project-id = 1701534
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "4be7d38c50f5009601d5be1d7f8ebc8963c0937e"

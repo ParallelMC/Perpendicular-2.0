@@ -1,0 +1,12 @@
+name = "Arrow Accuracy"
+side = "client"
+filename = "arrowaccuracy-neoforge-1.21.1-1.0.2.jar"
+
+[update.curseforge]
+file-id = 10203513
+project-id = 1769278
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "247ddb1801125e3b416f19647c34093b026095fc"

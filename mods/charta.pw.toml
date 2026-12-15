@@ -1,0 +1,13 @@
+name = "Charta"
+filename = "charta-neoforge-1.21.1-1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8a86e06ff70316499d9d7ea6239b5ae645a733e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8029373
+project-id = 1150549

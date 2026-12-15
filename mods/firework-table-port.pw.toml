@@ -1,0 +1,13 @@
+name = "Firework Table port"
+filename = "firework_table-neoforge-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2de8999f243e19fbaf9e30e8b88f592bf0efd7e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9956655
+project-id = 1716470

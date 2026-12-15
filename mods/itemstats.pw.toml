@@ -1,0 +1,13 @@
+name = "Item Stat Tracker"
+filename = "itemstats-1.2.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db925e4f934c5957898cd8391ac09e5e9e664d01"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9676342
+project-id = 1362799
