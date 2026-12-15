@@ -102,7 +102,7 @@ hash = "801f639e552c1acbb2444fb19ff8501237b64af859cda89376f6712e8d8390b7"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "ce17bc91f57a9c88f77ba84c24128a289cfbde4d798e63890e166c49b311b2a8"
+hash = "c133ff594ff2b8512803d389bf39af8da9a734bec32a16c3b3734b4bd6b7afc6"
 
 [[files]]
 file = "config/darkerdepths-common.toml"
