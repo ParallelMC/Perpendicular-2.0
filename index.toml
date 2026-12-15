@@ -74,7 +74,7 @@ hash = "14deff04e2067a4a36af2780dfa8661ebfdfd46798df0ef02232de78b33b8f2a"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "3c11d79c38391e860ed1b7d118abfccbcbcf478b6294bd08baf5fb77c52b7ddc"
+hash = "9aa37bab098a9fe504f05ac19d22c79307ae0b08697d8e37c7d1c1d37c8c5a92"
 
 [[files]]
 file = "config/bobby.conf"
@@ -250,7 +250,7 @@ hash = "d18c7fdaa52b97b82573aebd448b554d109cac31c16012e1c6ccc52fafd697a3"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "33b90df97f7f650f3523e6941b7ac46c5ae0cac2417da7a2e26c914be0daf2dc"
+hash = "fc3171b2580ac1fc85894a8491d01e9b51b2a741dd7b7052671ec0488d83cf2b"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -462,7 +462,7 @@ hash = "5f3d4840cca186725b969ff6bd94d3a1d9f48c047063cbeb695497538178ffda"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "62e89bc352a5454418f6f1f4c21c1c692b74e45b4bc47d023183550ecda66704"
+hash = "6f8be39a5a4ae5292edea72f3ccd94d5fab03cd25e9592535de7769af9369191"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
