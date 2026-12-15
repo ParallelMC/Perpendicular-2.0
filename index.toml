@@ -121,17 +121,10 @@ file = "config/eccentrictome-common.toml"
 hash = "2bb3e4af7d94c4cc681da3dd1a98eb8aa3fefe1d9d25bb14702f9bcfe5db7cf3"
 
 [[files]]
-<<<<<<< HEAD
 file = "config/emi.css"
-hash = "3d4d66b4a187e97db11af2924134383565753a20e8c6fda50ac5ededd82ea916"
+hash = "ffd438ca6cecb6bd9e3fb7a22ab1b8ff9cd83ca0cc3cdd611fd71db0b36f493e"
 
 [[files]]
-file = "config/enderscape.json5"
-hash = "ca0521eff909c2af2e0f03572baa3f0f2b831b2dca469725ee23186f176f96cd"
-
-[[files]]
-=======
->>>>>>> 238b586965b6b3fcfe0146e967f89fefce13d95a
 file = "config/farmersdelight-common.toml"
 hash = "43b34ec4f80d2441816354fe468b85d5cd9806f4dfdbbf39e3f22ed7aabb0251"
 
@@ -549,13 +542,13 @@ hash = "080f71eb7923d39fdf97ed1880ddc79e0c636a267f3f0cb9a27731f84810e3af"
 metafile = true
 
 [[files]]
-<<<<<<< HEAD
-file = "mods/accessories.pw.toml"
-hash = "ee096237cb56c7923b21340657cf9e041230875c837ff5ce02bf8e747dcccd7c"
-=======
 file = "mods/accents.pw.toml"
 hash = "11da2aa30505fd7dc41ba5da2d9dab91b3f98bb68c8ceefc950d78f160b15723"
->>>>>>> 238b586965b6b3fcfe0146e967f89fefce13d95a
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "ee096237cb56c7923b21340657cf9e041230875c837ff5ce02bf8e747dcccd7c"
 metafile = true
 
 [[files]]
