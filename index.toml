@@ -106,7 +106,7 @@ hash = "801f639e552c1acbb2444fb19ff8501237b64af859cda89376f6712e8d8390b7"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "380ac112ed69be4b1c6fb7421172ac8345133d8e92eb24460f3d7e532083dae8"
+hash = "ce17bc91f57a9c88f77ba84c24128a289cfbde4d798e63890e166c49b311b2a8"
 
 [[files]]
 file = "config/darkerdepths-common.toml"
@@ -410,7 +410,15 @@ hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 
 [[files]]
 file = "kubejs/assets/perpendicular/lang/en_us.json"
-hash = "05bb2b77fe2c62c9bc2da2104837523513aaeb62140c0ce7a199b6455447a5e5"
+hash = "cb11cf04649a30fbe6ad8d001c38df1375438d61e7b8df33a172551ad34e24ac"
+
+[[files]]
+file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
+hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
+
+[[files]]
+file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
+hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
 
 [[files]]
 file = "kubejs/server_scripts/dungeon_loot.js"

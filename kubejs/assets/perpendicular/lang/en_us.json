@@ -1,4 +1,5 @@
 {
+    "curios.identifier.wireless_terminal": "Wireless Terminal",
     "enchantment.astralsorcery.scorching_heat" : "Scorching Heat",
     "enchantment.dimdoors.rending.desc" : "Gives the tool a chance to drop an unravelled version of the block it breaks. Level 2 increases the mining tier of the tool by 1.",
     "enchantment.dimdoors.string_theory.desc" : "Enchantment not yet implemented",
