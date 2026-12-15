@@ -97,6 +97,10 @@ file = "config/crash_assistant/config.toml"
 hash = "d2c8c58c1007ef40eb5359b0cf1ff7b9fe9cddc24a3b5aa0314b08511cccb44e"
 
 [[files]]
+file = "config/createrailwaysnavigator-client.toml"
+hash = "3288191f2b8accb20195df5ef41ffdcf00af6a2d7705f82e58d0b365d78a544d"
+
+[[files]]
 file = "config/crepperoverhaul-client.jsonc"
 hash = "801f639e552c1acbb2444fb19ff8501237b64af859cda89376f6712e8d8390b7"
 
@@ -221,6 +225,10 @@ file = "config/morphtool-common.toml"
 hash = "f4401b55faa009dabef6d6be360ca2e08517431b08e45df1c5216745eea20069"
 
 [[files]]
+file = "config/neovitae/hud_elements.json"
+hash = "3ab101c1a221d6ef7399c3ac3779f328650b1a5dcff035346f0045d78bd1f058"
+
+[[files]]
 file = "config/netherexp-common.toml"
 hash = "5147df6baea542bc2127416595b15fcb0f70802821a3c3655293a49f7ae29271"
 
@@ -253,8 +261,16 @@ file = "config/personality-client.toml"
 hash = "f1271233c4be74be5fdde8de7fd15c32b72f558ec963c363f1179112422cc8bd"
 
 [[files]]
+file = "config/pneumaticcraft-client.toml"
+hash = "927ada88f72f17f8280132ac51ae58bae8fc5d93358f359807bd5c51b0714f11"
+
+[[files]]
 file = "config/pneumaticcraft-common.toml"
 hash = "d18c7fdaa52b97b82573aebd448b554d109cac31c16012e1c6ccc52fafd697a3"
+
+[[files]]
+file = "config/pneumaticcraft/PneumaticArmorHUDLayout.cfg"
+hash = "ff2d3e79eb8aac3004ba0e41508bdba0185176840ae630dff22db1dc852c321a"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -298,7 +314,7 @@ hash = "9ff648adb37e981e3c064df2ea840d7a740d89397cfb7c58f428d6dbd0424b37"
 
 [[files]]
 file = "config/stylisheffects-client.toml"
-hash = "c6f444d772580c79d8e7e4352419c5cc7c53724f11a429773e9b08a1e67875fe"
+hash = "df27322eee233928e0c230e05c42d32fffa2a2b5527c3c584a5e3e55953236a9"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -309,12 +325,20 @@ file = "config/supplementaries-common.toml"
 hash = "65b3b1a6738b19636421919f6eb6ffcf7c13a2bea98b6fb666d981fb781199f8"
 
 [[files]]
+file = "config/thaumaturge-client.toml"
+hash = "8c32d82973099d832355b9c949e1357156ed191e455eb95194c79ee6c3805217"
+
+[[files]]
 file = "config/vista-client.toml"
 hash = "bf041a23e167e33d0b436dc1ae5f9a7acdcb4f9e1da9223f9f76c7759ef31ad8"
 
 [[files]]
 file = "config/vista-common.toml"
 hash = "9d5fd8689ddadbf6f078e1532704bec1174f17ec638dc1739d4d384112187d45"
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "20871ef791ce01c3c23ef067c9600d3f24d2416905ca1ebb53cc321cec113f85"
 
 [[files]]
 file = "config/vortylib-client.toml"

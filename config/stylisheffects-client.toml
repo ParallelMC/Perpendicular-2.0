@@ -17,7 +17,7 @@
 		#Default Value: 5
 		# Default: 5
 		# Range: 1 ~ 255
-		max_columns = 5
+		max_columns = 3
 		#Space between individual effect widgets on y-axis.
 		#Default Value: 1
 		# Default: 1
@@ -43,7 +43,7 @@
 		respect_hide_particles = false
 		#Exclude certain menus from showing active status effects. Useful when effect icons overlap with other screen elements.
 		#Default Value: [curios:curios_container, tconstruct:*, mekanism:*]
-		menu_blacklist = ["curios:curios_container", "tconstruct:*", "mekanism:*", "accessories:*", "sophisticatedbackpacks:backpack"]
+		menu_blacklist = ["curios:curios_container", "tconstruct:*", "mekanism:*", "accessories:*", "sophisticatedbackpacks:backpack", "advancedae:quantum_armor_config", "thaumaturge:*", "zetter:easel_container", "pneumaticcraft:*"]
 		#Maximum amount of status effects rendered in a single column.
 		#Default Value: 255
 		# Default: 255
@@ -66,7 +66,7 @@
 		#This setting might not be respected when not enough screen space is available. To force this setting disable "allow_fallback".
 		#Default Value: GUI_COMPACT
 		#Allowed Values: NONE, GUI_SMALL, GUI_COMPACT, INVENTORY_COMPACT, INVENTORY_FULL_SIZE
-		renderer_type = "INVENTORY_FULL_SIZE"
+		renderer_type = "INVENTORY_COMPACT"
 
 	[renderers.gui_renderer]
 		#Prevent status effects with infinite duration from showing.
@@ -99,7 +99,7 @@
 		scale = 4.0
 		#Respect vanilla's "hideParticles" flag which prevents a status effect from showing when set via commands.
 		#Default Value: true
-		respect_hide_particles = false
+		respect_hide_particles = true
 		#Maximum amount of status effects rendered in a single column.
 		#Default Value: 255
 		# Default: 255
@@ -107,7 +107,7 @@
 		max_rows = 255
 		#Allow effect renderer to fall back to a more compact version (when available) if not enough screen space exists. Otherwise effect widgets might run off-screen.
 		#Default Value: false
-		allow_fallback = true
+		allow_fallback = false
 		#Screen side to render status effects on.
 		#Default Value: RIGHT
 		#Allowed Values: LEFT, RIGHT
@@ -116,7 +116,7 @@
 		#Default Value: 3
 		# Default: 3
 		# Range: > 0
-		offset_x = 3
+		offset_x = 45
 		#Effect renderer to be used.
 		#This setting might not be respected when not enough screen space is available. To force this setting disable "allow_fallback".
 		#Default Value: GUI_COMPACT

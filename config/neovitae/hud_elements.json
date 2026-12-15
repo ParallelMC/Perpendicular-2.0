@@ -1,0 +1,22 @@
+{
+  "neovitae:altar_divination": [
+    0.008,
+    0.22
+  ],
+  "neovitae:altar_seer": [
+    0.008,
+    0.22
+  ],
+  "neovitae:incense_altar": [
+    0.008,
+    0.4
+  ],
+  "neovitae:spiritus_aura": [
+    0.008,
+    0.48
+  ],
+  "neovitae:holding": [
+    0.008,
+    0.6
+  ]
+}
