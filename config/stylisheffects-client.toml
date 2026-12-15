@@ -99,7 +99,7 @@
 		scale = 4.0
 		#Respect vanilla's "hideParticles" flag which prevents a status effect from showing when set via commands.
 		#Default Value: true
-		respect_hide_particles = true
+		respect_hide_particles = false
 		#Maximum amount of status effects rendered in a single column.
 		#Default Value: 255
 		# Default: 255
@@ -107,7 +107,7 @@
 		max_rows = 255
 		#Allow effect renderer to fall back to a more compact version (when available) if not enough screen space exists. Otherwise effect widgets might run off-screen.
 		#Default Value: false
-		allow_fallback = false
+		allow_fallback = true
 		#Screen side to render status effects on.
 		#Default Value: RIGHT
 		#Allowed Values: LEFT, RIGHT

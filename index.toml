@@ -314,7 +314,7 @@ hash = "9ff648adb37e981e3c064df2ea840d7a740d89397cfb7c58f428d6dbd0424b37"
 
 [[files]]
 file = "config/stylisheffects-client.toml"
-hash = "df27322eee233928e0c230e05c42d32fffa2a2b5527c3c584a5e3e55953236a9"
+hash = "4b580832d006f21360904b3c0e92600eb3f6a3ec080385801208af5ccca398df"
 
 [[files]]
 file = "config/supplementaries-client.toml"
