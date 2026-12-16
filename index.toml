@@ -570,7 +570,7 @@ hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "ffd1774705c11d542edd91529514d300d6ebac9a3f697cb5487db9fbce279925"
+hash = "c357cea6dbc781da2b09a792404f97dd3e3453a75bd4870de83a1a6538180e40"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"

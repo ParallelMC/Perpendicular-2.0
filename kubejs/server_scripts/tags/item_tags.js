@@ -33,7 +33,7 @@ ServerEvents.tags('item', event => {
 
   // Eccentric Tome books
   event.add('perpendicular:tomes', [
-    'patchouli:book',
+    'patchouli:guide_book',
     'aether:book_of_lore',
     'ae2:guide',
     'aquamirae:logbook',
