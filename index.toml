@@ -206,7 +206,7 @@ hash = "29cb47b04e4df98d2333e8086cb3bd54918ef88dd01bdd9105a1ed4633af673c"
 
 [[files]]
 file = "config/item_descriptions.toml"
-hash = "2ffa9864d45f11cebaa3c191ad0b8529618a5a5417763820a10a9ef21f843b3d"
+hash = "4cef421c0870153db34fd1c6c2c12f049e08a8ead1a0e91467c5c9560b5747b5"
 
 [[files]]
 file = "config/lmft.json"
@@ -450,7 +450,7 @@ hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
 
 [[files]]
 file = "kubejs/assets/perpendicular/lang/en_us.json"
-hash = "cb11cf04649a30fbe6ad8d001c38df1375438d61e7b8df33a172551ad34e24ac"
+hash = "9a1d6b5940275fe6164cd72347b32ea1fe77a1ecb06e990cd322eafdd5dc05e9"
 
 [[files]]
 file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"

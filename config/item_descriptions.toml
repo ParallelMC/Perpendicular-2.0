@@ -17,7 +17,7 @@ addToRecipeViewers = false
 [hint]
 	# When descriptions on an item are not visible, show a tooltip with the default text 'Show more' and the keybind.
 	# default: false
-	enabled = false
+	enabled = true
 	# Show keybinds in hint text.
 	# default: true
 	show_keybinds = true
