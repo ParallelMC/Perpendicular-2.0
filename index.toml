@@ -298,7 +298,7 @@ hash = "b1c986e16f374fcbe9cd0f8a19327af34fa0e2feacbadb63cc3781bcf7b4d912"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
-hash = "1082710ca2089af6ff466a4e7536f105038370add4f3f0cf94f011b041bf9cce"
+hash = "a27a808ecf7e12cb45ff72a2a8b601a5820de0493c85e6f83eddec3c346fa0e4"
 
 [[files]]
 file = "config/spectrum-startup.toml"
