@@ -457,6 +457,10 @@ file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
 hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
+file = "kubejs/client_scripts/emi_cleanup.js"
+hash = "c354bb307a4ab66268517c1eea57bf4e47134e4b722890198714cd742db14bfd"
+
+[[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
 
@@ -510,7 +514,7 @@ hash = "5f3d4840cca186725b969ff6bd94d3a1d9f48c047063cbeb695497538178ffda"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "6f8be39a5a4ae5292edea72f3ccd94d5fab03cd25e9592535de7769af9369191"
+hash = "650796affec795fe5d4b07cbdad98ace3f1fcf3701a0871694a33980c21225e1"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
@@ -522,7 +526,7 @@ hash = "340efef900afaf4137fc6c7facc6863996f4b9d66e64d54456faa14e64115e77"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "2082b2b07c6800c11e04d18318dcf2838aeda4b8c47f284dfd3f0f7398b47f4b"
+hash = "7e9c04d3562e0288308244e6b83f61444c7a85e3657df0106503bec4a05b0a36"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/stonecutting.js"
@@ -546,7 +550,7 @@ hash = "32a5505ca216a31f74f7e2accffddd084bea8ad132e88344acd7890d86eca9c2"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
-hash = "82c247daa934eaf28ec741fe61d0c4eb8849d806b7995f3fd873b6cc5d939153"
+hash = "708f5a7ee1a7e3bd57e2d1404a09ec6054dc32a71e71a3187154ed906d0acac9"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"

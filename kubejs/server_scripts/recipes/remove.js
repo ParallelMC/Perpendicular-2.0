@@ -13,11 +13,16 @@ ServerEvents.recipes(event => {
     // WIP and deprecated items
     // -----------------
     'enderio:glider_wing',
+    'enderio:glider',
     //'ad_astra_giselle_addon:crafting/gravity_normalizer', //No more ad astra as a whole
 
     // -----------------
     // Nerfs
     // -----------------
+
+    // Remove SFM processing recipes
+    'sfm:printing_press',
+    'sfm:xp_goop',
 
     //This thing is really cool, But for every one placed it creates a dim just named a UUID (Like how compact did.); And it has alot of rendering crashes last I checked.
     // 'ars_nouveau:planarium', //<M-R> 
@@ -577,4 +582,6 @@ ServerEvents.recipes(event => {
 
   ].forEach((itemID) => event.remove({output: itemID}));
 
+  event.remove({type: 'sfm:printing_press'})
+  event.remove({type: ''})
 });

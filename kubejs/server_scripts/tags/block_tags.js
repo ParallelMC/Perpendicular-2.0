@@ -31,4 +31,7 @@ ServerEvents.tags('block', event => {
     'biomeswevegone:imbued_green_enchanted_wood'
   ]);
   */
+
+  // Remove SFM processing recipes
+  event.removeAll('sfm:anvil_disenchanting')
 });
