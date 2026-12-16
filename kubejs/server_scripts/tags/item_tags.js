@@ -31,6 +31,25 @@ ServerEvents.tags('item', event => {
   ]);
   */
 
+  // Eccentric Tome books
+  event.add('perpendicular:tomes', [
+    'patchouli:book',
+    'aether:book_of_lore',
+    'ae2:guide',
+    'astralsorcery:tome',
+    'neovitae:guide_book',
+    'pulsetech:datasheet',
+    'spectrum:guidebook',
+    'spectrum:imbrifier_cookbook',
+    'spectrum:imperial_cookbook',
+    'spectrum:melochites_cookbook_vol_1',
+    'spectrum:melochites_cookbook_vol_2',
+    'spectrum:brewers_handbook',
+    'spectrum:poisoners_handbook',
+    'starcatcher:starcatcher_guide',
+    'thaumaturge:thaumonomicon'
+  ]);
+
   // Morph-O-Tool wrench-like items
   event.add('perpendicular:morph_tools', [
     'advanced_ae:throughput_monitor_configurator',
@@ -42,6 +61,7 @@ ServerEvents.tags('item', event => {
     'caverns_and_chasms:tuning_fork',
     'create:wrench',
     'faunaandorchestra:baton',
+    'faunaandorchestra:legendary_baton',
     'fluxnetworks:flux_configurator',
     'functionalstorage:configuration_tool',
     'functionalstorage:linking_tool',
@@ -55,6 +75,8 @@ ServerEvents.tags('item', event => {
     'pneumaticcraft:camo_applicator',
     'pneumaticcraft:logistics_configurator',
     'pneumaticcraft:pneumatic_wrench',
+    'sfm:labelgun',
+    'sfm:network_tool',
     'spectrum:paintbrush',
     'supplementaries:wrench',
     'tfmg:electricians_wrench',

@@ -222,7 +222,7 @@ hash = "5897e7e64cdf5292208bdfb6f99b63f396507a55af5b7fc5af5687a207430b9b"
 
 [[files]]
 file = "config/morphtool-common.toml"
-hash = "f4401b55faa009dabef6d6be360ca2e08517431b08e45df1c5216745eea20069"
+hash = "d7d18a1e25f7270b2b19c67b1f61683d5ed01de9ba7a1c4e1bc8225b07961403"
 
 [[files]]
 file = "config/neovitae/hud_elements.json"
@@ -461,6 +461,14 @@ file = "kubejs/client_scripts/emi_cleanup.js"
 hash = "c354bb307a4ab66268517c1eea57bf4e47134e4b722890198714cd742db14bfd"
 
 [[files]]
+file = "kubejs/client_scripts/emi_info.js"
+hash = "b23e18ceb77c5755507df77badcb4f4f2af367c66705b142410da4ee9e6dc465"
+
+[[files]]
+file = "kubejs/client_scripts/tooltips.js"
+hash = "819af839650e94aa564c0d2ae27c48271924e9a591fb42f10d2741cbc2c0912c"
+
+[[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
 
@@ -562,7 +570,7 @@ hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "377c9a5a2886828ba6db0bb7ebbd4db97db1c6f2d7906f34b27c8e3171189e8f"
+hash = "2f5615f385a50ef5683ca9be27b39c01d3aa723c816e8d090ea1fc0d1fa7da6d"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
