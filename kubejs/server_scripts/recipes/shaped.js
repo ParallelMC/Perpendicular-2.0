@@ -74,7 +74,14 @@
           "thaumaturge":[{
             "count":1,
             "id":"thaumaturge:thaumonomicon"
-          }]
+          }],
+          "weaversparadise":[{
+            "components":{
+              "patchouli:book":"weaversparadise:weavers_manual"
+            },
+            "count":1,
+            "id":"patchouli:guide_book"
+          }],
         },
         "tome_id":"b3d880f7-3fea-4c6d-82bd-a6e4f0e7bf08"
       },
