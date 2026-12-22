@@ -84,11 +84,11 @@ ServerEvents.recipes(event => {
         }).id(`perpendicular:particle_accelerator/${recipeID}`)
     }
 
-    function atomicForge(recipeID, output, inputs, count, ticks) {
+    function atomicForge(recipeID, output, inputs, count, ticks, outputComp) {
         var items = []
         inputs.forEach(input => {
             items.push({
-                "item": input
+                "item": input,
             })
         })
         
@@ -97,7 +97,8 @@ ServerEvents.recipes(event => {
             "ingredients": items,
             "results": [{
                 "id": output,
-                "count": count 
+                "count": count,
+                "components": outputComp ? outputComp : {}
             }],
             "time": ticks
         }).id(`perpendicular:atomic_forge/${recipeID}`)
@@ -204,4 +205,15 @@ ServerEvents.recipes(event => {
 
     //I though it was funny, Please do not behead me.
     reactorFuel("the_cake_is_a_lie", "minecraft:cake", 1000)
+    
+    //Adds the AP smart chestplate tto the atomic forge, Meaning its craftable in the first place; It looks to be stable its self, Its just has a buggy lua side.
+    atomicForge("smart_chestplate_ai", "advancedperipherals:smart_chestplate", ['minecraft:netherite_chestplate', 'oritech:super_ai_chip', 'computercraft:wireless_modem_advanced'], 1, 160, {"lore":['[{"text":"Warning! This item is not technically meant to be available, So use with caution, Documentation may be inaccurate! ","color":"#00ff99"}]']})
+    atomicForge("smart_chestplate_unholy", "advancedperipherals:smart_chestplate", ['minecraft:netherite_chestplate', 'oritech:unholy_intelligence', 'computercraft:wireless_modem_advanced'], 1, 160, {"lore":['[{"text":"Warning! This item is not technically meant to be available, So use with caution, Documentation may be inaccurate! ","color":"#00ff99"}]']})
+    
+    //Adds some non-chance based ways to get these items at the cost of being more expencive (Excluding the sails, I just thought it would be nice)
+    assembler("sail_advanced", 'create:white_sail', ["minecraft:white_wool", "minecraft:white_wool", "minecraft:stick", 'create:andesite_alloy'], 8, 60)
+    assembler("spring_advanced", 'simulated:spring', ['minecraft:iron_nugget', 'minecraft:iron_nugget', 'create:iron_sheet', 'create:iron_sheet'], 4, 60)
+    assembler("engine_advanced", 'simulated:engine_assembly', ['create:brass_ingot', 'create:iron_sheet', 'create:large_cogwheel', 'create:cogwheel'], 2, 60)
+    assembler("gyroscopic_advanced", 'simulated:gyroscopic_mechanism', ['create:brass_ingot', 'create:sturdy_sheet', 'create:large_cogwheel', 'minecraft:iron_ingot'], 2, 60)
+
 })
