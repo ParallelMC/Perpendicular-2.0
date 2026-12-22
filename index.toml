@@ -518,7 +518,7 @@ hash = "8510e0363383c90994005e5e40be1e111c18d5301f1c6c5db4ce33362f4ade7e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/oritech.js"
-hash = "5f3d4840cca186725b969ff6bd94d3a1d9f48c047063cbeb695497538178ffda"
+hash = "b2ac47bc27999bdc70f86e1492adb08af58e3f869173c3ce6b6491879fc3aec8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
@@ -534,7 +534,7 @@ hash = "340efef900afaf4137fc6c7facc6863996f4b9d66e64d54456faa14e64115e77"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "7e9c04d3562e0288308244e6b83f61444c7a85e3657df0106503bec4a05b0a36"
+hash = "cd43326725b5593e8732a94dca0fbd22f6b24c13d857052cb596290b7fa253b7"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/stonecutting.js"
