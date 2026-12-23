@@ -14,4 +14,10 @@ packwiz
 *.jar
 *.url
 .github/
+/.vscode/*
+/.agents/
+/.probe/*
+/kubejs/probe/
+/kubejs/config/
+/kubejs/*/jsconfig.json
 # .github/workflows/*

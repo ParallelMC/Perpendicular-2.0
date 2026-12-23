@@ -7,3 +7,8 @@ packwiz
 /export/
 exportCurseforge.ps1
 questIds.ps1
+/.vscode/*
+/.probe/*
+/kubejs/probe/
+/kubejs/config/
+/kubejs/*/jsconfig.json
