@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": {
+        "config": {},
+        "type": "minecraft:no_op"
+      },
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.6,
+        "feature": {
+          "feature": "nomansland:yellow_birch",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

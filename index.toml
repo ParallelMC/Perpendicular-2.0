@@ -469,8 +469,384 @@ file = "kubejs/client_scripts/tooltips.js"
 hash = "819af839650e94aa564c0d2ae27c48271924e9a591fb42f10d2741cbc2c0912c"
 
 [[files]]
+file = "kubejs/data/minecraft/worldgen/biome/badlands.json"
+hash = "1913892799cfeb86f0cc0b08a85afd1d442849af56e18ad47ae2df11d67bb7fa"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/bamboo_jungle.json"
+hash = "59cb3f88d63df8e1e0dbe3f5b0e69b72f58ec351a0b0b52fa40a9f5bbb472251"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/beach.json"
+hash = "dcd0c85e7cf9d28d6015eaba8f1ba79cfc6c8cd510e1a3029a1d9c42864ffa6f"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/birch_forest.json"
+hash = "ced1953cd7eda711c0863896b3898478904f68bf45cacd8f73ecbcd50e545ddc"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/cherry_grove.json"
+hash = "eda16ed112c4f126076e6b2d8911d23ae3ca0af15e1cef888112863872e47c95"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/cold_ocean.json"
+hash = "eff1239a658990aaa52d062782030afbed84d5291adf661f2952b3979ac6073d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/dark_forest.json"
+hash = "bde53268054ef47f652488b493ca101b35f269d7c9dfc087bbf073f9b863f7bc"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_cold_ocean.json"
+hash = "d357b152cbf9ab5ec5d142f8a658afb51f8336c304487f71d225c2e00e29144d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_dark.json"
+hash = "b29e2a6d7c0dd15366f7540f588b03c23eba700aed3dfda87e52747431d25f56"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_frozen_ocean.json"
+hash = "797db0d4d75409241f7e3e11e034fbda8b2ab2f3260c3b89ebe062add8c9233c"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_lukewarm_ocean.json"
+hash = "f753f2bca48c43ba4e9235fbb60f6a83f676b9e9fa5e448ecbb3ca60e01c8547"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_ocean.json"
+hash = "e3d8c7b0ea41c1824b32bda8643dd89d4676da3d07e5c216d9c98946b49a88cf"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/desert.json"
+hash = "a19fe436130f47839d32655e2f62af6ce34f6ff21acf65d720c9002803277631"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/dripstone_caves.json"
+hash = "cd13ee1537d29f51bef81e409b55c3807fa09c852d4bc5892b036bfcb7a95d55"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/eroded_badlands.json"
+hash = "f5f9a527c8459be146c22c775ca5408a53f911b717262009eb998ee7b84b5c48"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/flower_forest.json"
+hash = "c7b390575dfd9ac91c6e9b5db16bea6d5f70383441e5601ec3a4ebb8ddc1e3ab"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/forest.json"
+hash = "95b38e4cda1d522892c95e1eee0d1a21effd4b58ae4d39f812f6b46d25330596"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/frozen_ocean.json"
+hash = "8e45e26d3663455da82b3f56341f06135f96840e6f8f181a1d3df1227341a67a"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/frozen_peaks.json"
+hash = "1927678706e8112075678ef4e91c15f5d260a0b8fabba3816691266662819766"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/frozen_river.json"
+hash = "80cb259a9316bfbb2d1186d5d54a9f20f84bd7872cc30e9b3036a3c7524378cb"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/grove.json"
+hash = "2bd8d13efc0050c63cce77e712e22c18e0d4cf88d31d7efba47d02952402bc9b"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/ice_spikes.json"
+hash = "bc8cce57693416e91f75a4cadd52f2e70dbf86838928471ebf1337d21229cbd7"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/jagged_peaks.json"
+hash = "64a5640584e793d4d88d617c815b0d676e9feb6edbec9122067b9e32746e34ea"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/jungle.json"
+hash = "03fded3b9f38bff6548c29400c0a04d4c120d917dd00d9d1e44caa05ec9019ee"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/lukewarm_ocean.json"
+hash = "b59dc008966bae061a98d33ac67a9fd0f89a50ec6c2d02c0c4bad0a94276f208"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/lush_caves.json"
+hash = "f03fdddb96acb59085eb02abb93965391b8015c48390e603a45eb2586729e790"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/mangrove_swamp.json"
+hash = "cff411e68c01860503465b42503ec9e5781c04ac5a70e8f08fef575ad2abc4b3"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/meadow.json"
+hash = "ed20e7950e0639e608a72681127f6558c28af42b313e6783e2d81714426c3641"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/mushroom_fields.json"
+hash = "246033a09e39976744baf3fa8b39fc9d06f8e41811c0864e264022bd0e5e29de"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/ocean.json"
+hash = "4715dc6a8acde9e8731ede217ad9d88f59b1df02cdb030e5bf3da0a1f160a840"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/old_growth_birch_forest.json"
+hash = "c53eefabece3cd4e47ddecd72b238caefc372938a9da9409921d79a92c8306f2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/old_growth_pine_taiga.json"
+hash = "86e2de67c6a68394992675d80bcf421cb55bbb1ca64e0e51b2aeb5c053f2f90f"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/old_growth_spruce_taiga.json"
+hash = "43caf9b799de874efc6a74dda54e9f74076a583fb8322aa7e3f0bdd1be23fdfa"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/plains.json"
+hash = "8bfb03e34326bf78306e236b3289f434e233a03f31d614edf58859b43ae12fb3"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/river.json"
+hash = "b93c5ad6bfa6136ff48426ca1a6c1a101f0dc99361d9d0c2fa06b32e2c4f760c"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/savanna.json"
+hash = "4ac9085d26a6b1c4d5e7a4cda9780df0673f6fea56b5c433ae833462923d61cb"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/savanna_plateau.json"
+hash = "a230e1b9a99b241b3f7d098dd90374366be742f5424f4b63659877dd223fe6b8"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_beach.json"
+hash = "579bcf9ec6b964bdbf1ae8bd2d8ddb47e00d2590d5e612006adc99432ca60a2a"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_plains.json"
+hash = "8c484673255473c5cd72a81884f697b4dff6673246534d75c61eba38a41d0b65"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_slopes.json"
+hash = "19f836ff93fa51d3eff88e7d4bb490934db1e31847f650446430d0333a1e004f"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/snowy_taiga.json"
+hash = "15671755cc6cb56f8ef58fd66ca5b3048cb2368d81fb7b035c9ecaf8dfe763bc"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/sparse_jungle.json"
+hash = "0fc565a862ae64187bf90193798e5fa43d62495e9cf59425b52bd3ab5c992484"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/stony_peaks.json"
+hash = "dbc706903104a9bf77944d0e85485bf6c6562c0ac478928d18d88a85faca3b6d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/stony_shore.json"
+hash = "e42f52e65c957f01118838d5b2ffcd557d88bc900f7503ce7cf7e564af4eb28d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/sunflower_plains.json"
+hash = "88eaab8943872f6be69b52d79ab3ed7c3062740341c173c7b184758845078892"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/swamp.json"
+hash = "92234985dedb488a36ff09e01448fb4cfa196cb34f262383d11388258f380935"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/taiga.json"
+hash = "184530f7eafa2da83efd83bb824035f18ef2a4669ceab221e566cfd93eb33d0b"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/warm_ocean.json"
+hash = "1152e80ca1c91bae5e4b029430d6cbebec7e5978a3ba9821695b93101ffc6857"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_forest.json"
+hash = "8c0da6f28d1137c60d83e7da5b640c15a3a66ea5c610cd1553dbe03a41f030f4"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_gravelly_hills.json"
+hash = "15b3394d3547ae6377287155884107f180a00916c0c53c7725307c81bbf0f99d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_hills.json"
+hash = "3d8dce1816e7e50f68d51e24f0ebaaa5d8835f50fda7a4bc417a6850a56159ae"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/windswept_savanna.json"
+hash = "a2f445524e4eac9b9bbc961eae7dca483f02de9c4548d7f48088195f156f08a1"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/wooded_badlands.json"
+hash = "e4fd6c3dfa68fcd5f1ad193d284c22439a7669c503e03a83a1dca1688f8f7334"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/configured_feature/flower_cherry.json"
+hash = "31a29f495a2ab09e80e18798591f7a0e87a2a66d65e3b401774e5ff1ed911eae"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/lake_lava_underground.json"
+hash = "a7f333bd23f13d4be897bf1ffd273e1b0863bd78fd266f6d5bded0c09541a348"
+
+[[files]]
+file = "kubejs/data/nomansland/worldgen/configured_feature/biome_trees/trees_cherry_grove.json"
+hash = "8e272575ffd5dd3b5e91748fb3a555a9ffd944700ee2f872b92faca97e019d29"
+
+[[files]]
+file = "kubejs/data/nomansland/worldgen/configured_feature/biome_trees/trees_snowy_taiga.json"
+hash = "8ffac5c9e42af0f94a966873f31427a10c77ba5dbd3ddfbfe55a4ea4ce81fdce"
+
+[[files]]
+file = "kubejs/data/nomansland/worldgen/configured_feature/biome_trees/trees_sunflower_plains.json"
+hash = "6378958797a387b5d8f63e634e31fde410ff09524e89169bd3514c6b707c9eba"
+
+[[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/dark_forest_vegetation.json"
+hash = "d6d93a3313cb3a60b0c5d191c5db4ca522293a999628713560abedf0ba7e4f40"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/fancy_oak_apple_01_always_apples.json"
+hash = "c5688da14f666dc2cd0355a3ada39a4dc005d8aafc1d51a5f02aa1f3f5373e12"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/fancy_oak_bees_0002_always_apples.json"
+hash = "759be01ec538ea431e2411465aa720e66296f5e4c4a7003790c7fa3c43cf7c1e"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/fancy_oak_bees_002_always_apples.json"
+hash = "5294ccf73e8b37199f401f281873197063019db61cadb70077a11b82e7ccb82a"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/fancy_oak_bees_always_apples.json"
+hash = "8058eb50bcf5bf79785dc37b91c6e07ca77a2e92ee6c87b61416e408e00844bf"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/mangrove_vegetation.json"
+hash = "280f964613508f466e840c16176cc21c6d8d840d8b795e28c2dd5ed327df14c9"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/meadow_trees.json"
+hash = "4c20a5f7496f8cec946b86f0cd6c8efdcc8a1ef3ed4a92ad77d21efe30888bc5"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_birch_and_oak.json"
+hash = "e3a07d96d1e69555bd203ccd398c0609e102d1e95926e45906714de3f8140253"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_flower_forest.json"
+hash = "37ac90a8e25efdbded7ec273e7c62d8f66b617c49cf478089cd815ed5d9d8b52"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_grove.json"
+hash = "f2baf8103a53fe3cff83762fd5fc4e0ad8dc5f0473d77932a0a0a659b5b9075f"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_jungle.json"
+hash = "9b853bc2fd2ba16b84fa02c1a5dfc5a960bd81ce277ae80e72eaa3346f035ac7"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_old_growth_pine_taiga.json"
+hash = "5281b40ed7e706c82d3de501da0e7fbc422823b78e9a6b249381973a0aff7b8e"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_old_growth_spruce_taiga.json"
+hash = "2205a4a8a388b0f53b44ab40961bed841599b4916ebb931471d2e8b51a0574e3"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_snowy_plains.json"
+hash = "6c78e818b39cc933615735c2afd727b19b784b8fd63a521a5e5f3d9c58a6af93"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_sparse_jungle.json"
+hash = "7d80173c9f9a9a772d67116276e027355d09398066ade40f0528d218f31bb052"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_swamp.json"
+hash = "0c9b77e0b9632fc43c473920706ff40ee494907aa3a388e33d68a10fd625a063"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/trees_taiga.json"
+hash = "8e755321a42160ed13bc3c0a04cdcf0b2f20a364b14e0b87244630fe07be7e51"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/dark_forest_vegetation.json"
+hash = "3727c44e21fb9e50558427572b375a4fdcd7c25da6fcb8c892e2b8dac2e559c7"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/fancy_oak_apple_01_always_apples.json"
+hash = "7b8dd0ce71512886e52c9db09f3307f5df0fe4a7722a118ca982804438a764d1"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/fancy_oak_bees_0002_always_apples.json"
+hash = "362af191ba1d6655f4bf9089c62d35af8dc5ae9bc0c4c5a83a34828cc6704e20"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/fancy_oak_bees_002_always_apples.json"
+hash = "1170fb17ec6ef85e322bbac3658723b046dec5ede2221c6dfeed354a66f6d68d"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/fancy_oak_bees_always_apples.json"
+hash = "8f65f406fb01005d01d8c64e0d2ceedb9e53231de1ffaa2ba8eb8a6a67c27cad"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_birch_and_oak.json"
+hash = "5506152e5862b34a75a0d15560c988054a97b63ff574ed51d61860bee54c9d42"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_flower_forest.json"
+hash = "56c8862b4dd064903cd3759e07166cdad51e84e3a0bca8ae06decacecf1ed5c2"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_grove.json"
+hash = "c9be5d7eeafcaf98005cb38a2fba6a9c63145fbf5a608f564a0fc7ca33dcbf54"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_jungle.json"
+hash = "fa96b2db16aad3ef901952c0314bc2695761ef44ff0dc38e5cfadb2e8497b27a"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_mangrove.json"
+hash = "baa184906e472aacb2aeac83e39da2802b6a6b7ba1af2f22322116dd1f15636c"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_meadow.json"
+hash = "e08667ec10a395918f5afe244c0d7080183887a1acabbc1c2eec5e9cedd83caa"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_old_growth_pine_taiga.json"
+hash = "4950ea340f748239ab0f09fb971071c45644693597c2e45fb250621914cb8427"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_old_growth_spruce_taiga.json"
+hash = "98e01851a68e7fa04ad0cfa67387d0ccd61beb12afec648e71d476a7e2e1f3bf"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_snowy.json"
+hash = "70307300e5ff343635a11bb78456a30c455b007a23a07ee60b99c02d0e306cf4"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_sparse_jungle.json"
+hash = "8c9dde58b73e40e3978f9a6335b19c321915bae5a709dbd4d248abf66b87b744"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_swamp.json"
+hash = "a3df4f73ae12c7388ecaa348362d087b9546715bfb0926b2b5e99e8ee3cfae35"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/trees_taiga.json"
+hash = "f30085704e044c3f7dcd8e648f569a975d230dcd1154e5424a924918d054b580"
+
+[[files]]
+file = "kubejs/data/wythers/worldgen/configured_feature/vegetation/tree/ancient_dark_oak.json"
+hash = "90c3a5dfbaaf5fd0a2e3730eec2b4593a396f837c9d421606ada63cd8127e1dc"
+
+[[files]]
+file = "kubejs/server_scripts/biome_modifiers.js"
+hash = "c43d3e71d3e646bcae772241ae353fdda39fd0bed34f2f025471cafc42160662"
 
 [[files]]
 file = "kubejs/server_scripts/dungeon_loot.js"
@@ -553,8 +929,8 @@ file = "kubejs/server_scripts/tags/README.txt"
 hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
-file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
-hash = "32a5505ca216a31f74f7e2accffddd084bea8ad132e88344acd7890d86eca9c2"
+file = "kubejs/server_scripts/tags/biome_tags.js"
+hash = "bbb91003a84d64f07f769f7dad5945fb43d30353befaa84edaad027168adbe1c"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
