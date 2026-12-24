@@ -1,0 +1,39 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "produced_lumen",
+      "type": "id"
+    },
+    {
+      "name": "produced_lumen_amount",
+      "type": "int"
+    },
+    {
+      "name": "production_attempt_multiplier",
+      "type": "float"
+    },
+    {
+      "name": "attempt_starlight_consumption",
+      "type": "float"
+    },
+    {
+      "name": "catalyst_shatter_multiplier",
+      "type": "float"
+    },
+    {
+      "name": "lumen_combination_inputs",
+      "type": {
+        "type": "map",
+        "key": "id",
+        "component": "int",
+        "min": 0
+      },
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "baseinput",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "addedinput",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "texture",
+      "type": "id"
+    },
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "effect_type",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "ev_cost",
+      "type": "int",
+      "optional": 0
+    }
+  ]
+}

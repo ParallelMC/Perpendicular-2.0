@@ -1,0 +1,48 @@
+{
+  "keys": [
+    {
+      "name": "to",
+      "role": "output",
+      "type": "optional_block_state"
+    },
+    {
+      "name": "bees",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "from",
+      "role": "input",
+      "type": "optional_block_state",
+      "default_optional": true
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "chance",
+      "type": "float",
+      "optional": 1
+    },
+    {
+      "name": "from_display",
+      "type": "ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "to_display",
+      "type": "ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "pollinates",
+      "type": "boolean",
+      "optional": false
+    }
+  ]
+}

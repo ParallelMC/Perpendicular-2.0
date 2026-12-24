@@ -1,0 +1,61 @@
+{
+  "keys": [
+    {
+      "name": "inputs",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "optional_ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "tool",
+      "role": "input",
+      "type": "ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "guaranteed_outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "chance_outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "neovitae:chance_output",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "input_fluid",
+      "role": "input",
+      "type": "nested_sized_fluid_ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "output_fluid",
+      "role": "output",
+      "type": "fluid_stack",
+      "default_optional": true
+    },
+    {
+      "name": "spiritus_costs",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "spiritus_boost",
+      "type": "boolean",
+      "optional": false
+    }
+  ]
+}

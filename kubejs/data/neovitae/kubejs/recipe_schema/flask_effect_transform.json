@@ -1,0 +1,45 @@
+{
+  "keys": [
+    {
+      "name": "outputEffects",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "neovitae:effect_duration"
+      }
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "inputEffects",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "id"
+      }
+    },
+    {
+      "name": "syphon",
+      "type": "int"
+    },
+    {
+      "name": "ticks",
+      "type": "ticks",
+      "function_names": [
+        "ticks",
+        "duration"
+      ]
+    },
+    {
+      "name": "upgradeLevel",
+      "type": "int",
+      "optional": 0
+    }
+  ]
+}

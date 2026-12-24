@@ -1,0 +1,24 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "role": "input",
+      "type": "string"
+    },
+    {
+      "name": "item",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "chance",
+      "type": "float",
+      "optional": 1
+    }
+  ]
+}

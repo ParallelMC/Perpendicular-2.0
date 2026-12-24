@@ -1,0 +1,72 @@
+{
+  "keys": [
+    {
+      "name": "products",
+      "role": "output",
+      "type": {
+        "type": "either",
+        "left": "crossroads:reagent_list",
+        "right": "crossroads:reagent"
+      }
+    },
+    {
+      "name": "reagents",
+      "role": "input",
+      "type": {
+        "type": "either",
+        "left": "crossroads:reagent_list",
+        "right": "crossroads:reagent"
+      }
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "min_temp",
+      "type": "double",
+      "default_optional": true
+    },
+    {
+      "name": "max_temp",
+      "type": "double",
+      "default_optional": true
+    },
+    {
+      "name": "heat",
+      "type": "double",
+      "default_optional": true
+    },
+    {
+      "name": "catalyst",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "charged",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "data",
+      "type": "float",
+      "default_optional": true
+    },
+    {
+      "name": "beam_element",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

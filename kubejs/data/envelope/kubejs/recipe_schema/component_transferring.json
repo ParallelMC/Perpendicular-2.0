@@ -1,0 +1,27 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "source",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "category",
+      "type": "crafting_book_category",
+      "default_optional": true
+    }
+  ]
+}

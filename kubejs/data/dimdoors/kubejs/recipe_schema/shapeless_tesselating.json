@@ -1,0 +1,30 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "weaving_time",
+      "type": "non_negative_int",
+      "function_names": [
+        "weaving_time",
+        "duration"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "to",
+      "role": "output",
+      "type": "optional_block"
+    },
+    {
+      "name": "from",
+      "role": "input",
+      "type": "ignore"
+    },
+    {
+      "name": "drop_resources",
+      "type": "boolean",
+      "optional": false,
+      "function_names": [
+        "drop_resources",
+        "dropResources"
+      ]
+    }
+  ]
+}

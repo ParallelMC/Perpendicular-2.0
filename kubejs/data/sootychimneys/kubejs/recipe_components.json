@@ -1,0 +1,16 @@
+{
+  "sootychimneys:chance_result": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item",
+        "component": "item_stack"
+      },
+      {
+        "name": "chance",
+        "component": "float",
+        "optional": true
+      }
+    ]
+  }
+}

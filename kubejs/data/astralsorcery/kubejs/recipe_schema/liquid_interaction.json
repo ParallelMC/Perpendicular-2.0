@@ -1,0 +1,31 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "ignore"
+    },
+    {
+      "name": "reactant_a",
+      "role": "input",
+      "type": "nested_sized_fluid_ingredient"
+    },
+    {
+      "name": "reactant_b",
+      "role": "input",
+      "type": "nested_sized_fluid_ingredient"
+    },
+    {
+      "name": "chance_consume_a",
+      "type": "float"
+    },
+    {
+      "name": "chance_consume_b",
+      "type": "float"
+    },
+    {
+      "name": "weight",
+      "type": "int"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "pattern",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "key",
+      "role": "input",
+      "type": "spectrum:pedestal_pattern"
+    },
+    {
+      "name": "colors",
+      "type": {
+        "type": "map",
+        "key": "id",
+        "component": "int",
+        "min": 0
+      }
+    },
+    {
+      "name": "tier",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "optional": 200,
+      "function_names": [
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "skip_recipe_remainders",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "disable_yield_upgrades",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

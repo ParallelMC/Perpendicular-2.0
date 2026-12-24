@@ -1,0 +1,36 @@
+{
+  "keys": [
+    {
+      "name": "result_cell",
+      "role": "output",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      }
+    },
+    {
+      "name": "result_component",
+      "role": "output",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      }
+    },
+    {
+      "name": "input_cell",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      }
+    },
+    {
+      "name": "input_component",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      }
+    }
+  ]
+}

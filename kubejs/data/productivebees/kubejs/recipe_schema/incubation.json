@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "processingTime",
+      "type": "non_negative_int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "time"
+      ]
+    }
+  ]
+}

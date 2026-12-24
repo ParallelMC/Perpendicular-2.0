@@ -1,0 +1,57 @@
+{
+  "keys": [
+    {
+      "name": "id",
+      "role": "output",
+      "type": "id"
+    },
+    {
+      "name": "fluid_amount",
+      "type": "positive_int"
+    },
+    {
+      "name": "max_temp",
+      "type": "float"
+    },
+    {
+      "name": "fluid",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "fluid"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "tag",
+      "role": "input",
+      "type": "fluid_tag",
+      "default_optional": true
+    },
+    {
+      "name": "count",
+      "type": "positive_int",
+      "default_optional": true
+    },
+    {
+      "name": "components",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "temp_change",
+      "type": "float",
+      "optional": 0
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

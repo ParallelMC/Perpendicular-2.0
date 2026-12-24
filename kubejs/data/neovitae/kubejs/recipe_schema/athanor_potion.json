@@ -1,0 +1,46 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "tool",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "guaranteed_outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "chance_outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "neovitae:chance_output",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "input_fluid",
+      "role": "input",
+      "type": "nested_sized_fluid_ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "output_fluid",
+      "role": "output",
+      "type": "fluid_stack",
+      "default_optional": true
+    }
+  ]
+}

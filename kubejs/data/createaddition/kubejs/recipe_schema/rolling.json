@@ -1,0 +1,40 @@
+{
+  "keys": [
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "createaddition:processing_result",
+        "min": 0
+      }
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "createaddition:processing_input"
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "non_negative_int",
+      "default_optional": true,
+      "function_names": [
+        "processing_time",
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "heat_requirement",
+      "type": "string",
+      "default_optional": true,
+      "function_names": [
+        "heat_requirement",
+        "heatRequirement"
+      ]
+    }
+  ]
+}

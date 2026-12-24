@@ -1,0 +1,36 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "catalyst",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "count_required",
+      "type": "positive_int",
+      "function_names": [
+        "count_required",
+        "count"
+      ]
+    },
+    {
+      "name": "craft_time",
+      "type": "ticks",
+      "optional": 100,
+      "function_names": [
+        "craft_time",
+        "duration"
+      ]
+    }
+  ]
+}

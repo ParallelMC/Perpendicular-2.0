@@ -1,0 +1,24 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "cauldron",
+      "role": "input",
+      "type": "block"
+    },
+    {
+      "name": "cost",
+      "type": "int",
+      "optional": 1
+    }
+  ]
+}

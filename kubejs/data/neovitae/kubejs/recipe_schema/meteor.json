@@ -1,0 +1,24 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "syphon",
+      "type": "int"
+    },
+    {
+      "name": "explosion",
+      "type": "float"
+    },
+    {
+      "name": "layers",
+      "type": {
+        "type": "list",
+        "component": "neovitae:meteor_layer"
+      }
+    }
+  ]
+}

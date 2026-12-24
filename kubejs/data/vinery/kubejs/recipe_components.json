@@ -1,0 +1,24 @@
+{
+  "vinery:bottle": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "required",
+        "component": "boolean"
+      }
+    ]
+  },
+  "vinery:juice": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "type",
+        "component": "string"
+      },
+      {
+        "name": "amount",
+        "component": "int"
+      }
+    ]
+  }
+}

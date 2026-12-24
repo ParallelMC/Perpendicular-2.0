@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "item_stack"
+    },
+    {
+      "name": "fuel",
+      "role": "input",
+      "type": "extendedae:item_input"
+    },
+    {
+      "name": "chance",
+      "type": "positive_int"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input_a",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "input_b",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "input_c",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

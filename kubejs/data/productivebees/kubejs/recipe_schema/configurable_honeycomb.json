@@ -1,0 +1,19 @@
+{
+  "keys": [
+    {
+      "name": "count",
+      "type": "int",
+      "optional": 4
+    }
+  ],
+  "constructors": [
+    {
+      "keys": []
+    },
+    {
+      "keys": [
+        "count"
+      ]
+    }
+  ]
+}

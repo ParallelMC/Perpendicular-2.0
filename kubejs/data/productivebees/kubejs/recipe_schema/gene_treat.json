@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "name": "item",
+      "role": "input",
+      "type": "item_stack",
+      "default_optional": true
+    }
+  ],
+  "hidden": true,
+  "constructors": [
+    {
+      "keys": []
+    }
+  ]
+}

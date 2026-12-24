@@ -1,0 +1,15 @@
+{
+  "parent": "oritech:machine",
+  "merge": { "keys": true },
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "spread": "sized_ingredient"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "effect",
+      "type": "id"
+    },
+    {
+      "name": "amplifier",
+      "type": "int"
+    },
+    {
+      "name": "ampDurationMod",
+      "type": "double"
+    },
+    {
+      "name": "syphon",
+      "type": "int"
+    },
+    {
+      "name": "ticks",
+      "type": "ticks",
+      "function_names": [
+        "ticks",
+        "duration"
+      ]
+    },
+    {
+      "name": "upgradeLevel",
+      "type": "int",
+      "optional": 0
+    },
+    {
+      "name": "exampleBaseDuration",
+      "type": "int",
+      "optional": 3600
+    }
+  ]
+}

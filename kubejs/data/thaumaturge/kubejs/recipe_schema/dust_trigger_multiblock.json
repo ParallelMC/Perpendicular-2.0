@@ -1,0 +1,18 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "blueprint",
+      "type": "id"
+    },
+    {
+      "name": "research",
+      "type": "thaumaturge:research",
+      "default_optional": true
+    }
+  ]
+}

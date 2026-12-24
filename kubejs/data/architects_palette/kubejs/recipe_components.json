@@ -1,0 +1,21 @@
+{
+  "architects_palette:legacy_stack": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item",
+        "component": "id"
+      },
+      {
+        "name": "count",
+        "component": "positive_int",
+        "optional": true
+      },
+      {
+        "name": "nbt",
+        "component": "ignore",
+        "optional": true
+      }
+    ]
+  }
+}

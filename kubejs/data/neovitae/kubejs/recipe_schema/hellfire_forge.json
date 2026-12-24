@@ -1,0 +1,30 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "inputs",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "minDrain",
+      "type": "double"
+    },
+    {
+      "name": "drain",
+      "type": "double"
+    },
+    {
+      "name": "spiritusType",
+      "type": "string",
+      "default_optional": true
+    }
+  ]
+}

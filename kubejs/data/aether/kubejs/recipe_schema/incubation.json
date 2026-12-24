@@ -1,0 +1,41 @@
+{
+  "keys": [
+    {
+      "name": "entity",
+      "role": "output",
+      "type": {
+        "type": "registry_element",
+        "registry": "entity_type"
+      }
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "incubationtime",
+      "type": "ticks",
+      "optional": 500,
+      "function_names": [
+        "incubationtime",
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "tag",
+      "type": "ignore",
+      "default_optional": true,
+      "function_names": [
+        "tag",
+        "entityData"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

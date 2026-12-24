@@ -1,0 +1,40 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "beam_modification",
+      "type": "crossroads:beam_mod",
+      "default_optional": true
+    },
+    {
+      "name": "transmute_result",
+      "role": "output",
+      "type": "item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "transmute_alignment",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "transmute_void",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

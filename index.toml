@@ -445,6 +445,10 @@ file = "defaultconfigs/openpartiesandclaims-expired-claim-config.toml"
 hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 
 [[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
 file = "kubejs/assets/accessories/lang/en_us.json"
 hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
 
@@ -473,8 +477,1000 @@ file = "kubejs/client_scripts/tooltips.js"
 hash = "819af839650e94aa564c0d2ae27c48271924e9a591fb42f10d2741cbc2c0912c"
 
 [[files]]
+file = "kubejs/data/accents/kubejs/recipe_schema/sewing.json"
+hash = "8d5a27ae39077e68f08e3f613c486b86cae6eba34d0a9bae3b8d5ae58f4d113e"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_components.json"
+hash = "6328bd2f89deb6628ed17ea917390cf5edbf21708953ed826cc504d0c88e7763"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/charger.json"
+hash = "94a107aa96d9e4d2f5c15498d0ff87f7030e141505335c2bb8409a92a201cd53"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/crafting_unit_transform.json"
+hash = "ee41587f058b3b207e9578604e20ab3c4ab372e19f45887c18a31ddbca8413e5"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/entropy.json"
+hash = "bff5ada62a36aa4ccc929b047b30283dc12245b0f0fd3188dbcaa9a3406ae6f5"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/inscriber.json"
+hash = "1c1983dd1cf88144c811000c7df39c49d2faf42c799965430c107a033dceeca2"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/matter_cannon.json"
+hash = "8129ec88a9083853cdd6aaa1842e1ef5bbaa6993760a544527d0461357296184"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/quartz_cutting.json"
+hash = "11983fa30c7e69ebac80c3465ac3f3a3b84f95fb5661337e31266d017efc6472"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/storage_cell_disassembly.json"
+hash = "aad08ead5d8ebc78d440865a2d30c571053fa5dcbbc5cee07f5524a511d80150"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/storage_cell_upgrade.json"
+hash = "f075b2406ea43affd3d6fbdcd4812aeff9b4de5dd3d87a2cea1511de6a041bfc"
+
+[[files]]
+file = "kubejs/data/ae2/kubejs/recipe_schema/transform.json"
+hash = "ed29e052345cd28ac0de9e5ac5aa47e57bf308ee9a51f56c6187b0330aa54155"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_components.json"
+hash = "e0caa85c152ddda64ddcbf5a36ef0a047db9f23224cea61b0d83f12fea09f135"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/accessory_freezable.json"
+hash = "5fd05ac4bab2c8446dc0a3f0dd942fb5c1665293126be7b94227ac3b82f25b27"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/ambrosium_enchanting.json"
+hash = "5fd05ac4bab2c8446dc0a3f0dd942fb5c1665293126be7b94227ac3b82f25b27"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/biome_conversion.json"
+hash = "cfdb3228ed1c7ae907dd4c0dc0d0872004c6bf09c949251d1ffbb986ae86b58e"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/block_conversion.json"
+hash = "6a0704f56da6c9260b25d497bc4ca2930a4dd57a5dac36075915f60133d34603"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/block_placement_ban.json"
+hash = "0f18a33560647b7860232687c385182df8d7ccb1e8b80884e5940d087c00a6f7"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/enchanting.json"
+hash = "e165a65675cbaa47a3ad9f7415d375ad884921bdb844630cccb9fc59d1d3fbe8"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/freezing.json"
+hash = "f0670076af90dfad89598d79e6a83280c9e128a5d4bf3ff495f2cabd257c17dd"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/icestone_freezable.json"
+hash = "5fd05ac4bab2c8446dc0a3f0dd942fb5c1665293126be7b94227ac3b82f25b27"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/incubation.json"
+hash = "11b0b6f3d7bb13b999d6040cb9330cd41ee7687663ce23aa710b2f8ccece5456"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/item_placement_ban.json"
+hash = "ff6318f8d2b74f612a191b67e23592b04764a14bd8595336898003b659f34bac"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/placement_conversion.json"
+hash = "a13d8e42deb817c5e2a010bbc63bfbcc1a0c4f1c524b3d4268115cf3d347ba01"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/repairing.json"
+hash = "0d64d317845fe5bcd9b3db232d2a236400feb433479b38e456fb293bd2e15925"
+
+[[files]]
+file = "kubejs/data/aether/kubejs/recipe_schema/swet_ball_conversion.json"
+hash = "a13d8e42deb817c5e2a010bbc63bfbcc1a0c4f1c524b3d4268115cf3d347ba01"
+
+[[files]]
+file = "kubejs/data/architects_palette/kubejs/recipe_components.json"
+hash = "0c6d7987bae213ac92768b66a07a75f74968dfe7888a3f0e935e5acc88062653"
+
+[[files]]
+file = "kubejs/data/architects_palette/kubejs/recipe_schema/warping.json"
+hash = "ba530f8898bf73566ed7055564f67900ac4ae064b83ee925a4affc0a1d7a71ea"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_components.json"
+hash = "954d5a049dddb0f625662177ed7a36f1212d6010e964bcacda18eb693a65c062"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/altar_crafting.json"
+hash = "2e1dda822c0684e4a77e870960613f7ba6ae4a556899a1a1bbadd14757e68fb4"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/focal_combine.json"
+hash = "c8f3cb917bbdaa00469399b5ea395e5811bc15da0a37132e6cfc53c55b3e6280"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/focal_transmutation.json"
+hash = "bd160d6030592ba7c82fb5335538fe7e60f45fd25ce9637d543ab01db9477022"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/infusion.json"
+hash = "b27a303c698849215bd40fb11c37915ff6cc4b7e6102b644f29cf704a53918d2"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/lightwell.json"
+hash = "de22c33b37901de75c02744367fe80781c3a8e2d8ab0b49f789d35d27b3c3d9f"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/liquid_interaction.json"
+hash = "9de81ffe966d411b597731ad9be6bf0580d37c8cd274d5a0f89374a896194d24"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/liquid_starlight.json"
+hash = "732b1807f5092e455b8cdaabc0928d040ef129fae46755af4fd7464061004286"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/lumen_crystallization.json"
+hash = "3b5c9416d9969dd8d616cb9d2e465423e55a765e9880fcef28fe620a5d6010c0"
+
+[[files]]
+file = "kubejs/data/astralsorcery/kubejs/recipe_schema/lumen_generation.json"
+hash = "ed215b56aff008dfb8fc7a891e99e6d78086337c6b3d6d79af81025cdc7113ad"
+
+[[files]]
+file = "kubejs/data/betterarcheology/kubejs/recipe_schema/identifying.json"
+hash = "8d5a27ae39077e68f08e3f613c486b86cae6eba34d0a9bae3b8d5ae58f4d113e"
+
+[[files]]
+file = "kubejs/data/brewinandchewin/kubejs/recipe_components.json"
+hash = "31659d94b759eb376882f18b9d53952f478e124f33bc7b22f9dce542268b3635"
+
+[[files]]
+file = "kubejs/data/brewinandchewin/kubejs/recipe_schema/create_potion_pouring.json"
+hash = "4ed207a857b95a7fbf3c8f718dd921ff3bf422f76828c1d9c76b05ee0524086f"
+
+[[files]]
+file = "kubejs/data/brewinandchewin/kubejs/recipe_schema/fermenting.json"
+hash = "1a8f76d3d890152c90d7c0ca31c67f52816f30806224eb9a04f1e8d4ed558701"
+
+[[files]]
+file = "kubejs/data/brewinandchewin/kubejs/recipe_schema/keg_pouring.json"
+hash = "e5d78c72babbf6d7146e0981516ac6c484ba623c07fd3d680b8343905b212ab6"
+
+[[files]]
+file = "kubejs/data/cataclysm/kubejs/recipe_schema/amethyst_bless.json"
+hash = "5f54b8dbe96ef3b162e026ad553ce302d377031ae81a0aab2b234b0a3766dca4"
+
+[[files]]
+file = "kubejs/data/cataclysm/kubejs/recipe_schema/weapon_fusion.json"
+hash = "b57f80f74a6f37d4cb528b8e5f1ac913ce4626db7c8fc7c8cb9ce78a91e66d80"
+
+[[files]]
+file = "kubejs/data/caverns_and_chasms/kubejs/recipe_schema/miming.json"
+hash = "8d5a27ae39077e68f08e3f613c486b86cae6eba34d0a9bae3b8d5ae58f4d113e"
+
+[[files]]
+file = "kubejs/data/caverns_and_chasms/kubejs/recipe_schema/smithing_modifier.json"
+hash = "17d4a528d15ab0c7817271f0c4694bba467303f5921b290b1c17a793a1aa84dd"
+
+[[files]]
+file = "kubejs/data/create_aquatic_ambitions/kubejs/recipe_components.json"
+hash = "d46865085406caea7b4f61b3c52b8d9615c4986fcc8c954f5274837f6bb9ef5a"
+
+[[files]]
+file = "kubejs/data/create_aquatic_ambitions/kubejs/recipe_schema/channeling.json"
+hash = "f5eb5d22111d4dd062362fb054b52880576b439b5a9a8b88a7f2f448595c4af9"
+
+[[files]]
+file = "kubejs/data/create_dragons_plus/kubejs/recipe_components.json"
+hash = "06c22c16da66f2d57bdb94d36fe798d0d410d9b344438fd2cdb2ff3e31feedce"
+
+[[files]]
+file = "kubejs/data/create_dragons_plus/kubejs/recipe_schema/coloring.json"
+hash = "024bf0b16f543126a06c8c69238f42353d94815e1e2350d6325f0df70c858d89"
+
+[[files]]
+file = "kubejs/data/create_dragons_plus/kubejs/recipe_schema/ending.json"
+hash = "165c7c37672220e389c13b2746bb4545c3d1141c582813b8ca2e5b363c054314"
+
+[[files]]
+file = "kubejs/data/create_dragons_plus/kubejs/recipe_schema/freezing.json"
+hash = "165c7c37672220e389c13b2746bb4545c3d1141c582813b8ca2e5b363c054314"
+
+[[files]]
+file = "kubejs/data/create_dragons_plus/kubejs/recipe_schema/processing.json"
+hash = "71f03ffaf9ef346849ecf36992648cefc69fd7f21a0fd5634f02e43b0327e0e0"
+
+[[files]]
+file = "kubejs/data/create_dragons_plus/kubejs/recipe_schema/sanding.json"
+hash = "165c7c37672220e389c13b2746bb4545c3d1141c582813b8ca2e5b363c054314"
+
+[[files]]
+file = "kubejs/data/create_enchantment_industry/kubejs/recipe_components.json"
+hash = "1746b3bf547ba39f0523085ca409c46aa91f895cd3dcac9138deff13ace0946b"
+
+[[files]]
+file = "kubejs/data/create_enchantment_industry/kubejs/recipe_schema/grinding.json"
+hash = "daa3cc95e7033fbfc681021808f93da7aa79a48cb3e3aabc5bebdb2764791954"
+
+[[files]]
+file = "kubejs/data/create_enchantment_industry/kubejs/recipe_schema/infusing.json"
+hash = "f21a6d94b485426bbc49b87d4a923833c1263815cd107d6d693c532bb214fb0f"
+
+[[files]]
+file = "kubejs/data/create_enchantment_industry/kubejs/recipe_schema/printing.json"
+hash = "1400e860d8c02c2aba13d587a2e9b2d61d23b1258b6e4d410edbfcf7f49c98d7"
+
+[[files]]
+file = "kubejs/data/create_enchantment_industry/kubejs/recipe_schema/salvaging.json"
+hash = "4d814fc01bc0a568797ce08316dcc055e86c5bea6e0792175f70aa84bccc40c3"
+
+[[files]]
+file = "kubejs/data/createaddition/kubejs/recipe_components.json"
+hash = "25d26f8514eaf9eb01afb0ecb5d23a97e2d2e4970b555dffe57c8ad7cee99c99"
+
+[[files]]
+file = "kubejs/data/createaddition/kubejs/recipe_schema/charging.json"
+hash = "2d00477d34927716ea4bed8665aec3f39138b2ff2eaf8e06c63a88c3a97e8d92"
+
+[[files]]
+file = "kubejs/data/createaddition/kubejs/recipe_schema/liquid_burning.json"
+hash = "ca1e6d7eee0b2cb7d94088dfafc933e3a390185bcb0d09472b2f89286f57f24c"
+
+[[files]]
+file = "kubejs/data/createaddition/kubejs/recipe_schema/rolling.json"
+hash = "09891f95307a905c49f144be184ab32b5e4d208decaa92a54dfc73e8ae151cbc"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_components.json"
+hash = "f23a70356274c4d327c6c6abf1f18f453d64aa3f8db391dc00e46df79d6b4748"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/alchemy.json"
+hash = "94c67680a6d85206cd1894c92bb160109b918d287c861e983097cc5375dd1d88"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/beam_extract.json"
+hash = "d341ce5cdc667d4422b896125f81f3e1bf84261213cee092bb5d34513d1fe95a"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/beam_lens.json"
+hash = "ae97e9adfed17db3b4058dbcbb4a435c822fc5e0631fe3f6980a15ad92e82aaa"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/beam_transmute.json"
+hash = "ed7403945a1e2cabaa7ce7b8b5c38e32a80ad1f18714212beba6d318645bc69d"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/bobo.json"
+hash = "86ba6d10f79cbfda886924cfd1a990768031bafdfb644d488608d2e56a8afa9e"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/centrifuge.json"
+hash = "225174383fc1277c63d0198539b0325ff32812b574d2122e452c960e65080f28"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/cooling.json"
+hash = "180c794a6699daa9f5b6dc1b8b79d3b82dbfffb0dc5684680f4d9ebc64ca04e6"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/copshowium.json"
+hash = "0e73b73b90d6d4ded77b0e186eca1e608ba7b58143f44a4447507fb9dd20aafe"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/cr_blast_furnace.json"
+hash = "83bddfa827775820acab356513f4b8b0e5ef88fa29a2d50ef32133b6f56bf935"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/crucible.json"
+hash = "f42da7f317311aebbb02ec96691b3c166e25ea165c115953954de5ce6fa94758"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/detailed_crafter.json"
+hash = "00500829a25876aeabade512dbf2a72117e3017b632d5fa89f73271bfa33cfd6"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/embryo_lab_modifier.json"
+hash = "7c404ece8ba971571ad6a2f0d7867a555c96f0184ca1d8ea0c937a64c34409a3"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/embryo_lab_morph.json"
+hash = "75d26b038e9fc53826decb9f487b90ae92fab5db71e44aa9bf9a6a572addf1c6"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/fluid_cooling.json"
+hash = "202471f65901c0349bfb1b145b65faa33454a66352746de23479ef80168d5b28"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/formulation_vat.json"
+hash = "a4a00f39d8cfdeea3055267ca4f501d122d557c420855d0b021a224281ba1870"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/hydroponics.json"
+hash = "ac7e6b2ce78572e05225e2c375201b90f1bceb410ea119c0692aa585a3451548"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/incubator.json"
+hash = "05571325ddb63b6dbdce80211e074f0fd2d08bc89dfc3e68cd93feaf411ba699"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/mill.json"
+hash = "2b445f07ecd00db774efa4e955fe58e744bd125ebe1f8ae68d59132597e87cfd"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/ore_cleanser.json"
+hash = "00c8c945dd5369b2a36c15b4d76b0e12df4e959d4c22d149f6bfc44e15e69521"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/reagents.json"
+hash = "ffc069b4a647256dcf1b18c167dbd7315d5f056eaf0f0d19b5adf5939d43b336"
+
+[[files]]
+file = "kubejs/data/crossroads/kubejs/recipe_schema/stamp_mill.json"
+hash = "00c8c945dd5369b2a36c15b4d76b0e12df4e959d4c22d149f6bfc44e15e69521"
+
+[[files]]
+file = "kubejs/data/dimdoors/kubejs/recipe_schema/shaped_tesselating.json"
+hash = "f6ed306c8e2c255bf8c26c14614a11cdf76622eb824895eaf897abac30750105"
+
+[[files]]
+file = "kubejs/data/dimdoors/kubejs/recipe_schema/shapeless_tesselating.json"
+hash = "430105d43dbcc617c507d728fa1cdee247aacf0dd90d6357fabb02b8dfcfa9aa"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_components.json"
+hash = "3b4924b1943aeb3715adf826decebae3723b108a036eb20b3625d90615eabb66"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_schema/dragon_breathing.json"
+hash = "c2224c9c9dfee28eab0bb99d4c4c3a9ae6e2c8161f4f91fb21c2db49f5803787"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_schema/freezing.json"
+hash = "c2224c9c9dfee28eab0bb99d4c4c3a9ae6e2c8161f4f91fb21c2db49f5803787"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_schema/hydraulic_compacting.json"
+hash = "c2224c9c9dfee28eab0bb99d4c4c3a9ae6e2c8161f4f91fb21c2db49f5803787"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_schema/processing.json"
+hash = "965f564df65adb621e5246ee2e2083c5d10f704c58cd6a325c7e7a7be82db985"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_schema/sanding.json"
+hash = "c2224c9c9dfee28eab0bb99d4c4c3a9ae6e2c8161f4f91fb21c2db49f5803787"
+
+[[files]]
+file = "kubejs/data/dndesires/kubejs/recipe_schema/seething.json"
+hash = "c2224c9c9dfee28eab0bb99d4c4c3a9ae6e2c8161f4f91fb21c2db49f5803787"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/kubejs/recipe_schema/monster_cooking.json"
+hash = "4562e9fb9bda11ef695a37ccbe04f50739dbf6e30c881e46ab0d998fa72e9460"
+
+[[files]]
+file = "kubejs/data/envelope/kubejs/recipe_schema/component_transferring.json"
+hash = "176f0cdd3bd932aefe4cc59d181f714fac5121cea7f28c0caad5449d771e35cf"
+
+[[files]]
+file = "kubejs/data/envelope/kubejs/recipe_schema/mail_crafting.json"
+hash = "a08ac771959071fc1578cd521028cebe3e8f3bc1edc64bc72707fe7b6dee8634"
+
+[[files]]
+file = "kubejs/data/envelope/kubejs/recipe_schema/mail_letter_broadcasting.json"
+hash = "b794c397706b02a88a83c5da119445584ee2528bfaceeec07c03841a4ca84abb"
+
+[[files]]
+file = "kubejs/data/envelope/kubejs/recipe_schema/mail_payback_request_canceling.json"
+hash = "b794c397706b02a88a83c5da119445584ee2528bfaceeec07c03841a4ca84abb"
+
+[[files]]
+file = "kubejs/data/extendedae/kubejs/recipe_components.json"
+hash = "7a8650add4b8eab293411b253fd2164a7c602c71a4ca245c4b12f8099afd506e"
+
+[[files]]
+file = "kubejs/data/extendedae/kubejs/recipe_schema/circuit_cutter.json"
+hash = "169990f92e1b1dc392a520863b203aa53e876bda5eae932afd60de758d1d6db8"
+
+[[files]]
+file = "kubejs/data/extendedae/kubejs/recipe_schema/crystal_assembler.json"
+hash = "f608c254b058cdd798dca6b8a4095693e4bae195d4b3d8f63cc7b2fb96cc41ec"
+
+[[files]]
+file = "kubejs/data/extendedae/kubejs/recipe_schema/crystal_fixer.json"
+hash = "51d90624fbff3a8a6399301a09c7e2a3ce378b26b237b020bfbc6de945a70779"
+
+[[files]]
+file = "kubejs/data/faunaandorchestra/kubejs/recipe_components.json"
+hash = "cc0d9d91c37f45a57bd8606599efeccd89f02330dfcf59e42393a63b70437c3c"
+
+[[files]]
+file = "kubejs/data/faunaandorchestra/kubejs/recipe_schema/discord.json"
+hash = "2a017362165916fc71d8c92549a640980c38fb95b3dd37079991ba0789a92be8"
+
+[[files]]
+file = "kubejs/data/faunaandorchestra/kubejs/recipe_schema/melomancy.json"
+hash = "6ef7cbe3535093f78cd3fe5c30fc0a87ba98ee02be138a793759765723ba1072"
+
+[[files]]
+file = "kubejs/data/faunaandorchestra/kubejs/recipe_schema/natural_recipe.json"
+hash = "73689fc4509d0546b9572ff8b6f5e097dce8f7e0f5f854582472f28597e7f49c"
+
+[[files]]
+file = "kubejs/data/faunaandorchestra/kubejs/recipe_schema/sewing.json"
+hash = "a4964d915ba05d3843650475c18797935c56b5430f5c34e6d488b58d8e593b42"
+
+[[files]]
+file = "kubejs/data/functionalstorage/kubejs/recipe_schema/copy_components.json"
+hash = "2b9f44ea2ca0bc8acf05f74b588f987bf02826d16aafd8457b63fd81e4d8163f"
+
+[[files]]
+file = "kubejs/data/functionalstorage/kubejs/recipe_schema/custom_compacting.json"
+hash = "cedbe337607ab0053a1539e424076e66ff3c4c1652b6fca16f8bae7e1cf49035"
+
+[[files]]
+file = "kubejs/data/lilis_pottery/kubejs/recipe_schema/firing.json"
+hash = "1afd51edcdb1cb91065431dc85a6ed2760b72dae952ff19bd0905841c5396be8"
+
+[[files]]
+file = "kubejs/data/lilis_pottery/kubejs/recipe_schema/pottering.json"
+hash = "bde2f2d932384dd7800559703dda2166e5dea3107922102e68158dcf38223350"
+
+[[files]]
+file = "kubejs/data/moresnifferflowers/kubejs/recipe_schema/cropressing.json"
+hash = "fee4dc9a758a7da7f37de66b25c9df9784a815806bdaf1863d6d11f25d2904eb"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_components.json"
+hash = "1e6f920d20684216b3bf3538d95e410ed3e18112c6eb52e3f6d671afab8e047d"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/alchemytable.json"
+hash = "cf16fb4dbe1d30f46ebe0eea52eff4682b1a425ec2cc92e2332b721be363ce32"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/ara_vitae_recipe.json"
+hash = "f255cd6eaafe25dbe52df7ba1a5af3d8e8046cf387a37e22cf410f6c8f0f0670"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/array.json"
+hash = "2cd8489f049e483d916369fa2c083096d370401fc83cabed0e437d3611080588"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/athanor.json"
+hash = "d4c8cf7c993c536e09982cc21f630d2c3d6fc6d103e51f0540878fc9ad156726"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/athanor_potion.json"
+hash = "08e988d0daa50d4d805e476850ea59abafb37068875d3efb58ee7041dacc7c36"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_cycle.json"
+hash = "d197ed1c42a00324e275140c1b0061f49e85a7c815a079a046eb883924baf654"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_effect.json"
+hash = "45159bc38796d5536f851ccd677dee94fc2a7ea42965a5184b56ca42b23478d8"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_effect_transform.json"
+hash = "b219bfc848e86823ae6400b2c6a5bf1a3146e591ec83d332183c23b6409c0675"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_fill.json"
+hash = "10ca95c2a121e211ed6389a4e32b92815cba42d1d4f784acf6a65e4392b12f4a"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_item_transform.json"
+hash = "c50ec17be28f8d519d83ae6b75553b0f5d6ed735330e2c4650aa2b3991072800"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_length.json"
+hash = "bfe02f31417d6ef6a8b54604552d0df6e65da648b94d680b8baafa8f5447c43b"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/flask_potency.json"
+hash = "d786291b10504e01e768a14f6062cd2c9934daafc8b8ad5025d39dfd49a35e4f"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/fluid_tiered.json"
+hash = "cfcc8863437d0d9767c5b2b2a14e953675b7ea25c755f426997ecfddc281e6e1"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/hellfire_forge.json"
+hash = "a5dfa89918484535e70ae61ee6dfc23dbf17bb6cfd03c6056d40672c60548204"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/hellfire_forge_spiritus_infusion.json"
+hash = "ec855f7d162a4a7c1983d67fdba40ce8e09dac1a9b0c12f1cc477c0c8bb8be46"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/hellfire_forge_transform.json"
+hash = "6699ab18e8e220a5775d7874d8b3054bb5f34f6af37c0e14975a9e4e5386f849"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/hellfire_forge_upgrade.json"
+hash = "03600354239d630d9a42756858e10123f30b6a144554db004590a0eb178ff677"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/meteor.json"
+hash = "7843ce92d2e476cb3f539f77efacd9cd940e797974eacc116ad8cd865c81604a"
+
+[[files]]
+file = "kubejs/data/neovitae/kubejs/recipe_schema/sentient_downgrade.json"
+hash = "542fbfca99fe736c8c04faab66c4a0d34326a3bc190110e54fd69f7a6677c1db"
+
+[[files]]
+file = "kubejs/data/nomansland/kubejs/recipe_schema/cauldron_interaction.json"
+hash = "a62c8318c79fc297e8ff75946c22ad22a79d2d7b319603cbe69a4051c8af5601"
+
+[[files]]
+file = "kubejs/data/oreganized/kubejs/recipe_schema/scribe.json"
+hash = "ef5447b2cb6d4ee0c16d45e8f1e3c606ee28f58c310fd7fe151521bd2bbc2c51"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_components.json"
+hash = "fe35f063ce65aaacaefa9dfde1957e311641231472434873d8285d59d1d814ae"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/assembler.json"
+hash = "6db65594f3110706f6e63ce43e28f49aabb7a4cb073827de15507195414a467b"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/atomic_forge.json"
+hash = "939a8ecf677d0d0bae90e4c8dfd69edc683b5eb1f682e3e8b475f4a3e0c4f237"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/augment_data.json"
+hash = "1fe23cf17ce567798b8509d39f700b0b6bd00e1a366da4c10370eeb05968757a"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/bio_generator.json"
+hash = "3cf3c03ce8073f6bb5ce3dc633cd3e13a743a36aa8cf847f15c5b920724fccb4"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/centrifuge.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/centrifuge_fluid.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/cooler.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/deep_drill.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/foundry.json"
+hash = "71938484f818bb220a7b1a169504489bfe08b20bd819e8727ab309868e9f53ba"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/fuel_generator.json"
+hash = "4cc13ea78cb08f392baf4f6e676d7c9059cc7a4ca6cde15c2e43119f3fd1948a"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/grinder.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/laser.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/lava_generator.json"
+hash = "4cc13ea78cb08f392baf4f6e676d7c9059cc7a4ca6cde15c2e43119f3fd1948a"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/machine.json"
+hash = "7aae730f67addaebbfccc70c39dcf8eb845e47efab82be34f6962bba683743c3"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/particle_collision.json"
+hash = "fddf4572bda8236ad086cb93f69eea5d9fcd9001f8cf795609adc72ef256aeea"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/pulverizer.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/reactor.json"
+hash = "5755edd9e08843353591cdbcc61261352a5e378b1974255926563e6fc75b8cf0"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/refinery.json"
+hash = "a30d0bc41b1c2fabdccc1687db346713c1fafdadae2d668733f3051ed420996c"
+
+[[files]]
+file = "kubejs/data/oritech/kubejs/recipe_schema/steam_engine.json"
+hash = "4cc13ea78cb08f392baf4f6e676d7c9059cc7a4ca6cde15c2e43119f3fd1948a"
+
+[[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_components.json"
+hash = "39f94c80c2e399aee475ae08d2fde03eb0b4dbf1497d63a8358b4c95c5df6116"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/amadron.json"
+hash = "e955594e0cea1e17c2454e89843c790464bd9eadfe63ae1a6bc8b115a3397039"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/assembly_drill.json"
+hash = "909cc9a07fc565b3a58c6820c9d43c81466ceb293646638573bbe9423b834a96"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/assembly_laser.json"
+hash = "6a45dd183e051587467cb07e215660699d2aa87c5f717502a6c9e5c7c824d836"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/compressor_upgrade_crafting.json"
+hash = "abcdfbb88c4c6434a677422d22fe979f0c9188cce8a3c4d04bafcb153ba2f9eb"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/crafting_shaped_pressurizable.json"
+hash = "abcdfbb88c4c6434a677422d22fe979f0c9188cce8a3c4d04bafcb153ba2f9eb"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/explosion_crafting.json"
+hash = "dc6f08969bf0e432edc3accc81a353c8f11c4e107a4a2e18da2474805506ed64"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/fluid_mixer.json"
+hash = "8bfd800c7cd54b972e65a9d7cbea208f0aaa23a4895b95757a269c9d8de92195"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/fuel_quality.json"
+hash = "776bf3339d38773d0df2253c8c308d0e177c15b57100f2a80eaca5a1f3ce0a80"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/heat_frame_cooling.json"
+hash = "ba3b83b97790b59dfe8928d761dd4ee41332a8b69890b41c1a0a54e08101c00e"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/heat_properties.json"
+hash = "e94bae6f23bfa1baf8bf60e88e2ffc1f9fb421d7664855ebb7f38298cd62b0c1"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/pressure_chamber.json"
+hash = "7fec581349cad6ab46d0ca27dbe118c8936c441a3f58fba0c3e48bb311175376"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/refinery.json"
+hash = "cb1d636057ac8dd7edc4c6ea092313d26ae67fc0141799aa009f3a31b590073c"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/kubejs/recipe_schema/thermo_plant.json"
+hash = "0f5481b95fdbe6c3290e02b13600815209bc55667ee44e0a3e32fa6b84655495"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_components.json"
+hash = "92a47cae26452417670e1a9759463d32b465a957ed2a44ee827fb5efac0dbe37"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/advanced_beehive.json"
+hash = "42ffcb3edc12e0d27608d3759ef550c54c61c46897adfe8e982e1b5329afce45"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bee_breeding.json"
+hash = "45590a5483d7c4cac2ec91020b837ec4a66f58c340c2c27f2e382a7b1d52d490"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bee_cage_bomb.json"
+hash = "733c86b1871e48b8c04d1db8757962bc219709ef9d0dcfbad5fe8474d00f3263"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bee_conversion.json"
+hash = "ace4d8b0c5a9077e33f26426b0675ba997729273beaa9ce844b5137123d423a2"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bee_fishing.json"
+hash = "93df9c2a2b69d848e96de2ee7840808d2160acbc82c91462ce340e894d4a6f38"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bee_nbt_changer.json"
+hash = "b8da3b567bb57de4be24687c85746faf660b972cb667df3b06a2ea18ea555241"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bee_spawning.json"
+hash = "8f1c6a494af56700ad3bed780f244eb908ffd5f4d24fe16550335c11599bc874"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/block_conversion.json"
+hash = "cbe4e73a4aaaaf39b507c7898981920473f7a21f8db09c31e9476a95bb0fc002"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/bottler.json"
+hash = "a2e1edd7764d994a302b40833169a14aab10bc6c6fb4108151f15090c71748a0"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/centrifuge.json"
+hash = "a6680d318f6321f35e92cd49aba061c251f175872eea21360e1d538a10acb0ac"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/configurable_comb_block.json"
+hash = "3c83ae3b975718680c6f672bf944d5673aa9c87906913027dc24e6cec95cc747"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/configurable_honeycomb.json"
+hash = "3c83ae3b975718680c6f672bf944d5673aa9c87906913027dc24e6cec95cc747"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/gene_gene.json"
+hash = "9bd1bc685adee0ce415d5a19ee9f99b7918c4e190aa9451b9a85f2446f7a100f"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/gene_treat.json"
+hash = "ffac5989de6e0b53387182620497512a3bfe3e67d9908121ffaced1b2af1d0ab"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/incubation.json"
+hash = "c833f698ee7ab1634bd271d6a18f20ed8ef1ca7224486d16ca9bbb57b75e8ee6"
+
+[[files]]
+file = "kubejs/data/productivebees/kubejs/recipe_schema/item_conversion.json"
+hash = "cce0a60b4bb21d1f54ecbcef1910890abdf3759a728da5593acd4a467e09afa7"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_components.json"
+hash = "069c315dd6d2f57c6fe0e0b0cdb02271b1d8bd2db84bef9041d91f1dc04d01f6"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/baking.json"
+hash = "da9d570309c12015506d01af027dead46cc8624a151adf03da2dcefb0032ac27"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/composting.json"
+hash = "da9d570309c12015506d01af027dead46cc8624a151adf03da2dcefb0032ac27"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/demolding.json"
+hash = "da9d570309c12015506d01af027dead46cc8624a151adf03da2dcefb0032ac27"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/freezing.json"
+hash = "da9d570309c12015506d01af027dead46cc8624a151adf03da2dcefb0032ac27"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/processing.json"
+hash = "bdab77ec2ad474830eb4e7d8285ab1e243c9ae158a7bda84f9e5cfc92c3ac4cc"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/squeezing.json"
+hash = "da9d570309c12015506d01af027dead46cc8624a151adf03da2dcefb0032ac27"
+
+[[files]]
+file = "kubejs/data/ratatouille/kubejs/recipe_schema/threshing.json"
+hash = "da9d570309c12015506d01af027dead46cc8624a151adf03da2dcefb0032ac27"
+
+[[files]]
+file = "kubejs/data/rubinated_nether/kubejs/recipe_schema/freezing.json"
+hash = "2a7c4271d99c7d911eff7c498c294332e76ab8e6dc850b88b1d674d7bf956a29"
+
+[[files]]
+file = "kubejs/data/sawmill/kubejs/recipe_schema/woodcutting.json"
+hash = "87e9f63d2e030661cf7d34a6084e6b24630c5d365e01d2592068a128f084eee9"
+
+[[files]]
+file = "kubejs/data/sliceanddice/kubejs/recipe_components.json"
+hash = "6e14621590c26d785a472b94e0569c1858f954c391f0e1198b50bd45614c73ef"
+
+[[files]]
+file = "kubejs/data/sliceanddice/kubejs/recipe_schema/cutting.json"
+hash = "fe79fe704aa93a375a1e4c33583bbed6d2f25ced93d5f152d118d07f4ff3b3b5"
+
+[[files]]
+file = "kubejs/data/someassemblyrequired/kubejs/recipe_schema/sandwich_spouting.json"
+hash = "939679c5b1a07548d7c3a998cbecdde2ef10e61f28a30c2d4ee125bf70bafc4e"
+
+[[files]]
+file = "kubejs/data/sootychimneys/kubejs/recipe_components.json"
+hash = "32b8787bf1a57e97607e1aafa6fc8af87b66ee16886df0edd1a866281aa50e45"
+
+[[files]]
+file = "kubejs/data/sootychimneys/kubejs/recipe_schema/soot_scraping.json"
+hash = "b22e99bb6c2c5da4c9f8748d267b59e91c67c09664be91fbca0fd106166c5d08"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_components.json"
+hash = "48fcaf1e369ea34c4a90d5fc1d52fdce5e8c69632c8413d416745facb11a3de3"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/anvil_crushing.json"
+hash = "f6470a247a169f22bac6cda0c473de0cd1387cde46ebd19631ccf572cbe49a55"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/cinderhearth.json"
+hash = "4dde8392360e2dd563fdc3c8e517db7c3f8ef481084b300b515a800a6877a6e3"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/crystallarieum_growing.json"
+hash = "9fbd8b885bdb27f97ad10237a58e76a21ba7789603d55b0cde1145d14db1fe33"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/dragonrot_converting.json"
+hash = "da8e668067d28993ddbdcc5adbfdd8aaefd73ac54206931c6b75c0cd7802fb31"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/enchanter.json"
+hash = "0e5c0cf95ee99befe233d26123148b7f993c500243be2a4f3a0fe3fba40aed85"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/enchantment_upgrade.json"
+hash = "329cce87e3e7e2daeef9509c39263514f52c4cdc8159db1856c104672d6605fc"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/fluid_conversion.json"
+hash = "05507cd1da33ab65f1e64a7a71b4573dd1ecfc6d568f8c4d5bcd41e73fa3d840"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/fusion_shrine.json"
+hash = "3ba681fe301b23e394a21632aff81f603e14da695f0733f18fc367f74123f6ae"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/gated_crafting_shaped.json"
+hash = "0833960482e0752ab21e84171a198a9b6218a889b09fae5b80c1a7c50012f7d3"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/gated_crafting_shapeless.json"
+hash = "2d448e5a8f6993fddd3d5d16828b1ab5b1b7528d0639e01685c4a72bb634f8aa"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/ink_converting.json"
+hash = "f013c60efe0a1622368b2908486193ee8ab64add12c0de2e78df6d897425fcc3"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/liquid_crystal_converting.json"
+hash = "da8e668067d28993ddbdcc5adbfdd8aaefd73ac54206931c6b75c0cd7802fb31"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/midnight_solution_converting.json"
+hash = "da8e668067d28993ddbdcc5adbfdd8aaefd73ac54206931c6b75c0cd7802fb31"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/pedestal.json"
+hash = "c277354d668ece5a7f10a4eb18658a0b20957c57fa735e83934ef4b2673f76c9"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/pedestal_shapeless.json"
+hash = "68bb5bad57f90977052e55e598f1d7aa8d64936a1d16dfdd1795e5f7c25d9a56"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/potion_workshop_brewing.json"
+hash = "f75b3f064d25a893b851e19a3da77bedcef02fc3cd1b1b758710b90da8c35654"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/potion_workshop_crafting.json"
+hash = "078361c250239924b3a447f1538e4a9a242b204cf0c634b56e9d82bb118a5b03"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/potion_workshop_reacting.json"
+hash = "90cd6531b5607559867b09481d639898091efb8c0c756bbddea299ee38f08dee"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/primordial_fire_burning.json"
+hash = "da8e668067d28993ddbdcc5adbfdd8aaefd73ac54206931c6b75c0cd7802fb31"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/spirit_instiller.json"
+hash = "5bcf307a94751f0a6d4831aea2757df8a8dcb5b17ec01b6fc3eb89cfa6ec297d"
+
+[[files]]
+file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
+hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_components.json"
+hash = "11c576824ec387ac5dc377469f86ca01a3afe478aa8c5cc1c6aeb37d6b67e99a"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/arcane_workbench_shaped.json"
+hash = "859e3f976813976d631df5ac6ba15ccae3cbce82f38ce422960697415e9b100e"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/arcane_workbench_shapeless.json"
+hash = "ec985de8c96ec81b59c9f2c20d099a673b26482d4e0c217faa407fcd971ae8a2"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/crucible.json"
+hash = "e9bc937f3c68d595a30659dc563ef893a314c239256ed19a93fe377aa3a7e1cb"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/dust_trigger_multiblock.json"
+hash = "b73fc2e1ca1c99120dacc6d5b6459ff4eb665d7111982d2df694ce6323a75509"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/dust_trigger_simple.json"
+hash = "55efd482dbe57c35ebbdd1bf3d617799f90063cda48a081956e638e63298897b"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/dust_trigger_tag.json"
+hash = "d7cc5cfa41fe0524bc2c3b2aab30f366006ff67649175e59e3904b70c83ed5e2"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/infusion.json"
+hash = "e1adbb059a8bea22ec98e8c7db6820c50bc2c9995224dc9e85f77baf0caa0c7e"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/infusion_enchantment.json"
+hash = "03b000a51a15b877aa086873a89bce56269de747aee2d7b87d99d8ffb5ec0f2a"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/label_filter.json"
+hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/primordial_pearl_repair.json"
+hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/runic_augment.json"
+hash = "fa44b84840971233dc40402f2b003f1793d4d0c21de40038daf4ae0e09d1f753"
+
+[[files]]
+file = "kubejs/data/thaumaturge/kubejs/recipe_schema/salis_mundus.json"
+hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
+
+[[files]]
+file = "kubejs/data/vinery/kubejs/recipe_components.json"
+hash = "3412fd5f2c30ede578b3f6bdcfa0e63d3eec309815a4ea0a6da5e47f233b3baf"
+
+[[files]]
+file = "kubejs/data/vinery/kubejs/recipe_schema/apple_fermenting.json"
+hash = "f3cd6ffcd2f5a62c33f1ccb49107a1bab870c45dbcceac880f63fd88c4495244"
+
+[[files]]
+file = "kubejs/data/vinery/kubejs/recipe_schema/apple_mashing.json"
+hash = "31e6a4ea231702f5187fbae231ba9f2d810c8f8f9244219697da4fbba29a41e9"
+
+[[files]]
+file = "kubejs/data/vinery/kubejs/recipe_schema/wine_fermentation.json"
+hash = "32c7a080b4944c702b1c0d2f7a1d822fd69bca299a8d7df34275cfeff1d0339c"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_components.json"
+hash = "eab9837626d1fa8a5768eae04286172088ffa78bbf535d379616ca78704e5e53"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_schema/clothcrafting.json"
+hash = "8e0963e33d7d8e751330a6c414934f30d074d97118cea981106fa1d2acf75b23"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_schema/dye_core_upgrade.json"
+hash = "df2ebab7da088347c74d5a5fb2716c84a4859b0b9aea6016c2fe6238fb5f016e"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_schema/plushie_renaming.json"
+hash = "df2ebab7da088347c74d5a5fb2716c84a4859b0b9aea6016c2fe6238fb5f016e"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_schema/quality_crafting.json"
+hash = "abcdfbb88c4c6434a677422d22fe979f0c9188cce8a3c4d04bafcb153ba2f9eb"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_schema/quality_shapeless_crafting.json"
+hash = "df2ebab7da088347c74d5a5fb2716c84a4859b0b9aea6016c2fe6238fb5f016e"
+
+[[files]]
+file = "kubejs/data/weaversparadise/kubejs/recipe_schema/spinning_jenny.json"
+hash = "8128816980592df49e7f8eb407251c2747436333703248d30c7b2cf7c1486985"
+
+[[files]]
+file = "kubejs/package.json"
+hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
 
 [[files]]
 file = "kubejs/server_scripts/dungeon_loot.js"

@@ -1,0 +1,43 @@
+{
+  "keys": [
+    {
+      "name": "outputs",
+      "role": "output",
+      "type": "pneumaticcraft:thermo_outputs"
+    },
+    {
+      "name": "inputs",
+      "role": "input",
+      "type": "pneumaticcraft:thermo_inputs"
+    },
+    {
+      "name": "temperature",
+      "type": "pneumaticcraft:temperature_range",
+      "default_optional": true
+    },
+    {
+      "name": "pressure",
+      "type": "float",
+      "optional": 0
+    },
+    {
+      "name": "speed",
+      "type": "float",
+      "optional": 1
+    },
+    {
+      "name": "air_use_multiplier",
+      "type": "float",
+      "optional": 1,
+      "function_names": [
+        "air_use_multiplier",
+        "airUseMultiplier"
+      ]
+    },
+    {
+      "name": "exothermic",
+      "type": "boolean",
+      "optional": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "keys": [
+    {
+      "name": "outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "productivebees:chanced_output",
+        "min": 0
+      }
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "fluid",
+      "role": "output",
+      "type": "flat_sized_fluid_ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "processingTime",
+      "type": "non_negative_int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "time"
+      ]
+    }
+  ]
+}

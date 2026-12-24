@@ -1,0 +1,19 @@
+{
+  "keys": [
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "sootychimneys:chance_result",
+        "min": 0,
+        "max": 3
+      }
+    },
+    {
+      "name": "chimney",
+      "role": "input",
+      "type": "ingredient"
+    }
+  ]
+}

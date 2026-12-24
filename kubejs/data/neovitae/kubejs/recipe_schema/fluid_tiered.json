@@ -1,0 +1,26 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "pattern",
+      "role": "input",
+      "type": "neovitae:pattern"
+    },
+    {
+      "name": "primary",
+      "type": "int"
+    },
+    {
+      "name": "secondary",
+      "type": "int"
+    },
+    {
+      "name": "category",
+      "type": "crafting_book_category"
+    }
+  ]
+}

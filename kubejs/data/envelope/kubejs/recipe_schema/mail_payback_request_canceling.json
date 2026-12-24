@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "address",
+      "type": "string"
+    }
+  ]
+}

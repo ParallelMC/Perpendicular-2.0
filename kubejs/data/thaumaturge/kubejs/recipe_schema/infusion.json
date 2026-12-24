@@ -1,0 +1,46 @@
+{
+  "keys": [
+    {
+      "name": "catalyst",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "components",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "max": 64
+      }
+    },
+    {
+      "name": "aspects",
+      "type": {
+        "type": "list",
+        "component": "thaumaturge:aspect"
+      }
+    },
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "instability",
+      "type": "int",
+      "default_optional": true
+    },
+    {
+      "name": "catalyst_patch",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "research",
+      "type": "thaumaturge:research",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "keys": [
+    {
+      "name": "generated_fluid",
+      "role": "output",
+      "type": {
+        "type": "registry_element",
+        "registry": "fluid"
+      }
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "catalyst_color",
+      "type": "int"
+    },
+    {
+      "name": "production_multiplier",
+      "type": "float"
+    },
+    {
+      "name": "shatter_multiplier",
+      "type": "float"
+    }
+  ]
+}

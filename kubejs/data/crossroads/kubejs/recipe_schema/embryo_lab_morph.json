@@ -1,0 +1,27 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "input_mob",
+      "type": "id"
+    },
+    {
+      "name": "output_mob",
+      "type": "id"
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

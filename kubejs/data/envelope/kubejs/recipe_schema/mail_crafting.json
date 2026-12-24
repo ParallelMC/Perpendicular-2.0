@@ -1,0 +1,30 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    }
+  ]
+}

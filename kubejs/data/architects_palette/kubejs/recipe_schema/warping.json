@@ -1,0 +1,22 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": {
+        "type": "either",
+        "left": "item_stack",
+        "right": "architects_palette:legacy_stack"
+      }
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "dimension",
+      "type": "dimension_resource_key"
+    }
+  ]
+}

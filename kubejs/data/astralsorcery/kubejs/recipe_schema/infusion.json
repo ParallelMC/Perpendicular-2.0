@@ -1,0 +1,42 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "item_input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "fluid_input",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "fluid"
+      }
+    },
+    {
+      "name": "duration",
+      "type": "ticks",
+      "function_names": [
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "name": "fluid_consumption_chance",
+      "type": "float"
+    },
+    {
+      "name": "consume_multiple_fluids",
+      "type": "boolean"
+    },
+    {
+      "name": "accept_chalice_input",
+      "type": "boolean"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "keys": [
+    {
+      "name": "bee_bomb",
+      "role": "input",
+      "type": "item_stack"
+    }
+  ]
+}

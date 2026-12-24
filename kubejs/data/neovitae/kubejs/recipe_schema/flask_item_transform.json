@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "syphon",
+      "type": "int"
+    },
+    {
+      "name": "ticks",
+      "type": "ticks",
+      "function_names": [
+        "ticks",
+        "duration"
+      ]
+    },
+    {
+      "name": "upgradeLevel",
+      "type": "int",
+      "optional": 0
+    }
+  ]
+}

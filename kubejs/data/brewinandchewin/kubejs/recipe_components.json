@@ -1,0 +1,62 @@
+{
+  "brewinandchewin:fluid_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "ingredient",
+        "component": {
+          "type": "either",
+          "left": {
+            "type": "custom_object",
+            "keys": [
+              {
+                "name": "id",
+                "component": "id"
+              },
+              {
+                "name": "components",
+                "component": "ignore",
+                "optional": true
+              }
+            ]
+          },
+          "right": {
+            "type": "either",
+            "left": {
+              "type": "custom_object",
+              "keys": [
+                {
+                  "name": "tag",
+                  "component": {
+                    "type": "either",
+                    "left": "hashed_fluid_tag",
+                    "right": {
+                      "type": "list",
+                      "component": "id"
+                    }
+                  }
+                },
+                {
+                  "name": "components",
+                  "component": "ignore",
+                  "optional": true
+                }
+              ]
+            },
+            "right": "fluid_ingredient"
+          }
+        }
+      },
+      {
+        "name": "amount",
+        "component": "long",
+        "optional": true
+      },
+      {
+        "name": "unit",
+        "component": "string",
+        "optional": true
+      }
+    ]
+  }
+}

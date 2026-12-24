@@ -1,0 +1,20 @@
+{
+  "keys": [
+    {
+      "name": "cell_disassembly_items",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "item_stack"
+      }
+    },
+    {
+      "name": "cell",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      }
+    }
+  ]
+}

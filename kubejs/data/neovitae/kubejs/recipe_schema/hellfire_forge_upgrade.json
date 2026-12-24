@@ -1,0 +1,21 @@
+{
+  "keys": [
+    {
+      "name": "catalysts",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "minDrain",
+      "type": "double"
+    },
+    {
+      "name": "drain",
+      "type": "double"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "lumen_to_crystallize",
+      "type": "id"
+    },
+    {
+      "name": "catalyst_shatter_multiplier",
+      "type": "float"
+    },
+    {
+      "name": "lumen_consumed_per_operation",
+      "type": "positive_int"
+    }
+  ]
+}

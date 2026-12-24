@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "base",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "modifier",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "burnTime",
+      "type": "ticks",
+      "optional": 200,
+      "function_names": [
+        "burnTime",
+        "duration"
+      ]
+    }
+  ]
+}

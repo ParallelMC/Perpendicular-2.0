@@ -1,0 +1,18 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "ae2:entropy_output"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ae2:entropy_input"
+    },
+    {
+      "name": "mode",
+      "type": "string"
+    }
+  ]
+}

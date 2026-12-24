@@ -1,0 +1,31 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "transformInput",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "catalysts",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "minDrain",
+      "type": "double"
+    },
+    {
+      "name": "drain",
+      "type": "double"
+    }
+  ]
+}

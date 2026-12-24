@@ -1,0 +1,16 @@
+{
+  "faunaandorchestra:ingredient": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "ingredient",
+        "component": "ingredient"
+      },
+      {
+        "name": "amount",
+        "component": "int",
+        "optional": true
+      }
+    ]
+  }
+}

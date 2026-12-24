@@ -1,0 +1,13 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "sentient_upgrade",
+      "type": "id"
+    }
+  ]
+}

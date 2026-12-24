@@ -1,0 +1,43 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "pattern",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "key",
+      "role": "input",
+      "type": {
+        "type": "pattern",
+        "component": "optional_ingredient"
+      }
+    },
+    {
+      "name": "weaving_time",
+      "type": "int",
+      "optional": 200,
+      "function_names": [
+        "weaving_time",
+        "duration"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "show_notification",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

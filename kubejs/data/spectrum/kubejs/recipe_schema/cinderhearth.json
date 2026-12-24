@@ -1,0 +1,66 @@
+{
+  "keys": [
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "spectrum:result_stack"
+      }
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "spectrum:stack_input"
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "function_names": [
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "keys": [
+    {
+      "name": "bee",
+      "role": "output",
+      "type": "string"
+    },
+    {
+      "name": "biomes",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "id",
+          "min": 0
+        }
+      }
+    },
+    {
+      "name": "chance",
+      "type": "float",
+      "optional": 1
+    }
+  ]
+}

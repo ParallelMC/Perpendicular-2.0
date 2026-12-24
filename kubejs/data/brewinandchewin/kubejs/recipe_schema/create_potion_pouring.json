@@ -1,0 +1,37 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "fluid_amount",
+      "type": "long",
+      "function_names": [
+        "fluid_amount",
+        "amount"
+      ]
+    },
+    {
+      "name": "container",
+      "role": "input",
+      "type": "item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "can_fill",
+      "type": "boolean",
+      "optional": true,
+      "function_names": [
+        "can_fill",
+        "canFill"
+      ]
+    }
+  ]
+}

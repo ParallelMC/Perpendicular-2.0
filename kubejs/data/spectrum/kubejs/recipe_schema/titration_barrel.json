@@ -1,0 +1,74 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "spectrum:stack_input"
+      }
+    },
+    {
+      "name": "fluid",
+      "role": "input",
+      "type": "fluid_ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "tapping_item",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "min_fermentation_time_hours",
+      "type": "int",
+      "optional": 24
+    },
+    {
+      "name": "fermentation",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

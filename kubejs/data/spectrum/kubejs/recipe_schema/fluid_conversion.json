@@ -1,0 +1,46 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

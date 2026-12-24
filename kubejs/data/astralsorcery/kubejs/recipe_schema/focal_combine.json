@@ -1,0 +1,37 @@
+{
+  "keys": [
+    {
+      "name": "outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "item_stack"
+      }
+    },
+    {
+      "name": "inputs",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "duration",
+      "type": "ticks",
+      "function_names": [
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "name": "color",
+      "type": "int"
+    },
+    {
+      "name": "required_constellation",
+      "type": "id",
+      "default_optional": true
+    }
+  ]
+}

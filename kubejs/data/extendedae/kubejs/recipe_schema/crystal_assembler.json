@@ -1,0 +1,27 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input_items",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "extendedae:item_input"
+      }
+    },
+    {
+      "name": "input_fluid",
+      "role": "input",
+      "type": "extendedae:fluid_input",
+      "default_optional": true,
+      "function_names": [
+        "input_fluid",
+        "fluid"
+      ]
+    }
+  ]
+}

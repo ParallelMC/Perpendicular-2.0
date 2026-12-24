@@ -1,0 +1,37 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "faunaandorchestra:ingredient"
+      }
+    },
+    {
+      "name": "fuel",
+      "role": "input",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "id"
+        }
+      }
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "function_names": [
+        "time",
+        "duration"
+      ]
+    }
+  ]
+}

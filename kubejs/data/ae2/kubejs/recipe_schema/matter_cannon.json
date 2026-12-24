@@ -1,0 +1,13 @@
+{
+  "keys": [
+    {
+      "name": "ammo",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "weight",
+      "type": "float"
+    }
+  ]
+}

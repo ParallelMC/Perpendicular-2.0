@@ -1,0 +1,31 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "bees",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "chance",
+      "type": "float",
+      "optional": 1
+    },
+    {
+      "name": "pollinates",
+      "type": "boolean",
+      "optional": false
+    }
+  ]
+}

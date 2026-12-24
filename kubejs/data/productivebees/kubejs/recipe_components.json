@@ -1,0 +1,26 @@
+{
+  "productivebees:chanced_output": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item",
+        "component": "ingredient"
+      },
+      {
+        "name": "chance",
+        "component": "float",
+        "optional": true
+      },
+      {
+        "name": "min",
+        "component": "int",
+        "optional": true
+      },
+      {
+        "name": "max",
+        "component": "int",
+        "optional": true
+      }
+    ]
+  }
+}

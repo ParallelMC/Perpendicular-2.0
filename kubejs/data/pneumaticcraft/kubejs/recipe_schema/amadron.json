@@ -1,0 +1,57 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "pneumaticcraft:trade_resource"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "pneumaticcraft:trade_resource"
+    },
+    {
+      "name": "offer_id",
+      "type": "id",
+      "function_names": [
+        "offer_id",
+        "offerId"
+      ]
+    },
+    {
+      "name": "level",
+      "type": "int",
+      "optional": 1
+    },
+    {
+      "name": "static",
+      "type": "boolean",
+      "optional": true
+    },
+    {
+      "name": "villager_trade",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "maxStock",
+      "type": "int",
+      "optional": -1
+    },
+    {
+      "name": "inStock",
+      "type": "int",
+      "optional": -1
+    },
+    {
+      "name": "whitelist",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "blacklist",
+      "type": "ignore",
+      "default_optional": true
+    }
+  ]
+}

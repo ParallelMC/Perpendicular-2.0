@@ -1,0 +1,98 @@
+{
+  "neovitae:effect_duration": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "effect",
+        "component": "id"
+      },
+      {
+        "name": "duration",
+        "component": "int"
+      }
+    ]
+  },
+  "neovitae:chance_output": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item",
+        "component": "item_stack"
+      },
+      {
+        "name": "chance",
+        "component": "double",
+        "optional": true
+      }
+    ]
+  },
+  "neovitae:pattern": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "pattern",
+        "component": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      {
+        "name": "key",
+        "component": {
+          "type": "pattern",
+          "component": "optional_ingredient"
+        }
+      }
+    ]
+  },
+  "neovitae:weighted_block": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "entry",
+        "component": "string"
+      },
+      {
+        "name": "weight",
+        "component": "int"
+      }
+    ]
+  },
+  "neovitae:meteor_layer": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "radius",
+        "component": "int"
+      },
+      {
+        "name": "fill",
+        "component": "string"
+      },
+      {
+        "name": "shell",
+        "component": "optional_string",
+        "optional": true
+      },
+      {
+        "name": "additionalWeight",
+        "component": "int",
+        "optional": true
+      },
+      {
+        "name": "minWeight",
+        "component": "int",
+        "optional": true
+      },
+      {
+        "name": "weighted",
+        "component": {
+          "type": "list",
+          "component": "neovitae:weighted_block",
+          "min": 0
+        },
+        "optional": true
+      }
+    ]
+  }
+}

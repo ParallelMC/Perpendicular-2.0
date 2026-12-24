@@ -1,0 +1,40 @@
+{
+  "keys": [
+    {
+      "name": "tiers",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "weaversparadise:tier"
+      }
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "spool_return",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "game_duration",
+      "type": "ticks",
+      "function_names": [
+        "game_duration",
+        "duration"
+      ]
+    },
+    {
+      "name": "spool_cost",
+      "type": "int",
+      "optional": 6
+    },
+    {
+      "name": "spool_return_count",
+      "type": "int",
+      "optional": 6
+    }
+  ]
+}

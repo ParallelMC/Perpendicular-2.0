@@ -1,0 +1,73 @@
+{
+  "pneumaticcraft:temperature_range": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "min",
+        "component": "int",
+        "optional": true
+      },
+      {
+        "name": "max",
+        "component": "int",
+        "optional": true
+      }
+    ]
+  },
+  "pneumaticcraft:thermo_inputs": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item",
+        "component": "optional_ingredient",
+        "optional": true
+      },
+      {
+        "name": "fluid",
+        "component": "flat_sized_fluid_ingredient",
+        "optional": true
+      }
+    ]
+  },
+  "pneumaticcraft:thermo_outputs": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item_output",
+        "component": "item_stack",
+        "optional": true
+      },
+      {
+        "name": "fluid_output",
+        "component": "fluid_stack",
+        "optional": true
+      }
+    ]
+  },
+  "pneumaticcraft:trade_resource": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "resource",
+        "component": {
+          "type": "either",
+          "left": "fluid_stack",
+          "right": "item_stack"
+        }
+      }
+    ]
+  },
+  "pneumaticcraft:fluid_container": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "fluid",
+        "component": {
+          "type": "either",
+          "left": "fluid_stack",
+          "right": "flat_sized_fluid_ingredient"
+        }
+      }
+    ]
+  }
+}

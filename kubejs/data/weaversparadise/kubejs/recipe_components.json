@@ -1,0 +1,24 @@
+{
+  "weaversparadise:tier": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "min_score",
+        "component": "int"
+      },
+      {
+        "name": "max_score",
+        "component": "int"
+      },
+      {
+        "name": "result",
+        "component": "item_stack"
+      },
+      {
+        "name": "count",
+        "component": "int",
+        "optional": true
+      }
+    ]
+  }
+}

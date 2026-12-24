@@ -1,0 +1,10 @@
+{
+  "parent": "oritech:machine",
+  "merge": { "constructors": true },
+  "constructors": [
+    {
+      "keys": ["ingredients"],
+      "overrides": { "results": [] }
+    }
+  ]
+}

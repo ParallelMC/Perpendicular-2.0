@@ -1,0 +1,28 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "aether:block_property_pair"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "aether:block_ingredient"
+    },
+    {
+      "name": "biome",
+      "type": "aether:biome_selector",
+      "default_optional": true
+    },
+    {
+      "name": "mcfunction",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "mcfunction",
+        "mcFunction"
+      ]
+    }
+  ]
+}

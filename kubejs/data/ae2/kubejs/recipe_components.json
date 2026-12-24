@@ -1,0 +1,73 @@
+{
+  "ae2:inscriber_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "middle",
+        "component": "ingredient"
+      },
+      {
+        "name": "top",
+        "component": "ingredient",
+        "optional": true
+      },
+      {
+        "name": "bottom",
+        "component": "ingredient",
+        "optional": true
+      }
+    ]
+  },
+  "ae2:circumstance": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "type",
+        "component": "string"
+      },
+      {
+        "name": "tag",
+        "component": "fluid_tag",
+        "optional": true
+      }
+    ]
+  },
+  "ae2:entropy_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "block",
+        "component": "ignore",
+        "optional": true
+      },
+      {
+        "name": "fluid",
+        "component": "ignore",
+        "optional": true
+      }
+    ]
+  },
+  "ae2:entropy_output": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "block",
+        "component": "ignore",
+        "optional": true
+      },
+      {
+        "name": "fluid",
+        "component": "ignore",
+        "optional": true
+      },
+      {
+        "name": "drops",
+        "component": {
+          "type": "list",
+          "component": "item_stack"
+        },
+        "optional": true
+      }
+    ]
+  }
+}

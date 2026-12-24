@@ -1,0 +1,36 @@
+{
+  "keys": [
+    {
+      "name": "bee",
+      "type": "string"
+    },
+    {
+      "name": "item",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "attribute",
+      "type": "string"
+    },
+    {
+      "name": "method",
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "type": "int",
+      "optional": 0
+    },
+    {
+      "name": "min",
+      "type": "int",
+      "optional": 0
+    },
+    {
+      "name": "max",
+      "type": "int",
+      "optional": 100
+    }
+  ]
+}

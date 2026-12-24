@@ -1,0 +1,42 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "effect",
+      "type": "id"
+    },
+    {
+      "name": "lengthDurationMod",
+      "type": "double"
+    },
+    {
+      "name": "syphon",
+      "type": "int"
+    },
+    {
+      "name": "ticks",
+      "type": "ticks",
+      "function_names": [
+        "ticks",
+        "duration"
+      ]
+    },
+    {
+      "name": "upgradeLevel",
+      "type": "int",
+      "optional": 0
+    },
+    {
+      "name": "exampleBaseDuration",
+      "type": "int",
+      "optional": 3600
+    }
+  ]
+}

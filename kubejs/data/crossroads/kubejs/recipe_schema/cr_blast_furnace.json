@@ -1,0 +1,29 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "fluid_stack"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "slag",
+      "type": "non_negative_int",
+      "optional": 0
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

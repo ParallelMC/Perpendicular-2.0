@@ -1,0 +1,73 @@
+{
+  "astralsorcery:lumen": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "lumen",
+        "component": "id",
+        "optional": true
+      },
+      {
+        "name": "amount",
+        "component": "int"
+      }
+    ]
+  },
+  "astralsorcery:grid_entry": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "type",
+        "component": "string"
+      },
+      {
+        "name": "ingredient",
+        "component": {
+          "type": "either",
+          "left": "nested_sized_fluid_ingredient",
+          "right": "ingredient"
+        }
+      }
+    ]
+  },
+  "astralsorcery:grid_pattern": {
+    "type": "pattern",
+    "component": "astralsorcery:grid_entry"
+  },
+  "astralsorcery:grid": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "pattern",
+        "component": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      {
+        "name": "relay_pattern",
+        "component": {
+          "type": "list",
+          "component": "string"
+        }
+      },
+      {
+        "name": "key",
+        "component": "astralsorcery:grid_pattern"
+      }
+    ]
+  },
+  "astralsorcery:weighted_state": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "data",
+        "component": "block_state"
+      },
+      {
+        "name": "weight",
+        "component": "positive_int"
+      }
+    ]
+  }
+}

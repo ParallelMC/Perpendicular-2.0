@@ -1,0 +1,39 @@
+{
+  "aether:block_property_pair": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "block",
+        "component": "block"
+      },
+      {
+        "name": "properties",
+        "component": {
+          "type": "map",
+          "key": "string",
+          "component": "string",
+          "min": 0
+        },
+        "optional": true
+      }
+    ]
+  },
+  "aether:block_ingredient": {
+    "type": "either",
+    "left": "aether:block_property_pair",
+    "right": {
+      "type": "custom_object",
+      "keys": [
+        {
+          "name": "tag",
+          "component": "block_tag"
+        }
+      ]
+    }
+  },
+  "aether:biome_selector": {
+    "type": "either",
+    "left": "hashed_biome_tag",
+    "right": "id"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "name": "gemInput",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "minDrain",
+      "type": "double"
+    },
+    {
+      "name": "drain",
+      "type": "double"
+    }
+  ]
+}

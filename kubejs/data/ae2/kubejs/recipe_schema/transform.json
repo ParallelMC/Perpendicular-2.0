@@ -1,0 +1,22 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "optional_ingredient"
+      }
+    },
+    {
+      "name": "circumstance",
+      "type": "ae2:circumstance",
+      "default_optional": true
+    }
+  ]
+}

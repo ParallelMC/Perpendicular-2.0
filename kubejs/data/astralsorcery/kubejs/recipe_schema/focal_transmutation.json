@@ -1,0 +1,45 @@
+{
+  "keys": [
+    {
+      "name": "output_states",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "astralsorcery:weighted_state"
+      }
+    },
+    {
+      "name": "input_display_stacks",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "input_predicates",
+      "type": {
+        "type": "list",
+        "component": "ignore"
+      }
+    },
+    {
+      "name": "duration",
+      "type": "ticks",
+      "function_names": [
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "name": "color",
+      "type": "int"
+    },
+    {
+      "name": "requires_focused_starlight",
+      "type": "boolean"
+    },
+    {
+      "name": "required_constellation",
+      "type": "id",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "spectrum:stack_predicate": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "item",
+        "component": "id",
+        "optional": true
+      },
+      {
+        "name": "tag",
+        "component": "item_tag",
+        "optional": true
+      },
+      {
+        "name": "components",
+        "component": "ignore",
+        "optional": true
+      },
+      {
+        "name": "predicates",
+        "component": "ignore",
+        "optional": true
+      },
+      {
+        "name": "preview_components",
+        "component": "ignore",
+        "optional": true
+      },
+      {
+        "name": "count",
+        "component": "int",
+        "optional": true
+      }
+    ]
+  },
+  "spectrum:stack_input": {
+    "type": "either",
+    "left": "spectrum:stack_predicate",
+    "right": {
+      "type": "either",
+      "left": "hashed_item_tag",
+      "right": "id"
+    }
+  },
+  "spectrum:pedestal_pattern": {
+    "type": "pattern",
+    "component": "spectrum:stack_input"
+  },
+  "spectrum:chance_result": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "id",
+        "component": "id"
+      },
+      {
+        "name": "chance",
+        "component": "positive_float"
+      },
+      {
+        "name": "count",
+        "component": "positive_int",
+        "optional": true
+      },
+      {
+        "name": "components",
+        "component": "ignore",
+        "optional": true
+      }
+    ]
+  },
+  "spectrum:wrapped_result": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "result",
+        "component": "item_stack"
+      },
+      {
+        "name": "chance",
+        "component": "float"
+      }
+    ]
+  },
+  "spectrum:result_stack": {
+    "type": "either",
+    "left": "spectrum:wrapped_result",
+    "right": {
+      "type": "either",
+      "left": "spectrum:chance_result",
+      "right": "item_stack"
+    }
+  },
+  "spectrum:additive": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "ingredient",
+        "component": "ingredient"
+      },
+      {
+        "name": "growth_acceleration_mod",
+        "component": "float"
+      },
+      {
+        "name": "ink_consumption_mod",
+        "component": "float"
+      },
+      {
+        "name": "consume_chance_per_second",
+        "component": "float"
+      }
+    ]
+  },
+  "spectrum:level": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "ingredient",
+        "component": "ingredient"
+      },
+      {
+        "name": "ingredient_count_per_bowl",
+        "component": "positive_int"
+      },
+      {
+        "name": "experience",
+        "component": "positive_int"
+      }
+    ]
+  }
+}

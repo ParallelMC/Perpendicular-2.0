@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "name": "upgraded_block",
+      "role": "output",
+      "type": "block"
+    },
+    {
+      "name": "upgrade_item",
+      "role": "input",
+      "type": {
+        "type": "registry_element",
+        "registry": "item"
+      }
+    }
+  ]
+}

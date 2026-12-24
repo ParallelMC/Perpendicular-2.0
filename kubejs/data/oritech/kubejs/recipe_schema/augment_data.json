@@ -1,0 +1,60 @@
+{
+  "keys": [
+    {
+      "name": "toggleable",
+      "type": "boolean"
+    },
+    {
+      "name": "researchCost",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "applyCost",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "requirements",
+      "type": {
+        "type": "list",
+        "component": "id",
+        "min": 0
+      }
+    },
+    {
+      "name": "requiredStation",
+      "type": "id"
+    },
+    {
+      "name": "uiX",
+      "type": "int"
+    },
+    {
+      "name": "uiY",
+      "type": "int"
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "function_names": ["time", "duration"]
+    },
+    {
+      "name": "rfCost",
+      "type": "non_negative_long",
+      "function_names": ["rfCost", "energyCost"]
+    },
+    {
+      "name": "effect",
+      "type": "oritech:augment_effect"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "catalyst",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "aspects",
+      "type": {
+        "type": "list",
+        "component": "thaumaturge:aspect"
+      }
+    },
+    {
+      "name": "research",
+      "type": "thaumaturge:research",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "target",
+      "role": "input",
+      "type": "block"
+    },
+    {
+      "name": "research",
+      "type": "thaumaturge:research",
+      "default_optional": true
+    }
+  ]
+}

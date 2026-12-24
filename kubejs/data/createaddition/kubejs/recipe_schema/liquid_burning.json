@@ -1,0 +1,36 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "createaddition:fluid_input"
+      }
+    },
+    {
+      "name": "burn_time",
+      "type": "ticks",
+      "function_names": [
+        "burn_time",
+        "burnTime",
+        "duration"
+      ]
+    },
+    {
+      "name": "superheated",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "createaddition:processing_result",
+        "min": 0
+      },
+      "optional": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "keys": [
+    {
+      "name": "fluid",
+      "role": "input",
+      "type": "fluid_ingredient"
+    },
+    {
+      "name": "air_per_bucket",
+      "type": "positive_int",
+      "function_names": [
+        "air_per_bucket",
+        "airPerBucket"
+      ]
+    },
+    {
+      "name": "burn_rate",
+      "type": "positive_float",
+      "optional": 1,
+      "function_names": [
+        "burn_rate",
+        "burnRate"
+      ]
+    }
+  ]
+}

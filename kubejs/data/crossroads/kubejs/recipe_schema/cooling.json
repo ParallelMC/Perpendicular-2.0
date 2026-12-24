@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "fuel",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "cooling",
+      "type": "float"
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

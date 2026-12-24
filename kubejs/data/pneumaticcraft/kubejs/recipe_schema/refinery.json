@@ -1,0 +1,22 @@
+{
+  "keys": [
+    {
+      "name": "outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "fluid_stack"
+      }
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "flat_sized_fluid_ingredient"
+    },
+    {
+      "name": "temperature",
+      "type": "pneumaticcraft:temperature_range",
+      "default_optional": true
+    }
+  ]
+}

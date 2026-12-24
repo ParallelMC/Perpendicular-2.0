@@ -1,0 +1,84 @@
+{
+  "create_enchantment_industry:chance_result": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "id",
+        "component": "id"
+      },
+      {
+        "name": "chance",
+        "component": "float"
+      },
+      {
+        "name": "count",
+        "component": "positive_int",
+        "optional": true
+      },
+      {
+        "name": "components",
+        "component": "ignore",
+        "optional": true
+      }
+    ]
+  },
+  "create_enchantment_industry:processing_result": {
+    "type": "either",
+    "left": "create_enchantment_industry:chance_result",
+    "right": {
+      "type": "either",
+      "left": "fluid_stack",
+      "right": "item_stack"
+    }
+  },
+  "create_enchantment_industry:fluid_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "type",
+        "component": "id"
+      },
+      {
+        "name": "amount",
+        "component": "positive_int"
+      },
+      {
+        "name": "fluid",
+        "component": "id",
+        "optional": true
+      },
+      {
+        "name": "tag",
+        "component": "fluid_tag",
+        "optional": true
+      },
+      {
+        "name": "components",
+        "component": "ignore",
+        "optional": true
+      }
+    ]
+  },
+  "create_enchantment_industry:processing_input": {
+    "type": "either",
+    "left": "create_enchantment_industry:fluid_input",
+    "right": "ingredient"
+  },
+  "create_enchantment_industry:stats": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "arcana",
+        "component": "float"
+      },
+      {
+        "name": "eterna",
+        "component": "float"
+      },
+      {
+        "name": "quanta",
+        "component": "float"
+      }
+    ]
+  }
+}

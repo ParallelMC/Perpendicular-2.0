@@ -1,0 +1,96 @@
+{
+  "keys": [
+    {
+      "name": "outputs",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      }
+    },
+    {
+      "name": "grid",
+      "role": "input",
+      "type": "astralsorcery:grid"
+    },
+    {
+      "name": "required_type",
+      "type": "string"
+    },
+    {
+      "name": "duration",
+      "type": "ticks",
+      "function_names": [
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "name": "only_night",
+      "type": "boolean"
+    },
+    {
+      "name": "may_chain",
+      "type": "boolean"
+    },
+    {
+      "name": "base_focus_shatter_chance",
+      "type": "float"
+    },
+    {
+      "name": "required_starlight",
+      "type": {
+        "type": "list",
+        "component": "id",
+        "min": 0
+      }
+    },
+    {
+      "name": "required_lumen",
+      "type": {
+        "type": "list",
+        "component": "astralsorcery:lumen",
+        "min": 0
+      }
+    },
+    {
+      "name": "required_fluid",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "fluid_stack",
+        "min": 0
+      }
+    },
+    {
+      "name": "required_additional_inputs",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "effects",
+      "type": {
+        "type": "list",
+        "component": "id",
+        "min": 0
+      }
+    },
+    {
+      "name": "output_modifiers",
+      "type": {
+        "type": "list",
+        "component": "ignore",
+        "min": 0
+      }
+    },
+    {
+      "name": "focus_constellation",
+      "type": "id",
+      "default_optional": true
+    }
+  ]
+}

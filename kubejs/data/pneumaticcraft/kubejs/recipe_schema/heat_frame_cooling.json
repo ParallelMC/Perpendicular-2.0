@@ -1,0 +1,32 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": {
+        "type": "either",
+        "left": "pneumaticcraft:fluid_container",
+        "right": "ingredient"
+      }
+    },
+    {
+      "name": "temperature",
+      "type": "non_negative_int"
+    },
+    {
+      "name": "bonusMultiplier",
+      "type": "non_negative_float",
+      "optional": 0
+    },
+    {
+      "name": "bonusLimit",
+      "type": "non_negative_float",
+      "optional": 0
+    }
+  ]
+}

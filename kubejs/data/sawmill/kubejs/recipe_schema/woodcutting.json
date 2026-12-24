@@ -1,0 +1,32 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "ingredient_count",
+      "type": "positive_int",
+      "optional": 1,
+      "function_names": [
+        "ingredient_count",
+        "ingredientCount",
+        "input_count"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ],
+  "unique": [
+    "result"
+  ]
+}

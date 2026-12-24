@@ -1,0 +1,35 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "minTier",
+      "type": "int"
+    },
+    {
+      "name": "bloodNeeded",
+      "type": "int"
+    },
+    {
+      "name": "craftSpeed",
+      "type": "int"
+    },
+    {
+      "name": "drainSpeed",
+      "type": "int"
+    },
+    {
+      "name": "copyInputComponents",
+      "type": "boolean",
+      "optional": false
+    }
+  ]
+}

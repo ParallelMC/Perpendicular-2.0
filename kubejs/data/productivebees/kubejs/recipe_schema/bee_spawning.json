@@ -1,0 +1,40 @@
+{
+  "keys": [
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "spawn_item",
+      "role": "input",
+      "type": "ingredient",
+      "default_optional": true,
+      "function_names": [
+        "spawn_item",
+        "spawnItem"
+      ]
+    },
+    {
+      "name": "biomes",
+      "type": {
+        "type": "either",
+        "left": "string",
+        "right": {
+          "type": "list",
+          "component": "id",
+          "min": 0
+        }
+      },
+      "default_optional": true
+    }
+  ]
+}

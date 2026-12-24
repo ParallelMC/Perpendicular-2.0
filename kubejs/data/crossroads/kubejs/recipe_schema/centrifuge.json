@@ -1,0 +1,32 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "crossroads:weighted"
+      }
+    },
+    {
+      "name": "output_fluid",
+      "role": "output",
+      "type": "fluid_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "fluid_stack"
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

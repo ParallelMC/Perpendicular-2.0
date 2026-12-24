@@ -1,0 +1,71 @@
+{
+  "keys": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "melting",
+      "type": {
+        "type": "either",
+        "left": "double",
+        "right": "string"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "boiling",
+      "type": {
+        "type": "either",
+        "left": "double",
+        "right": "string"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "item",
+      "type": "item_tag",
+      "default_optional": true
+    },
+    {
+      "name": "fluid",
+      "type": "fluid_ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "fluid_amount",
+      "type": "non_negative_int",
+      "default_optional": true
+    },
+    {
+      "name": "color",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "effect",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "vessel",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "flame",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

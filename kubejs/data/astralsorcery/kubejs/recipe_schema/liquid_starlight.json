@@ -1,0 +1,52 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "sized_ingredient"
+    },
+    {
+      "name": "other_inputs",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "sized_ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "duration",
+      "type": "ticks",
+      "function_names": [
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "name": "random_additional_duration",
+      "type": "int"
+    },
+    {
+      "name": "color",
+      "type": "int"
+    },
+    {
+      "name": "output_modifiers",
+      "type": {
+        "type": "list",
+        "component": "ignore",
+        "min": 0
+      }
+    },
+    {
+      "name": "consumes_liquid",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "consumes_inputs",
+      "type": "boolean",
+      "optional": true
+    }
+  ]
+}

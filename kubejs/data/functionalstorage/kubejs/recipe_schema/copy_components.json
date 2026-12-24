@@ -1,0 +1,54 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "pattern",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "key",
+      "role": "input",
+      "type": {
+        "type": "pattern",
+        "component": "optional_ingredient"
+      }
+    },
+    {
+      "name": "components",
+      "type": {
+        "type": "list",
+        "component": "id"
+      }
+    },
+    {
+      "name": "copyIndex",
+      "type": "non_negative_int"
+    },
+    {
+      "name": "category",
+      "type": "crafting_book_category",
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "show_notification",
+      "type": "boolean",
+      "default_optional": true,
+      "function_names": [
+        "show_notification",
+        "showNotification"
+      ]
+    }
+  ]
+}

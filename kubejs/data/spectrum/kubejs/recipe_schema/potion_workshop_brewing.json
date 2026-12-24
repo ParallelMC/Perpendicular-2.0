@@ -1,0 +1,117 @@
+{
+  "keys": [
+    {
+      "name": "ingredient1",
+      "role": "input",
+      "type": "spectrum:stack_input"
+    },
+    {
+      "name": "effect",
+      "type": "id"
+    },
+    {
+      "name": "ink_color",
+      "type": "id"
+    },
+    {
+      "name": "ink_cost",
+      "type": "int"
+    },
+    {
+      "name": "ingredient2",
+      "role": "input",
+      "type": "spectrum:stack_input",
+      "default_optional": true
+    },
+    {
+      "name": "ingredient3",
+      "role": "input",
+      "type": "spectrum:stack_input",
+      "default_optional": true
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "optional": 200,
+      "function_names": [
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "base_duration_ticks",
+      "type": "non_negative_int",
+      "default_optional": true
+    },
+    {
+      "name": "potency_modifier",
+      "type": "float",
+      "default_optional": true
+    },
+    {
+      "name": "base_yield",
+      "type": "float",
+      "default_optional": true
+    },
+    {
+      "name": "potency_hard_cap",
+      "type": "int",
+      "default_optional": true
+    },
+    {
+      "name": "applicable_to_potions",
+      "type": "boolean",
+      "default_optional": true
+    },
+    {
+      "name": "applicable_to_tipped_arrows",
+      "type": "boolean",
+      "default_optional": true
+    },
+    {
+      "name": "applicable_to_potion_fillabes",
+      "type": "boolean",
+      "default_optional": true,
+      "alternative_names": [
+        "applicable_to_potion_fillables"
+      ]
+    },
+    {
+      "name": "applicable_to_weapons",
+      "type": "boolean",
+      "default_optional": true
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

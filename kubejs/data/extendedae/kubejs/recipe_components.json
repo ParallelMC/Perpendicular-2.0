@@ -1,0 +1,30 @@
+{
+  "extendedae:item_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "ingredient",
+        "component": "ingredient"
+      },
+      {
+        "name": "amount",
+        "component": "long",
+        "optional": true
+      }
+    ]
+  },
+  "extendedae:fluid_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "ingredient",
+        "component": "fluid_ingredient"
+      },
+      {
+        "name": "amount",
+        "component": "long",
+        "optional": true
+      }
+    ]
+  }
+}

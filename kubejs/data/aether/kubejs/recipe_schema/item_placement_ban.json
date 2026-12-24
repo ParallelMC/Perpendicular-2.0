@@ -1,0 +1,18 @@
+{
+  "keys": [
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "optional_ingredient"
+    },
+    {
+      "name": "biome",
+      "type": "aether:biome_selector"
+    },
+    {
+      "name": "bypass",
+      "type": "aether:block_ingredient",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "keys": [
+    {
+      "name": "display_catalyst",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "per_level",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "components",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "max": 64
+      }
+    },
+    {
+      "name": "aspects",
+      "type": {
+        "type": "list",
+        "component": "thaumaturge:aspect"
+      }
+    },
+    {
+      "name": "research",
+      "type": "thaumaturge:research",
+      "default_optional": true
+    }
+  ]
+}

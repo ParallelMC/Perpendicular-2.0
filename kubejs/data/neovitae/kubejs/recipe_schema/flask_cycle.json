@@ -1,0 +1,32 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "count",
+      "type": "int"
+    },
+    {
+      "name": "syphon",
+      "type": "int"
+    },
+    {
+      "name": "ticks",
+      "type": "ticks",
+      "function_names": [
+        "ticks",
+        "duration"
+      ]
+    },
+    {
+      "name": "upgradeLevel",
+      "type": "int"
+    }
+  ]
+}

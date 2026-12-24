@@ -1,0 +1,23 @@
+{
+  "parent": "oritech:machine",
+  "merge": { "keys": true },
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "spread": "sized_ingredient",
+        "min": 2,
+        "max": 2
+      }
+    },
+    {
+      "name": "time",
+      "type": "int",
+      "function_names": ["time", "requiredSpeed"],
+      "optional": 60
+    }
+  ]
+}

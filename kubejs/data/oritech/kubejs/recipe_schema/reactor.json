@@ -1,0 +1,18 @@
+{
+  "parent": "oritech:machine",
+  "merge": { "keys": true, "constructors": true },
+  "keys": [
+    {
+      "name": "time",
+      "type": "int",
+      "function_names": ["time", "fuelCapacity"],
+      "optional": 60
+    }
+  ],
+  "constructors": [
+    {
+      "keys": ["ingredients"],
+      "overrides": { "results": [] }
+    }
+  ]
+}

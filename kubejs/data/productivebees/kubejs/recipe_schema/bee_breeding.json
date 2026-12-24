@@ -1,0 +1,24 @@
+{
+  "keys": [
+    {
+      "name": "offspring",
+      "role": "output",
+      "type": "string"
+    },
+    {
+      "name": "parent1",
+      "role": "input",
+      "type": "string"
+    },
+    {
+      "name": "parent2",
+      "role": "input",
+      "type": "string"
+    },
+    {
+      "name": "parentDeathChance",
+      "type": "float",
+      "optional": 0
+    }
+  ]
+}

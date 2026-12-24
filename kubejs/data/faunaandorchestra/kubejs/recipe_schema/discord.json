@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "faunaandorchestra:ingredient"
+    },
+    {
+      "name": "essence",
+      "type": "int"
+    },
+    {
+      "name": "base_instability",
+      "type": "int",
+      "function_names": [
+        "base_instability",
+        "baseInstability"
+      ]
+    },
+    {
+      "name": "extra_proportion",
+      "type": "float",
+      "function_names": [
+        "extra_proportion",
+        "extraProportion"
+      ]
+    }
+  ]
+}

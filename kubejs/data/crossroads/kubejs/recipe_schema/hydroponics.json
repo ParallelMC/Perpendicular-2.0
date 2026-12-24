@@ -1,0 +1,38 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": {
+        "type": "either",
+        "left": "crossroads:mill_outputs",
+        "right": "item_stack"
+      }
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "growth_stages",
+      "type": "int",
+      "optional": 1
+    },
+    {
+      "name": "needs_light",
+      "type": "boolean",
+      "optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

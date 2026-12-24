@@ -1,0 +1,70 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": {
+        "type": "either",
+        "left": "fluid_stack",
+        "right": "item_stack"
+      }
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "optional_ingredient",
+        "min": 1,
+        "max": 4
+      }
+    },
+    {
+      "name": "base_fluid",
+      "role": "input",
+      "type": "brewinandchewin:fluid_input",
+      "default_optional": true,
+      "function_names": [
+        "base_fluid",
+        "baseFluid"
+      ]
+    },
+    {
+      "name": "fermenting_time",
+      "type": "ticks",
+      "optional": 9600,
+      "function_names": [
+        "fermenting_time",
+        "duration",
+        "time"
+      ],
+      "alternative_names": [
+        "fermentingtime"
+      ]
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "temperature",
+      "type": "int",
+      "optional": 3
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "default_optional": true
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "default_optional": true
+    }
+  ]
+}

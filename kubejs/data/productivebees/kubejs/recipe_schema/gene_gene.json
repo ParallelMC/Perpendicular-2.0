@@ -1,0 +1,15 @@
+{
+  "keys": [
+    {
+      "name": "id",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ],
+  "hidden": true,
+  "constructors": [
+    {
+      "keys": []
+    }
+  ]
+}

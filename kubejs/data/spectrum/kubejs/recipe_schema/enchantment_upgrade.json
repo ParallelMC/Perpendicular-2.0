@@ -1,0 +1,72 @@
+{
+  "keys": [
+    {
+      "name": "enchantment",
+      "type": {
+        "type": "either",
+        "left": "id",
+        "right": "ignore"
+      }
+    },
+    {
+      "name": "levels",
+      "type": {
+        "type": "list",
+        "component": "spectrum:level"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "bulk_item",
+      "type": "ingredient",
+      "default_optional": true
+    },
+    {
+      "name": "item_scaling",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "xp_scaling",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "level_cap",
+      "type": "int",
+      "default_optional": true
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

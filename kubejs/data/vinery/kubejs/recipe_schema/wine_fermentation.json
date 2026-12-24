@@ -1,0 +1,30 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "juice",
+      "role": "input",
+      "type": "vinery:juice"
+    },
+    {
+      "name": "wine_bottle",
+      "type": "vinery:bottle",
+      "function_names": [
+        "wine_bottle",
+        "bottle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "thaumaturge:research": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "entry",
+        "component": "id"
+      },
+      {
+        "name": "stage",
+        "component": "int",
+        "optional": true
+      },
+      {
+        "name": "negate",
+        "component": "boolean",
+        "optional": true
+      }
+    ]
+  },
+  "thaumaturge:aspect": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "aspect",
+        "component": "id"
+      },
+      {
+        "name": "amount",
+        "component": "positive_int",
+        "optional": true
+      }
+    ]
+  }
+}

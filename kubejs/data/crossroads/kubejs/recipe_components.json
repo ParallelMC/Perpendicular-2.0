@@ -1,0 +1,130 @@
+{
+  "crossroads:beam": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "energy",
+        "component": "non_negative_int",
+        "optional": true
+      },
+      {
+        "name": "potential",
+        "component": "non_negative_int",
+        "optional": true
+      },
+      {
+        "name": "stability",
+        "component": "non_negative_int",
+        "optional": true
+      },
+      {
+        "name": "void",
+        "component": "non_negative_int",
+        "optional": true
+      }
+    ]
+  },
+  "crossroads:beam_mod": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "energy",
+        "component": "float",
+        "optional": true
+      },
+      {
+        "name": "potential",
+        "component": "float",
+        "optional": true
+      },
+      {
+        "name": "stability",
+        "component": "float",
+        "optional": true
+      },
+      {
+        "name": "void",
+        "component": "float",
+        "optional": true
+      },
+      {
+        "name": "void_convert",
+        "component": "float",
+        "optional": true
+      }
+    ]
+  },
+  "crossroads:reagent": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "type",
+        "component": "string"
+      },
+      {
+        "name": "qty",
+        "component": "positive_int",
+        "optional": true
+      }
+    ]
+  },
+  "crossroads:weighted": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "id",
+        "component": "id"
+      },
+      {
+        "name": "count",
+        "component": "positive_int",
+        "optional": true
+      },
+      {
+        "name": "weight",
+        "component": "positive_int",
+        "optional": true
+      },
+      {
+        "name": "components",
+        "component": "ignore",
+        "optional": true
+      }
+    ]
+  },
+  "crossroads:block_input": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "block",
+        "component": {
+          "type": "either",
+          "left": "block",
+          "right": {
+            "type": "list",
+            "component": "block"
+          }
+        },
+        "optional": true
+      },
+      {
+        "name": "tag",
+        "component": "block_tag",
+        "optional": true
+      }
+    ]
+  },
+  "crossroads:blocks": {
+    "type": "list",
+    "component": "crossroads:block_input"
+  },
+  "crossroads:reagent_list": {
+    "type": "list",
+    "component": "crossroads:reagent",
+    "min": 0
+  },
+  "crossroads:mill_outputs": {
+    "type": "list",
+    "component": "item_stack"
+  }
+}

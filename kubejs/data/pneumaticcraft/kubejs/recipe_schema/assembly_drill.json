@@ -1,0 +1,20 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "input",
+      "role": "input",
+      "type": "flat_sized_ingredient"
+    },
+    {
+      "name": "program",
+      "type": "string",
+      "optional": "drill",
+      "always_write": true
+    }
+  ]
+}

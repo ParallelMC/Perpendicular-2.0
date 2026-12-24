@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "faunaandorchestra:ingredient"
+      }
+    },
+    {
+      "name": "catalyst",
+      "role": "input",
+      "type": "optional_item_stack",
+      "default_optional": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "keys": [
+    {
+      "name": "input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "modifier",
+      "type": "string"
+    },
+    {
+      "name": "complexity",
+      "type": "int",
+      "optional": 0
+    },
+    {
+      "name": "soul_complexity",
+      "type": "int",
+      "optional": 0
+    },
+    {
+      "name": "returned_container",
+      "role": "output",
+      "type": "item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}

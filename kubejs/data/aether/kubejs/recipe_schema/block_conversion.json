@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "aether:block_property_pair"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "aether:block_ingredient"
+    },
+    {
+      "name": "mcfunction",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "mcfunction",
+        "mcFunction"
+      ]
+    }
+  ]
+}

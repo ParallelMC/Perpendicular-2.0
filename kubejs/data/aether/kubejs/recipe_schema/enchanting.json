@@ -1,0 +1,45 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredient",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "category",
+      "type": {
+        "type": "enum",
+        "enum": "com.aetherteam.aether.recipe.AetherBookCategory"
+      }
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "cookingtime",
+      "type": "ticks",
+      "optional": 250,
+      "function_names": [
+        "cookingtime",
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

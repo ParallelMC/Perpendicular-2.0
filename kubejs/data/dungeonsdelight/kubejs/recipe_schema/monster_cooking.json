@@ -1,0 +1,56 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "container",
+      "role": "input",
+      "type": "optional_item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "cookingtime",
+      "type": "ticks",
+      "optional": 200,
+      "function_names": [
+        "cookingtime",
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "recipe_book_tab",
+      "type": "string",
+      "default_optional": true,
+      "function_names": [
+        "recipe_book_tab",
+        "tab"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

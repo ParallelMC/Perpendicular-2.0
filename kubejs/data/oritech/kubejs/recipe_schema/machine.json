@@ -1,0 +1,56 @@
+{
+  "keys": [
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      }
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "min": 0
+      }
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "function_names": ["time", "duration", "processingTime"],
+      "optional": 60
+    },
+    {
+      "name": "fluidInput",
+      "role": "input",
+      "function_names": ["fluidInput", "inputFluid"],
+      "type": {
+        "type": "either",
+        "left": "flat_sized_fluid_ingredient",
+        "right": "oritech:fluid_input"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "fluidOutputs",
+      "role": "output",
+      "function_names": ["fluidOutputs", "outputFluids"],
+      "type": {
+        "type": "list",
+        "component": "oritech:fluid_output",
+        "min": 0
+      },
+      "optional": []
+    }
+  ],
+  "constructors": [
+    { "keys": ["results", "ingredients"] },
+    { "keys": ["results", "ingredients", "time"] },
+    { "keys": ["results", "ingredients", "time", "fluidInput"] },
+    { "keys": ["results", "ingredients", "time", "fluidInput", "fluidOutputs"] }
+  ]
+}

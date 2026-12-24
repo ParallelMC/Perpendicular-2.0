@@ -1,0 +1,47 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "pattern",
+      "type": {
+        "type": "list",
+        "component": "string"
+      }
+    },
+    {
+      "name": "key",
+      "role": "input",
+      "type": {
+        "type": "pattern",
+        "component": "optional_ingredient"
+      }
+    },
+    {
+      "name": "vis",
+      "type": "positive_int"
+    },
+    {
+      "name": "crystals",
+      "type": {
+        "type": "list",
+        "component": "thaumaturge:aspect",
+        "min": 0,
+        "max": 6
+      }
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "research",
+      "type": "thaumaturge:research",
+      "default_optional": true
+    }
+  ]
+}

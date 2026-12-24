@@ -1,0 +1,110 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "spectrum:stack_input",
+        "min": 0,
+        "max": 7
+      }
+    },
+    {
+      "name": "result",
+      "role": "output",
+      "type": "item_stack",
+      "default_optional": true
+    },
+    {
+      "name": "fluid",
+      "role": "input",
+      "type": {
+        "type": "either",
+        "left": "id",
+        "right": "fluid_ingredient"
+      },
+      "default_optional": true
+    },
+    {
+      "name": "time",
+      "type": "ticks",
+      "optional": 200,
+      "function_names": [
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "disable_yield_upgrades",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "play_crafting_finished_effects",
+      "type": "boolean",
+      "optional": true
+    },
+    {
+      "name": "copy_components",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "world_conditions",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "effects",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "description",
+      "type": "ignore",
+      "default_optional": true
+    },
+    {
+      "name": "required_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "required_advancement",
+        "requiredAdvancement"
+      ]
+    },
+    {
+      "name": "reveal_secret_advancement",
+      "type": "id",
+      "default_optional": true,
+      "function_names": [
+        "reveal_secret_advancement",
+        "revealSecretAdvancement"
+      ]
+    },
+    {
+      "name": "additional_recipe_viewer_results",
+      "type": {
+        "type": "list",
+        "component": "item_stack",
+        "min": 0
+      },
+      "default_optional": true
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

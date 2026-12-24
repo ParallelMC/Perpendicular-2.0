@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "main_input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "secondary_input",
+      "role": "input",
+      "type": "ingredient"
+    },
+    {
+      "name": "datacopy",
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default_optional": true
+    }
+  ]
+}
