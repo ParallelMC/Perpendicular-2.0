@@ -1,0 +1,13 @@
+name = "Essentials"
+filename = "essentials-1.21.1-2.17.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b41a1c79e87dcd0b2fcf8cbf79f52403c78637cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8384593
+project-id = 293752

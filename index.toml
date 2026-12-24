@@ -122,7 +122,7 @@ hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
-hash = "87b3d6726ffae715d9914f9cb5a54d8ef49c72e3f1e7a277bc3de744553a362e"
+hash = "3f244acbafe113f005851cefce80fbddf4abca6e44819b1e6f6814ccdf28b466"
 
 [[files]]
 file = "config/emi.css"
@@ -222,7 +222,7 @@ hash = "5897e7e64cdf5292208bdfb6f99b63f396507a55af5b7fc5af5687a207430b9b"
 
 [[files]]
 file = "config/morphtool-common.toml"
-hash = "d7d18a1e25f7270b2b19c67b1f61683d5ed01de9ba7a1c4e1bc8225b07961403"
+hash = "4f9c469ed68da5e2a79453d42606e11923a8c6efd3fb84e2c9424262766a4b3f"
 
 [[files]]
 file = "config/neovitae/hud_elements.json"
@@ -433,6 +433,10 @@ file = "config/yosbr/config/xaerohud.txt"
 hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
+file = "defaultconfigs/crossroads-server.toml"
+hash = "e77b8bd4d1ee201dd794214402299a6885201829d27aaa8f85eaad90a6380a27"
+
+[[files]]
 file = "defaultconfigs/openpartiesandclaims-default-player-config.toml"
 hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 
@@ -570,7 +574,7 @@ hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "c357cea6dbc781da2b09a792404f97dd3e3453a75bd4870de83a1a6538180e40"
+hash = "6cf815295bb6765f73338fd21a81da6671d55848d4349e94e4095437ca86cdd0"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
@@ -1158,6 +1162,11 @@ hash = "e16341547a7e580456c1ec30e0b220ee6db94f40293b839e15d09d793468c0df"
 metafile = true
 
 [[files]]
+file = "mods/crossroads-mc.pw.toml"
+hash = "a4dda240a1c4d0c26f37f6611059e954cd2d3a62f6f94d49f1a39e0f192929c4"
+metafile = true
+
+[[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "711a048c1d8c6b26de6b9c97bd63ce7559da1935f03e3c57721aa481ce3f9c77"
 metafile = true
@@ -1365,6 +1374,11 @@ metafile = true
 [[files]]
 file = "mods/envelope.pw.toml"
 hash = "fb91d860460ea53b1fc53604b9ce1b605a653cb021b44664eaa6a61b8abb1888"
+metafile = true
+
+[[files]]
+file = "mods/essentials.pw.toml"
+hash = "96b33382c2210ca6bf115d9db509bb173f79146ed505b8a2e8a80567abe1f505"
 metafile = true
 
 [[files]]
@@ -2150,6 +2164,11 @@ metafile = true
 [[files]]
 file = "mods/pingit.pw.toml"
 hash = "0277f1fac091e2c3384029c39b309cfd260f88e12a795b33da65b058db710fff"
+metafile = true
+
+[[files]]
+file = "mods/pipe-connector.pw.toml"
+hash = "7b1a5430629c9f5f6f26563548718e7bf0f9dd3a87c4bc35119b740941e74b39"
 metafile = true
 
 [[files]]

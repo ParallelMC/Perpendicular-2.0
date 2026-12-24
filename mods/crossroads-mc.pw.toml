@@ -1,0 +1,13 @@
+name = "Crossroads"
+filename = "crossroads-1.21.1-2.12.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c96684e16911bfd3c41bb9dd6950ec0cc1805106"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9386883
+project-id = 250231
