@@ -1529,6 +1529,9 @@ file = "kubejs/package.json"
 hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
 
 [[files]]
+file = "kubejs/server_scripts/loot/chest_loot.js"
+hash = "024852d66822a5a40281f310843129c5a9bb499e0aa937975829dcf151a22909"
+
 file = "kubejs/server_scripts/dungeon_loot.js"
 hash = "e89d59717b7f5a50cc62d53f1dc05f94bf18c5e382f37fa8d28ad49a1439832a"
 
