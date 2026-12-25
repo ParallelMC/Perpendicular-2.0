@@ -494,11 +494,11 @@ hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
-hash = "c354bb307a4ab66268517c1eea57bf4e47134e4b722890198714cd742db14bfd"
+hash = "50c2d8ff5be50b6d979cdc29d01fd43388d593875e6382022e409eedc065ffbe"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
-hash = "b23e18ceb77c5755507df77badcb4f4f2af367c66705b142410da4ee9e6dc465"
+hash = "f3bb8badf2e9d29b4bb397548a88438b7a9adfbab03e27c862b2fb833feb1476"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
