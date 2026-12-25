@@ -31,6 +31,7 @@ ServerEvents.tags('item', event => {
         'ftbquests:book',
         'guided:guide_book',
         'modonomicon:modonomicon',
+        'moresnifferflowers:beroot_cook_book',
         'neovitae:guide_book',
         'pulsetech:datasheet',
         'spectrum:guidebook',

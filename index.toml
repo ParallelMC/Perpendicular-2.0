@@ -126,7 +126,7 @@ hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
-hash = "ccb8e32c90f85ad784f33c6d2ab51af10cd396ab6adb098bdf8e925bb04afb80"
+hash = "b1a0c3d3ff0b47cf2dfd75d14726eedcb9ce4ff51b35999f6f6a1952e187b2eb"
 
 [[files]]
 file = "config/emi.css"
@@ -1637,11 +1637,11 @@ hash = "337c6f85834e0205d519837acfd0ac67e3fdb75cb2bb7e60fbcd29a11d7fb2bc"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "b50bfa3bfbfa71b8e409e9241aa3579ea1a6931c337ad87e8430cc3b15bfc840"
+hash = "3870afb1c9aac1330d9ad800375141ee3f1b59fb973585862189fd5fe7f1bcb9"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
-hash = "e70286d0dffdf41386a9ccf830e8801f5618a283a7368b398efd4a386008b665"
+hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"

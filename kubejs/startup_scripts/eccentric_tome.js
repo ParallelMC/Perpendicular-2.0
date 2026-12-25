@@ -45,6 +45,10 @@ global.ECCENTRIC_TOME_DATA = {
                 count: 1,
                 id:"modonomicon:modonomicon"
             }],
+            "moresnifferflowers": [{
+                "count": 1,
+                "id": "moresnifferflowers:beroot_cook_book"
+            }],
             "neovitae": [{
                 "components": {
                     "modonomicon:book_id": "neovitae:guide"
