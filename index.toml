@@ -1605,7 +1605,7 @@ hash = "510751f8aa5849c5c8542dc8d013ba33d25bdb6bbf8f854c0b7c00b69bac01d3"
 
 [[files]]
 file = "kubejs/server_scripts/starter_items.js"
-hash = "b58ccee04e7fb60681a91a763ab773a609b5e76757d315ebd88999172d7df1da"
+hash = "6e89a31fd8b4f73801d2e46956b3ceeabf2a741c71acc83a1910a0092038b451"
 
 [[files]]
 file = "kubejs/server_scripts/tags/README.txt"
@@ -1629,7 +1629,10 @@ hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "6cf815295bb6765f73338fd21a81da6671d55848d4349e94e4095437ca86cdd0"
+
+[[files]]
+file = "kubejs/startup_scripts/eccentric_tome.js"
+hash = "e70286d0dffdf41386a9ccf830e8801f5618a283a7368b398efd4a386008b665"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
