@@ -166,7 +166,7 @@ hash = "11d1f9d11380870878e48e164d8a6b9ed56c83753f6a071b52c6abed137c156d"
 
 [[files]]
 file = "config/friendsandfoes.json"
-hash = "057ed17d6bdf40f027d70d6eb5694bd371bf1f1d6ca84400122e8da375ec0ba9"
+hash = "fae98df3faf7d2bd88b862fb8382adaf632afa9a5db880c7e2485f6b562729bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -222,7 +222,7 @@ hash = "d7cbbc8505532ed27d9f2949b0b858fa0d0a4960e5b306e93df4e03800aac783"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "29cb47b04e4df98d2333e8086cb3bd54918ef88dd01bdd9105a1ed4633af673c"
+hash = "3a1b49bc0afbf45d42583902135aa9f3d99e59c3047784ff4148a9c1c09b00c7"
 
 [[files]]
 file = "config/item_descriptions.toml"

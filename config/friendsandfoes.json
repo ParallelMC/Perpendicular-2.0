@@ -7,7 +7,7 @@
   "barnacleSpawnWeight": 4,
   "barnacleSpawnMinGroupSize": 1,
   "barnacleSpawnMaxGroupSize": 1,
-  "enableCopperGolem": true,
+  "enableCopperGolem": false,
   "generateCopperGolemWorkstationStructureInVillages": true,
   "copperGolemWorkstationStructureWeight": 1,
   "generateCopperGolemInAncientCity": true,
