@@ -298,7 +298,7 @@ hash = "ff2d3e79eb8aac3004ba0e41508bdba0185176840ae630dff22db1dc852c321a"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "bebd5ea1ae65a4f439b8e6b30597b52be90e870a78223d9d0794028707e0c304"
+hash = "7cb6922a7ff9c1f8e01fb930b96516842fe8902fa0044cb2ff67fdc970e15b72"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
