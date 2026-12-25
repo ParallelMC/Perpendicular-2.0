@@ -3438,11 +3438,6 @@ hash = "a77a5c811e89f70077c8a2fb72f6c77bebe018a3713d90266a4454fac4d1a8c4"
 metafile = true
 
 [[files]]
-file = "mods/simple-villager-follow.pw.toml"
-hash = "70a585270233cc1621474e892fe4817daba4e776f5f9d4019301646cefbabc6a"
-metafile = true
-
-[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "ff2b1b18b45cd200ed7f17e37f9ad714f56986675d0ca70d6e5e78a6753da18e"
 metafile = true
