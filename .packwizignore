@@ -21,3 +21,4 @@ packwiz
 /kubejs/config/
 /kubejs/*/jsconfig.json
 # .github/workflows/*
+/debug.log

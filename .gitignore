@@ -12,3 +12,4 @@ questIds.ps1
 /kubejs/probe/
 /kubejs/config/
 /kubejs/*/jsconfig.json
+/debug.log
