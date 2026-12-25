@@ -1,0 +1,34 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "create:sized_fluid_ingredient",
+        "max": 2,
+        "min": 2
+      }
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "fluid_stack",
+        "max": 2,
+        "min": 2
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "processing_time",
+        "duration"
+      ]
+    }
+  ]
+}

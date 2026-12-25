@@ -1,0 +1,38 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "max": 1
+      }
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "create:processing_output",
+        "max": 1
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "processing_time",
+        "duration"
+      ]
+    },
+    {
+      "name": "energy",
+      "type": "non_negative_int",
+      "optional": 2000,
+      "excluded": true
+    }
+  ]
+}

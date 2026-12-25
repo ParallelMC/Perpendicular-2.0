@@ -1,0 +1,54 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "create:sized_fluid_ingredient",
+        "max": 1
+      }
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "fluid_stack",
+        "max": 6
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "processing_time",
+        "duration"
+      ]
+    },
+    {
+      "name": "heat_requirement",
+      "type": "create:heat_condition",
+      "optional": "none",
+      "excluded": true,
+      "function_names": [
+        "heatRequirement",
+        "heat_requirement"
+      ]
+    }
+  ],
+  "functions": {
+    "heated": {
+      "type": "set",
+      "key": "heat_requirement",
+      "value": "heated"
+    },
+    "superheated": {
+      "type": "set",
+      "key": "heat_requirement",
+      "value": "superheated"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": {
+          "type": "either",
+          "left": "create:sized_fluid_ingredient",
+          "right": "ingredient"
+        },
+        "max": 8,
+        "spread": {
+          "type": "either",
+          "left": "ignore",
+          "right": "sized_ingredient"
+        }
+      }
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": {
+          "type": "either",
+          "left": "fluid_stack",
+          "right": "create:processing_output"
+        },
+        "max": 8
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "processing_time",
+        "duration"
+      ]
+    },
+    {
+      "name": "machines",
+      "type": {
+        "type": "list",
+        "component": "id",
+        "min": 0
+      },
+      "optional": [],
+      "excluded": true
+    },
+    {
+      "name": "allowed_vat_types",
+      "type": {
+        "type": "list",
+        "component": "id",
+        "min": 0
+      },
+      "optional": [],
+      "excluded": true,
+      "function_names": [
+        "allowedVatTypes",
+        "allowed_vat_types"
+      ]
+    },
+    {
+      "name": "min_size",
+      "type": "non_negative_int",
+      "optional": 0,
+      "excluded": true,
+      "function_names": [
+        "minSize",
+        "min_size"
+      ]
+    },
+    {
+      "name": "heat_level",
+      "type": "int",
+      "optional": 0,
+      "excluded": true,
+      "function_names": [
+        "heatLevel",
+        "heat_level"
+      ]
+    },
+    {
+      "name": "pressure",
+      "type": "int",
+      "optional": 0,
+      "excluded": true
+    },
+    {
+      "name": "heat_requirement",
+      "type": "create:heat_condition",
+      "optional": "none",
+      "excluded": true,
+      "function_names": [
+        "heatRequirement",
+        "heat_requirement"
+      ]
+    }
+  ],
+  "functions": {
+    "heated": {
+      "type": "set",
+      "key": "heat_level",
+      "value": 1
+    },
+    "superheated": {
+      "type": "set",
+      "key": "heat_level",
+      "value": 2
+    }
+  }
+}

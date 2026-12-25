@@ -1397,6 +1397,38 @@ file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
 hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
 
 [[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/casting.json"
+hash = "22f6ebb9b9f97f4c9d98be42512364d17bcddfcabda867e4403e0fcacd70d85a"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/coking.json"
+hash = "4e31c978632f931affd32d21537693856a7feb4a7d98434d2ba9003beaac5255"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/distillation.json"
+hash = "598cd5db7f8ee402413b68efcba15e1c3c3b76ebdd48da40bdefe376b11397b2"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/hot_blast.json"
+hash = "7b30c32fc1a49d94b6195b21504f0241771a0f849f6c6d4a5b4bfb6fa6c1c672"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/industrial_blasting.json"
+hash = "326b4777c8542adfabbc95e7efcd49b846a14ccd0b9715c0e67ac93480bedf7e"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/polarizing.json"
+hash = "660f30021bc5dc03c62bcd5ee1442ee953753922ce6115cde0dd95d5b9bf563a"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/vat.json"
+hash = "de37e0b9c18f1ce0ac4138a33ce7a5af4ecd268ce30c3f70e5cbdd5f756fc0ea"
+
+[[files]]
+file = "kubejs/data/tfmg/kubejs/recipe_schema/winding.json"
+hash = "8204e9a3f2d0ec8e3973cc5d661535cca2d7e6c07a8b4fc0f897977f579a67cf"
+
+[[files]]
 file = "kubejs/data/thaumaturge/kubejs/recipe_components.json"
 hash = "11c576824ec387ac5dc377469f86ca01a3afe478aa8c5cc1c6aeb37d6b67e99a"
 
@@ -2814,11 +2846,6 @@ metafile = true
 [[files]]
 file = "mods/kubejs-enderio.pw.toml"
 hash = "2fea9584cbfedcd1673a07defcdac53f1f37c080b6064288710d3f4165b827cd"
-metafile = true
-
-[[files]]
-file = "mods/kubejs-tfmg.pw.toml"
-hash = "c41c80876b159f03befc102013383318036976611d6fa6a387b97c413e685191"
 metafile = true
 
 [[files]]

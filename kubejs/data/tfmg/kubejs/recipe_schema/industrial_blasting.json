@@ -1,0 +1,42 @@
+{
+  "keys": [
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "max": 2
+      }
+    },
+    {
+      "name": "results",
+      "role": "output",
+      "type": {
+        "type": "list",
+        "component": "fluid_stack",
+        "max": 3
+      }
+    },
+    {
+      "name": "processing_time",
+      "type": "int",
+      "optional": 0,
+      "function_names": [
+        "processingTime",
+        "processing_time",
+        "duration"
+      ]
+    },
+    {
+      "name": "hot_air_usage",
+      "type": "int",
+      "optional": 0,
+      "excluded": true,
+      "function_names": [
+        "hotAirUsage",
+        "hot_air_usage"
+      ]
+    }
+  ]
+}
