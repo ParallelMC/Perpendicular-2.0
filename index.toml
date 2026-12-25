@@ -369,6 +369,10 @@ file = "config/weaversparadise-client.toml"
 hash = "925f8eaa115f72db73fea858fb2ce482d6a2f43cb17b2f42a04ebcea21b7a1f4"
 
 [[files]]
+file = "config/weaversparadise-common.toml"
+hash = "fb039003cda1f41b596518047baf4b812a593040b081e9ffa362457225a7b73d"
+
+[[files]]
 file = "config/wwoo/config.json5"
 hash = "404801ba51c23926701b4f5138444cfb520a60abdad89b9389e4ac5aacc08333"
 
@@ -2599,6 +2603,11 @@ hash = "220e3dbe7c945eba88c495ecc6be2b7bdbfec31e4260e7b9dd22e6c2c511ca35"
 metafile = true
 
 [[files]]
+file = "mods/guided-api.pw.toml"
+hash = "2aa324cfe7fa7f5e4c4b041fec212ae2055f6933a2418050ac70b86be992c3cb"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "62637d9fa6059eee6042ffe48185a94621d4f45e0c3e77397b4e19cbbcbc59fb"
 metafile = true
@@ -3685,7 +3694,7 @@ metafile = true
 
 [[files]]
 file = "mods/weavers-paradise.pw.toml"
-hash = "7305984b08cfdfdbb55798bc54b21deb168e9e416921d0f174639a737a0e30aa"
+hash = "3781bb6b82466dc09914bd1ba16f7e98741cddd404d4820d6375b9e7e744fc49"
 metafile = true
 
 [[files]]

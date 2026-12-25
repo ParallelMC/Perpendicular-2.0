@@ -1,0 +1,13 @@
+name = "Guided API"
+filename = "guided-neoforge-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c033fb1edec4ad803e7174c7550dcc3e5357d867"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10550307
+project-id = 1837527

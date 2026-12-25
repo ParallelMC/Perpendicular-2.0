@@ -1,13 +1,13 @@
 name = "Weavers Paradise"
-filename = "weaversparadise-1.6.4.jar"
+filename = "weaversparadise-neoforge-1.7.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cca71b85e37d8d81c1e93a23330f40f72feb6adb"
+hash = "8124a4da9b45a7ec34ce3e9d98f79154ad76542e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9479905
+file-id = 10556587
 project-id = 1334789

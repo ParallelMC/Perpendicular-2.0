@@ -1,0 +1,12 @@
+#Whether items have special abilities when enchanted
+itemAbilities = true
+#Chance for an armor lootbox to spawn in chest loot
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+armorLootboxChance = 0.05
+#Chance for a plushie to spawn in chest loot
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+plushieChance = 0.05
+#Whether players receive the Weavers Manual when joining a world for the first time
+giveGuidebookOnFirstJoin = false
