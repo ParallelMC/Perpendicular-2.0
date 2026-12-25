@@ -8,15 +8,26 @@
 	"caverns_and_chasms",
 	"oritech",
     "create",
-	"tfmg",
-	"neovitae",
-	"spelunkery",
 	"pneumaticcraft",
+	"tfmg",
+	"spelunkery",
+	"neovitae",
 	"ratatouille",
-	"createpropulsion"
+	"createpropulsion",
+    "crossroads",
+    "darkerdepths",
+    "etcetera"
   ],
   "priority_overrides": {
-	"c:nuggets/netherite": "caverns_and_chasms"
+	"c:nuggets/netherite": "caverns_and_chasms",
+	"c:dusts/iron": "neovitae",
+	"c:dusts/copper": "neovitae",
+	"c:dusts/gold": "neovitae",
+    "c:dusts/lapis": "neovitae",
+    "c:dusts/nickel": "neovitae",
+    "c:dusts/platinum": "neovitae",
+    "c:dusts/tin": "neovitae",
+    "c:dusts/uranium": "neovitae"
   },
   "stone_variants": [
     "stone",

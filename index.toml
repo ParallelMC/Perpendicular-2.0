@@ -42,11 +42,11 @@ hash = "eda656f8fb8ae687b532aaf8a301db25e6738d4ac7c6d3a48bb559ea5897b2ee"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
-hash = "7108532075362636f3b31840330960336bbfdced5c94f23779b0a306faabf1b5"
+hash = "3b76abd31496a83e778a0c957b853372fe8b7a3575d66e9f47698c5f253b3382"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "0367dec2e7b8def9f1beaa7f3ec8979174cb41f2dd7b404641ae96e1da7e0481"
+hash = "b891cdc46cabbe722632c7898e1547219958d9892ce19f1fc791a5af36bbefe0"
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -294,7 +294,7 @@ hash = "ff2d3e79eb8aac3004ba0e41508bdba0185176840ae630dff22db1dc852c321a"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "fc3171b2580ac1fc85894a8491d01e9b51b2a741dd7b7052671ec0488d83cf2b"
+hash = "bebd5ea1ae65a4f439b8e6b30597b52be90e870a78223d9d0794028707e0c304"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -342,7 +342,7 @@ hash = "7422ae3cafc8aae23ebbbe06e3c04e7d22c19688d1b6bb16a33b6c76cd016089"
 
 [[files]]
 file = "config/supplementaries-common.toml"
-hash = "65b3b1a6738b19636421919f6eb6ffcf7c13a2bea98b6fb666d981fb781199f8"
+hash = "ae1e275348100e0c38634865211ebb4a6daecbd2d73e46a78da0aabdf2f80da6"
 
 [[files]]
 file = "config/thaumaturge-client.toml"

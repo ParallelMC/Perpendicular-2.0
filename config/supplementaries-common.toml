@@ -379,7 +379,7 @@
 		door-like_gates = false
 
 	[building.gold_bars]
-		enabled = true
+		enabled = false
 
 	[building.item_shelf]
 		enabled = true
@@ -514,7 +514,7 @@
 
 [tools]
 	candy = true
-	altimeter = true
+	altimeter = false
 	confetti_popper = true
 
 	[tools.quiver]
