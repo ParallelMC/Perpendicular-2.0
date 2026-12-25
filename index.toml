@@ -1,8 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Advancedperipherals/metaphysics.toml"
+hash = "c6c2b6a9520975f59e76187774dc121cfaaaa45855511bbbe0bb2ff7f4223972"
+
+[[files]]
 file = "config/Advancedperipherals/peripherals.toml"
-hash = "ca544cf7e24e980b0ce3c5574080cc00b5363190209e48e401ffd42992fe6254"
+hash = "8d2b6f695be863fb653833fbe9778787dc24aefe851a9fe697ce9bc7fad3e187"
 
 [[files]]
 file = "config/Advancedperipherals/world.toml"
@@ -286,7 +290,7 @@ hash = "927ada88f72f17f8280132ac51ae58bae8fc5d93358f359807bd5c51b0714f11"
 
 [[files]]
 file = "config/pneumaticcraft-common.toml"
-hash = "d18c7fdaa52b97b82573aebd448b554d109cac31c16012e1c6ccc52fafd697a3"
+hash = "eea0bd61140c3f21cb7557617a8077984cc0e482ba1e44cb106145b3d9276381"
 
 [[files]]
 file = "config/pneumaticcraft/PneumaticArmorHUDLayout.cfg"
@@ -318,7 +322,7 @@ hash = "b1c986e16f374fcbe9cd0f8a19327af34fa0e2feacbadb63cc3781bcf7b4d912"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
-hash = "a27a808ecf7e12cb45ff72a2a8b601a5820de0493c85e6f83eddec3c346fa0e4"
+hash = "f3acec0fb6181008103b456fd88f42a97d76cadc47d25e82ee41e40d471ba6f0"
 
 [[files]]
 file = "config/spectrum-startup.toml"
@@ -1537,7 +1541,11 @@ hash = "e89d59717b7f5a50cc62d53f1dc05f94bf18c5e382f37fa8d28ad49a1439832a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
-hash = "825d529e1b080b3ac52f9e8e4ac026ac9af0f0f83f13084ea3c8e51157135b6f"
+hash = "a051c64fa23dfa40ce3d4ee550ac1055ec14c13c611dd55db6b302a21fc0ff49"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/deletion.js"
+hash = "0c3d72ade3cbba40d98c185d7b2211486a8b5bbe7b09592fde2e75bc223d77c3"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/enderio.js"

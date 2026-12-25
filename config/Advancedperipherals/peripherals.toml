@@ -63,7 +63,7 @@
 		#Enable the Chat Box or not.
 		enableChatBox = true
 		#Defines default chatbox prefix
-		defaultChatBoxPrefix = "AP"
+		defaultChatBoxPrefix = "Chat Box"
 		#Defines the maximal range of the chat box in blocks. -1 for infinite. If the range is not -1, players in other dimensions won't able to receive messages
 		# Default: -1
 		# Range: -1 ~ 30000000
@@ -75,7 +75,7 @@
 		#If true, the chat box is able to send messages to other dimensions than its own
 		chatBoxMultiDimensional = true
 		#If true, the chat box cannot use 'run_command' action
-		chatBoxPreventRunCommand = false
+		chatBoxPreventRunCommand = true
 		#If true, the chat box will wrap and execute 'run_command' or 'suggest_command' action with zero permission, in order to prevent operators accidently run dangerous commands.
 		chatBoxWrapCommand = true
 		#These commands won't send via 'run_command' or 'suggest_command' action. It will match as a regex pattern if starts with '^', otherwise will match as prefix. '/' prefix should not present.
