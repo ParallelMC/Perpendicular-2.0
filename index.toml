@@ -341,6 +341,10 @@ file = "config/stylisheffects-client.toml"
 hash = "4b580832d006f21360904b3c0e92600eb3f6a3ec080385801208af5ccca398df"
 
 [[files]]
+file = "config/subterrous-common.toml"
+hash = "9fc3dd538debe4fd7657cb7e684b68d8006e2029836b07697f4aee61cf310a21"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "7422ae3cafc8aae23ebbbe06e3c04e7d22c19688d1b6bb16a33b6c76cd016089"
 
