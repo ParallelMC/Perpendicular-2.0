@@ -502,7 +502,7 @@ hash = "f3bb8badf2e9d29b4bb397548a88438b7a9adfbab03e27c862b2fb833feb1476"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "819af839650e94aa564c0d2ae27c48271924e9a591fb42f10d2741cbc2c0912c"
+hash = "0f050ff7529e7cae4a8797d77c2cd441cb88d0e754033f13955b71681953ede1"
 
 [[files]]
 file = "kubejs/data/accents/kubejs/recipe_schema/sewing.json"
@@ -1625,18 +1625,19 @@ hash = "32a5505ca216a31f74f7e2accffddd084bea8ad132e88344acd7890d86eca9c2"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
-hash = "708f5a7ee1a7e3bd57e2d1404a09ec6054dc32a71e71a3187154ed906d0acac9"
+hash = "c0f4734126667f44dec49c8a432c5b0c031935d72a97678b23f6c7f16b70e21c"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"
-hash = "72b4cd8cbffb380d6531554d4e4094cc85feb77ac5faf195aa2e7da3e2453511"
+hash = "b5db128b90b80d906671c3cac1086b42a7dcaa291a52a55a1f6cf8021e3aa41e"
 
 [[files]]
 file = "kubejs/server_scripts/tags/fluid_tags.js"
-hash = "c50a46a0823ccdac15e6b626c98798d90859ac4a6b9a871d27109c7cbddde61d"
+hash = "337c6f85834e0205d519837acfd0ac67e3fdb75cb2bb7e60fbcd29a11d7fb2bc"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
+hash = "b50bfa3bfbfa71b8e409e9241aa3579ea1a6931c337ad87e8430cc3b15bfc840"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
