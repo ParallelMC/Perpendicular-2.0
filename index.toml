@@ -261,6 +261,10 @@ file = "config/obe.json"
 hash = "f6dce92278972ca7af3d1f56cc9e3a91ff55eac28dbe372e0e0fe8f25641a0d8"
 
 [[files]]
+file = "config/obscuria/aquamirae-common.toml"
+hash = "7bcf1efc83f099fe207a02f3fb91493aa0a0ec2a9b2b9dfaf900d8fdc9e16a15"
+
+[[files]]
 file = "config/obscuria/aquamirae-early.json"
 hash = "48d7cb1ed8ff2224a17840d28c3ebddc47bd355d46df2ef1eba7778cfffcc125"
 
