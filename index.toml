@@ -689,6 +689,10 @@ file = "kubejs/data/caverns_and_chasms/kubejs/recipe_schema/smithing_modifier.js
 hash = "17d4a528d15ab0c7817271f0c4694bba467303f5921b290b1c17a793a1aa84dd"
 
 [[files]]
+file = "kubejs/data/caverns_and_chasms/separated_leaves/azalea.json"
+hash = "1e0fb068ffafb98ffe622ec863c97958a8518139d66adf219de5dddbbc80665a"
+
+[[files]]
 file = "kubejs/data/create_aquatic_ambitions/kubejs/recipe_components.json"
 hash = "d46865085406caea7b4f61b3c52b8d9615c4986fcc8c954f5274837f6bb9ef5a"
 
@@ -1399,6 +1403,18 @@ hash = "5bcf307a94751f0a6d4831aea2757df8a8dcb5b17ec01b6fc3eb89cfa6ec297d"
 [[files]]
 file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
 hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
+
+[[files]]
+file = "kubejs/data/subterrous/separated_leaves/azalea.json"
+hash = "51a4502bd4c4b63d2ec81022a21fec585b38ff9ac95e76590ee2701f266a434a"
+
+[[files]]
+file = "kubejs/data/subterrous/separated_leaves/white_azalea.json"
+hash = "824539148f2dd0c894892a1cac3594f7fed4f8f0b35ff66e7ae2106118694057"
+
+[[files]]
+file = "kubejs/data/subterrous/separated_leaves/yellow_azalea.json"
+hash = "bd17075b20fce8302b453d64b9c342006d3f5f38c1ec13382b30f14cb5c32b90"
 
 [[files]]
 file = "kubejs/data/tfmg/kubejs/recipe_schema/casting.json"
