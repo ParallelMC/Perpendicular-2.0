@@ -3033,6 +3033,11 @@ hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
 metafile = true
 
 [[files]]
+file = "mods/nexuslib.pw.toml"
+hash = "4b3a6acf679368017e21b8d853bd0e7daf300db546a50c3ae00aa13a934404ad"
+metafile = true
+
+[[files]]
 file = "mods/nightlights.pw.toml"
 hash = "7c7ea385de9d4b537e44897dc86907c9bce3f25826480011a320ccb1e25d56e0"
 metafile = true
@@ -3570,6 +3575,11 @@ metafile = true
 [[files]]
 file = "mods/stylish-effects.pw.toml"
 hash = "09c6f5119eaa40dee67a3e549e412dbc4aeabba13c02d9de5fce72ba4031d9d3"
+metafile = true
+
+[[files]]
+file = "mods/subterrous.pw.toml"
+hash = "2904b02be45f94abe452ad14c710b614caecd8efa6ef6582966ee6101c7be331"
 metafile = true
 
 [[files]]

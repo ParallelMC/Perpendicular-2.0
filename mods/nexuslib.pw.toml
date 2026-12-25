@@ -1,0 +1,13 @@
+name = "NexusLib"
+filename = "nexuslib-neoforge-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fa6521f634b33cee86c3bf8ac47f8f81c5a42b5e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10400058
+project-id = 1279113
