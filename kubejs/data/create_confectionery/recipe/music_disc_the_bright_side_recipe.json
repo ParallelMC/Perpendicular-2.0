@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CBC",
+    " C "
+  ],
+  "key": {
+    "C": [
+      {
+        "item": "aether:candy_cane"
+      }
+    ],
+    "B": [
+      {
+        "item": "create_confectionery:bar_of_black_chocolate"
+      }
+    ]
+  },
+  "result": {
+    "id": "create_confectionery:the_bright_side"
+  }
+}

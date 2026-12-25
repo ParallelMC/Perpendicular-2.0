@@ -1,0 +1,13 @@
+{
+  "type": "create:mixing",
+  "group": "create_confectionery",
+  "ingredients": [
+    { "tag": "c:sugar" },
+    { "item": "create:cinder_flour" },
+    { "item": "pneumaticcraft:wheat_flour" },
+    { "type": "neoforge:tag", "tag": "c:honey", "amount": 250 }
+  ],
+  "results": [
+    { "id": "create_confectionery:gingerdough" }
+  ]
+}

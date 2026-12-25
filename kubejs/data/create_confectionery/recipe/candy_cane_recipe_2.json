@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"result": {
+		"id": "aether:candy_cane",
+		"count": 4
+	},
+	"ingredients": [
+		{
+			"item": "create_confectionery:candy_cane_block"
+		}
+	]
+}

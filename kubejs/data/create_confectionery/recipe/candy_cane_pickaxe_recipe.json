@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "B": [
+      {
+        "item": "create_confectionery:candy_cane_block"
+      }
+    ],
+    "C": [
+      {
+        "item": "aether:candy_cane"
+      }
+    ]
+  },
+  "result": {
+    "id": "create_confectionery:candy_cane_pickaxe"
+  }
+}

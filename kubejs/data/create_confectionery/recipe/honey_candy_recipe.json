@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "group": "create_confectionery",
+  "heat_requirement": "heated",
+  "ingredients": [
+    { "tag": "c:sugar" },
+    { "tag": "c:sugar" },
+    { "item": "pneumaticcraft:wheat_flour" },
+    { "type": "neoforge:tag", "tag": "c:honey", "amount": 250 }
+  ],
+  "results": [
+    { "id": "create_confectionery:honey_candy", "count": 4 }
+  ]
+}

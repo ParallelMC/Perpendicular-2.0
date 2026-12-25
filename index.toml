@@ -701,6 +701,50 @@ file = "kubejs/data/create_aquatic_ambitions/kubejs/recipe_schema/channeling.jso
 hash = "f5eb5d22111d4dd062362fb054b52880576b439b5a9a8b88a7f2f448595c4af9"
 
 [[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_axe_recipe.json"
+hash = "6d56b2b881d5494449c4272a540d68386562c7c99a290d42b58c55ae373d3ed0"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_block_recipe.json"
+hash = "9cd82a96dd4b4350f47215f54013a4511e385c917f0e2342f735cf3e72c75b34"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_hoe_recipe.json"
+hash = "6912538f825b12b4a35c87d076b1a83fc40949b36a0ff78e5889c3b062fe53c3"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_pickaxe_recipe.json"
+hash = "5adc1fdfafb0d91859ac4cb74b16601969e716700e9cdac9581b16c0b8a9c1ca"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_recipe.json"
+hash = "c7f2f2949034fcae9c3516d98bed3b38e33b09fa5caf70425a861ca8924f6f7a"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_recipe_2.json"
+hash = "555a96018253c926cf7fd11d2e68703af26dd7ed1777720f6e9c22109452c81a"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_shovel_recipe.json"
+hash = "0b7b7ff51a77bef9d65359b8b46bc24d308a6d9234ef06bbaa4120f698716831"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/candy_cane_sword_recipe.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/gingerdough_recipe.json"
+hash = "7e5bfb4f948bc2ef356ef53006f813a08ce812d523bf0198e5a9c010d1ec3800"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/honey_candy_recipe.json"
+hash = "0f84b96a598e1f0e2c477eb7f2142e69090eebfae066b2790b9d7a6c59981ea3"
+
+[[files]]
+file = "kubejs/data/create_confectionery/recipe/music_disc_the_bright_side_recipe.json"
+hash = "dbb1821f97979dd06093d4a95a4962fc5772d7cd3c739745745aea1a4d8903be"
+
+[[files]]
 file = "kubejs/data/create_dragons_plus/kubejs/recipe_components.json"
 hash = "06c22c16da66f2d57bdb94d36fe798d0d410d9b344438fd2cdb2ff3e31feedce"
 
