@@ -3798,11 +3798,6 @@ hash = "dbf15e1654a0574c2a3eb7973c3e060a911648a8214630a0a74f863497c19e5e"
 metafile = true
 
 [[files]]
-file = "mods/water-balloon.pw.toml"
-hash = "6cf651f479e68be28185bc0649155fdb8182c116b5b377c90c18fc179913e924"
-metafile = true
-
-[[files]]
 file = "mods/wayfinder.pw.toml"
 hash = "94ff9542decb595530a6d39402c237e213800478a79d8466446c226c7e1185fe"
 metafile = true
