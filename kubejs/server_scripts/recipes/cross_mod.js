@@ -38,6 +38,13 @@ ServerEvents.recipes(event => {
         C: Ingredient.of(['#c:plates/steel', '#c:ingots/steel']) //'#forge:plates/steel' // forge: is now c: for tags.
     }).id('perpendicular:crafting/flux_block');
 
+    // Gate Immersive Aircraft behind Create components
+    event.remove({ id: 'immersive_aircraft:sail' })
+    event.replaceInput({input: 'immersive_aircraft:sail'}, 'immersive_aircraft:sail', 'simulated:white_symmetric_sail')
+    event.replaceInput({ id: 'immersive_aircraft:engine' }, 'minecraft:blast_furnace', 'simulated:engine_assembly');
+    event.remove({ id: 'immersive_aircraft:propeller' })
+    event.replaceInput({input: 'immersive_aircraft:propeller'}, 'immersive_aircraft:propeller', 'create:propeller');
+    event.replaceInput({id: 'immersive_aircraft:gyroscope'}, 'minecraft:compass', 'simulated:gyroscopic_mechanism');
 
     // -----------------
     // Shared ingredients for specific functions
