@@ -1841,6 +1841,10 @@ file = "kubejs/data/thaumaturge/kubejs/recipe_schema/salis_mundus.json"
 hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
 
 [[files]]
+file = "kubejs/data/tropicraft/neoforge/biome_modifier/overworld_palm_trees.json"
+hash = "fa567b310e327f694a04f19003da5ef5f40defae8491d110de996537eaadffbb"
+
+[[files]]
 file = "kubejs/data/tropicraft/worldgen/placed_feature/azurite.json"
 hash = "02d9eb0e873fe37a499ae84c97d037e3546449d41a8b31a15fd5e67d46e73875"
 
@@ -1855,6 +1859,10 @@ hash = "898fdabef62848dbb2dde292ab5a028718cecad120c22513c98370a3802b4c9f"
 [[files]]
 file = "kubejs/data/tropicraft/worldgen/placed_feature/shaka.json"
 hash = "20afbe7a303baab2a66a75e35ef11e5d893cf3d1c249ae269231d917b063cefd"
+
+[[files]]
+file = "kubejs/data/tropicraft/worldgen/placed_feature/trees_palm_overworld.json"
+hash = "425bc19dc164b22be32e3d827ec4e86ef15d596b5095e8fdb89fa46b8305e26a"
 
 [[files]]
 file = "kubejs/data/tropicraft/worldgen/placed_feature/zircon.json"
