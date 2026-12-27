@@ -3,6 +3,6 @@
 ServerEvents.recipes(event => {
     const RECIPE_PREFIX = 'perpendicular:stonecutting/';
 
-    // Add missing ice tiles recipe
-    event.stonecutting('somemoreblocks:cracked_ice_tiles', 'somemoreblocks:ice_tiles').id(`${RECIPE_PREFIX}cracked_ice_tiles`);
+    // Backported vanilla blocks
+    event.stonecutting('minecraft:cinnabar', 'spelunkery:cinnabar').id(`${RECIPE_PREFIX}cinnabar_block`);
 })

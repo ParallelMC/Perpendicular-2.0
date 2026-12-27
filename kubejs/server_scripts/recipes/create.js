@@ -25,10 +25,24 @@ ServerEvents.recipes(event => {
     // Steel
     //event.recipes.create.mixing('thermal:steel_ingot', ['minecraft:iron_ingot', '#crossroads:blast_furnace_carbon']).heated().id(`${MIXING_PREFIX}steel`) //(*Thermal stabs you in the back*)
 
+    
     // -----------------
     // Milling
     // -----------------
     const MILLING_PREFIX = 'perpendicular:milling/';
 
     //event.recipes.create.milling(['2x alexscaves:gingerbread_crumbs', Item.of('alexscaves:gingerbread_crumbs').withChance(0.5)], 'create_confectionery:gingerbread').id(`${MILLING_PREFIX}gingerbread_crumbs`); //<M-R> 
+
+
+    // -----------------
+    // Rolling
+    // -----------------
+    const ROLLING_PREFIX = 'perpendicular:rolling/';
+
+    // Use rolling for wires
+    event.remove({id: 'tfmg:copper_wire_from_ingots_copper_stonecutting'})
+    event.remove({id: 'tfmg:aluminum_wire_from_ingots_aluminum_stonecutting'})
+    event.recipes.createaddition.rolling(['tfmg:aluminum_wire'], ['#c:plates/aluminum']).id('perpendicular:rolling/aluminum_wire')
+    event.remove({id: 'tfmg:constantan_wire_from_ingots_constantan_stonecutting'})
+    event.recipes.createaddition.rolling(['tfmg:constantan_wire'], ['#c:ingots/constantan']).id('perpendicular:rolling/constantan_wire')
 })

@@ -2,10 +2,16 @@
 
 ServerEvents.recipes(event => {
 
+    const COMPACTING_PREFIX = 'perpendicular:custom_compacting/';
+
     // -----------------
     // Custom compacting
     // -----------------
 
+    // Storage blocks
+    event.recipes.functionalstorage.custom_compacting('8x spelunkery:charcoal_lump', 'minecraft:charcoal').id(`${COMPACTING_PREFIX}charcoal_lump`)
+
+    /*
     function compacting(higher, higherCount, lower, lowerCount, id) {
         event.custom({
             "type": "functionalstorage:custom_compacting",
@@ -14,15 +20,10 @@ ServerEvents.recipes(event => {
                 "count": higherCount
             },
             "lower_input": {
-                "id": lower, 
+                "id": lower,
                 "count": lowerCount
             }
         }).id(`perpendicular:custom_compacting/${id}`);
     }
-
-    // Storage blocks
-    //compacting('rats:block_of_cheese', 1, 'rats:cheese', 4, 'cheese') //Rats was removed
-    //compacting('thermal:charcoal_block', 1, 'minecraft:charcoal', 9, 'charcoal') //Thermal-be-gone! Now in stores.
-    compacting('minecraft:charcoal', 1, 'spelunkery:charcoal_lump', 8, 'charcoal_lump')
-
+    */
 })

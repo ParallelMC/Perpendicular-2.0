@@ -2,62 +2,107 @@
 
 ServerEvents.recipes(event => {
 
-  const RECIPE_PREFIX = 'perpendicular:crafting/';
+    const RECIPE_PREFIX = 'perpendicular:crafting/';
 
-  // Storage blocks
-  //event.shapeless('4x farmersdelight:wheat_dough', 'alexscaves:dough_block').id(`${RECIPE_PREFIX}dough_from_dough_block`); //Alexs caves isn't in the pack anymore
-  //event.shapeless('9x minecraft:charcoal', 'thermal:charcoal_block').id(`${RECIPE_PREFIX}charcoal_from_charcoal_block`); //Thermal isn't in the pack anymore
-  //event.shapeless('9x create:bar_of_chocolate', 'alexscaves:block_of_chocolate').id(`${RECIPE_PREFIX}chocolate_from_chocolate_block`); //Alexs caves isn't in the pack anymore
+    function shaped2x2(output, input, recipeID) {
+        event.shaped(output, ['AA', 'AA'], { A: input }).id(`${RECIPE_PREFIX}${recipeID}`);
+    };
 
-  // Swap between cheese types
-  //event.shapeless('rats:cheese', 'meadow:piece_of_cheese').id(`${RECIPE_PREFIX}rats_cheese_from_meadow_cheese`); //Rats and meadow isn't in the pack anymore, May I suggest 'Rats Unofficial (Fixed)'
-  //event.shapeless('meadow:piece_of_cheese', 'rats:cheese').id(`${RECIPE_PREFIX}meadow_cheese_from_rats_cheese`); //<M-R>
+    function shaped3x3(output, input, recipeID) {
+        event.shaped(output, ['AAA', 'AAA', 'AAA'], { A: input }).id(`${RECIPE_PREFIX}${recipeID}`);
+    };
 
-  // Swap between XP gem types (both worth 3 XP = 60 mB)
-  /* <M-R>
-  event.shapeless('ars_nouveau:experience_gem', 'create:experience_nugget').id(`${RECIPE_PREFIX}xp_gem_from_nugget`); 
-  event.shapeless('create:experience_nugget', 'ars_nouveau:experience_gem').id(`${RECIPE_PREFIX}xp_nugget_from_gem`);
-  */
-  
-  // Use dragon egg for elytra duplication
-  //event.shapeless(Item.of('minecraft:elytra'), ['minecraft:dragon_egg', 'minecraft:elytra']).keepIngredient('minecraft:elytra').id(`${RECIPE_PREFIX}elytra_duplication`); //Made redundent by quark (quark:tweaks/crafting/elytra_duplication)
-  
-  // Milk
-  event.shapeless('4x neapolitan:milk_bottle', ['minecraft:milk_bucket', '4x minecraft:glass_bottle']).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket').id(`${RECIPE_PREFIX}milk_bottles_from_bucket`);
-  event.shapeless('minecraft:milk_bucket', ['minecraft:bucket', '4x neapolitan:milk_bottle']).replaceIngredient('neapolitan:milk_bottle', 'minecraft:glass_bottle').id(`${RECIPE_PREFIX}milk_bucket_from_bottles`);
+    function donut(output, input, recipeID) {
+        event.shaped(output, ['AAA', 'A A', 'AAA'], { A: input }).id(`${RECIPE_PREFIX}${recipeID}`);
+    };
 
-  // SFM disk copying
-  event.shapeless(Item.of('sfm:disk', 2), ['sfm:disk', 'ae2:printed_silicon'])
-    .modifyResult('copy_disk')
-    .id(`${RECIPE_PREFIX}program_disk_copying`);
+    function bordered(output, wrap, center, recipeID) {
+        event.shaped(output, ['AAA', 'ABA', 'AAA'], { A: wrap, B: center }).id(`${RECIPE_PREFIX}${recipeID}`);
+    };
 
-  //CC:T disk coloring, I spent far too long on this...
-  event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:red_dye', 'advancedperipherals:computer_tool'])
-   .id(`${RECIPE_PREFIX}disk_dye_addRed`)
-   .keepIngredient('advancedperipherals:computer_tool')
-   .modifyResult("diskRedPlus");
+    // Use dragon egg for elytra duplication
+    //event.shapeless(Item.of('minecraft:elytra'), ['minecraft:dragon_egg', 'minecraft:elytra']).keepIngredient('minecraft:elytra').id(`${RECIPE_PREFIX}elytra_duplication`); //Made redundent by quark (quark:tweaks/crafting/elytra_duplication)
 
-  event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:green_dye', 'advancedperipherals:computer_tool'])
-   .id(`${RECIPE_PREFIX}disk_dye_addGreen`)
-   .keepIngredient('advancedperipherals:computer_tool')
-   .modifyResult("diskGreenPlus");
-  
-  event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:blue_dye', 'advancedperipherals:computer_tool'])
-   .id(`${RECIPE_PREFIX}disk_dye_addBlue`)
-   .keepIngredient('advancedperipherals:computer_tool')
-   .modifyResult("diskBluePlus");
+    // Building blocks
+    bordered('8x arts_and_crafts:soapstone', '#c:stones', 'supplementaries:soap', 'soapstone_from_soap')
 
-  event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:white_dye', 'advancedperipherals:computer_tool'])
-   .id(`${RECIPE_PREFIX}disk_dye_resetWhite`)
-   .keepIngredient('advancedperipherals:computer_tool')
-   .modifyResult("diskResetWhite");
-  
-  event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:black_dye', 'advancedperipherals:computer_tool'])
-   .id(`${RECIPE_PREFIX}disk_dye_resetBlack`)
-   .keepIngredient('advancedperipherals:computer_tool')
-   .modifyResult("diskResetBlack");
+    // Corundum blocks from clusters
+    const corundumColors = ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet', 'white', 'black']
+    corundumColors.forEach((color) => shaped2x2(`quark:${color}_corundum`, `quark:${color}_corundum_cluster`, `${color}_corundum_from_cluster`))
+
+    // Dyes from Upgraded Aquatic coral
+    const upgradeAquaticCoral = [
+        ['acan', 'cyan'],
+        ['finger', 'orange'],
+        ['star', 'lime'],
+        ['moss', 'green'],
+        ['petal', 'light_blue'],
+        ['branch', 'black'],
+        ['rock', 'brown', 'rock'],
+        ['pillow', 'white', 'pillow'],
+        ['silk', 'purple'],
+        ['chrome', 'gray']
+    ]
+
+    upgradeAquaticCoral.forEach(([coral, color]) => {
+        event.shapeless(`minecraft:${color}_dye`, `upgrade_aquatic:${coral}_coral`)
+            .id(`perpendicular:crafting/${color}_dye_from_coral`)
+        event.shapeless(`minecraft:${color}_dye`, `upgrade_aquatic:${coral}_coral_fan`)
+            .id(`perpendicular:crafting/${color}_dye_from_coral_fan`)
+    })
+
+    // SFM disk copying
+    event.shapeless(Item.of('sfm:disk', 2), ['sfm:disk', 'ae2:printed_silicon'])
+        .modifyResult('copy_disk')
+        .id(`${RECIPE_PREFIX}program_disk_copying`);
+
+
+    //CC:T disk coloring, I spent far too long on this...
+    event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:red_dye', 'advancedperipherals:computer_tool'])
+        .id(`${RECIPE_PREFIX}disk_dye_addRed`)
+        .keepIngredient('advancedperipherals:computer_tool')
+        .modifyResult("diskRedPlus");
+
+    event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:green_dye', 'advancedperipherals:computer_tool'])
+        .id(`${RECIPE_PREFIX}disk_dye_addGreen`)
+        .keepIngredient('advancedperipherals:computer_tool')
+        .modifyResult("diskGreenPlus");
+
+    event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:blue_dye', 'advancedperipherals:computer_tool'])
+        .id(`${RECIPE_PREFIX}disk_dye_addBlue`)
+        .keepIngredient('advancedperipherals:computer_tool')
+        .modifyResult("diskBluePlus");
+
+    event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:white_dye', 'advancedperipherals:computer_tool'])
+        .id(`${RECIPE_PREFIX}disk_dye_resetWhite`)
+        .keepIngredient('advancedperipherals:computer_tool')
+        .modifyResult("diskResetWhite");
+
+    event.shapeless('computercraft:disk', ['computercraft:disk', 'minecraft:black_dye', 'advancedperipherals:computer_tool'])
+        .id(`${RECIPE_PREFIX}disk_dye_resetBlack`)
+        .keepIngredient('advancedperipherals:computer_tool')
+        .modifyResult("diskResetBlack");
+
+    // Filled eccentric tome
+    event.shaped(Item.of('eccentrictome:tome', global.ECCENTRIC_TOME_DATA), [
+        'ABC',
+        'DEF',
+        'GHI'
+    ], {
+        A: 'minecraft:lapis_lazuli',
+        B: 'minecraft:amethyst_shard',
+        C: '#c:raw_materials/cinnabar', //'thermal:cinnabar' // Thermal got removed, Sad that theres not port. 
+        D: 'minecraft:diamond',
+        E: '#c:bookshelves', //'#forge:bookshelves', // Old forge tag prefx
+        F: Ingredient.of(['#c:salt', '#c:dusts/saltpeter', '#perpendicular:rock_salt_blocks']), //'thermal:niter', // Yet again thermal got removed, So I found some salt and saltpeter related stuff and make a mix.
+        G: 'minecraft:emerald',
+        H: '#c:gems/ruby',
+        I: 'minecraft:quartz'
+    }).id(`${RECIPE_PREFIX}filled_eccentric_tome`);
+
 });
 
+// SFM disk copying
 ServerEvents.modifyRecipeResult('copy_disk', event => {
     let sourceItem = event.grid.find('sfm:disk')
     let result = Item.of('sfm:disk', 2)
@@ -65,7 +110,7 @@ ServerEvents.modifyRecipeResult('copy_disk', event => {
     event.success(result)
 })
 
-
+// CC:T disk coloring
 ServerEvents.modifyRecipeResult('diskRedPlus', event => {
     const inputDisk = event.grid.find('computercraft:disk');
     let diskNBT = inputDisk.getComponents();
