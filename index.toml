@@ -313,6 +313,10 @@ file = "config/ribbits-neoforge-1_21_1.toml"
 hash = "d00fa1d4a060d6cee1dabf94903b74a5a1e718e1756fb8876ea179a6f86b33f2"
 
 [[files]]
+file = "config/rusticdelight-common.toml"
+hash = "a5cbf02a69b1d55b5a19490b49007050afdf52ae552537f52e71f4b3fda8ed38"
+
+[[files]]
 file = "config/sable-common.toml"
 hash = "232cc029657c0a1aaf916783bf4e5eb0865de07eb46d5068b1aa4074d457057a"
 
@@ -1941,7 +1945,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "1ef4630453ab6e5f925f8cab681cc9fe2d7cb34b0f7cab434a5143a85e0cb258"
+hash = "ea1d1e3b23bffe03e218f3e4ce0d5f1aa6fee4019bb3b887324f83bacf0b2f37"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
