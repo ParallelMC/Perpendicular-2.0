@@ -2466,7 +2466,7 @@ hash = "eed959593584f2b89cf141e95677b832327538d9c56579ba2013932b60cdeca5"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/disk_coloring.js"
-hash = "b7550032bbf800e3cea703f4d8763f23621c748eaad328c15f14d7b5324b738d"
+hash = "e0c5cafe5c337977fd5a4e1d74b2f2049fa35b3edcd794ba1f623c6dfceb48a4"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/enderio.js"

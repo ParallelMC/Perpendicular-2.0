@@ -1,6 +1,5 @@
 // priority: 10
 
-const RECIPE_PREFIX = 'perpendicular:crafting/'
 const DiskDyedItemColor = Java.loadClass('net.minecraft.world.item.component.DyedItemColor')
 const diskColorComponent = Java.loadClass('net.minecraft.core.component.DataComponents').DYED_COLOR
 
@@ -26,7 +25,7 @@ const rgbDiskDyes = {
 ServerEvents.recipes(event => {
 
     function diskRecipe(name, dyes, previewColor, modifier) {
-        const recipeId = `${RECIPE_PREFIX}disk_dye_${name}`
+        const recipeId = `perpendicular:crafting/disk_dye_${name}`
         // Display the declared result in EMI
         const preview = Item.of('computercraft:disk', 1, {
             'minecraft:dyed_color': { rgb: previewColor, show_in_tooltip: true }
@@ -58,7 +57,7 @@ function recolorDisk(event, recolor) {
 }
 
 Object.keys(diskDyes).forEach(dye => {
-    ServerEvents.modifyRecipeResult(`${RECIPE_PREFIX}disk_dye_${dye}`, event => {
+    ServerEvents.modifyRecipeResult(`perpendicular:crafting/disk_dye_${dye}`, event => {
         recolorDisk(event, diskDyes[dye].recolor)
     })
 })
