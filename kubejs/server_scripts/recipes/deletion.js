@@ -1,15 +1,18 @@
 // priority: 1000
 
 // For each item, remove all associated recipes, remove them from loot tables, and hide them from EMI
-const disableList = [
+const itemsToRemove = [
+
     // -----------------
     // Bugged items
     // -----------------
-    'crittersandcompanions:grappling_hook',
+    'crittersandcompanions:grappling_hook', // Reportedly causes a crash: https://github.com/bonsaistudi0s/CrittersAndCompanions/issues/153
+    'subterrous:citrine_spectacles', // Very laggy
 
     // -----------------
     // Unimplemented and deprecated items
     // -----------------
+
     'enderio:glider_wing',
     'enderio:glider',
     //'moresnifferflowers:vivicus_antidote', //This seems to work actually?
@@ -19,6 +22,13 @@ const disableList = [
     'dimdoors:frayed_filament',
     'dimdoors:liminal_lint',
     'dimdoors:fuzzy_fireball',
+
+    // -----------------
+    // Consistency
+    // -----------------
+
+    // The Ender (doesn't work with other mods' mob heads)
+    'enderio:dark_steel_sword',
 
     // -----------------
     // Balancing
@@ -33,9 +43,9 @@ const disableList = [
     'ae2:spatial_anchor',
     'advancedperipherals:chunk_controller',
 
-    // EnderIO spawner
+    // EnderIO spawners (so spawner transportation/modification methods from other mods aren't redundant)
     'enderio:powered_spawner',
-    'enderio:broken_spawner',
+    'enderio:broken_spawner', // Broken spawner drops disabled in the config
 
     // Teleportation items
     'astralsorcery:celestial_gateway',
@@ -49,7 +59,7 @@ const disableList = [
     'neovitae:reinforced_teleposer_focus',
     */
 
-    // Backpack upgrades
+    // Backpack upgrades (incentivize using drawers for storage instead)
     'sophisticatedbackpacks:stack_upgrade_omega_tier',
     'sophisticatedbackpacks:inception_upgrade',
 
@@ -58,20 +68,11 @@ const disableList = [
 ]
 
 ServerEvents.recipes((event) => {
-    event.remove({ input: disableList });
-    event.remove({ output: disableList });
+    event.remove({ input: itemsToRemove });
+    event.remove({ output: itemsToRemove });
 });
 
-// Clean up recipes not removed by the above
-
-// Hide in EMI
-/*
-ServerEvents.tags('item', event => {
-event.add("c:hidden_from_recipe_viewers", disableList);
-})
-*/
-
-// Disable SFM recipe categories
+// Disable SFM recipe categories (so enchanting methods from other mods aren't redundant)
 ServerEvents.recipes(event => {
     event.remove({ type: 'sfm:printing_press' })
 });
@@ -84,10 +85,17 @@ RecipeViewerEvents.removeCategories(event => {
     event.remove('sfm:falling_anvil')
 });
 
+// Hide in EMI
+ServerEvents.tags('item', event => {
+    event.add('perpendicular:removed', itemsToRemove)
+    //event.add("c:hidden_from_recipe_viewers", itemsToRemove);
+})
+
+
 // Remove items from loot tables
 if (Platform.isLoaded("lootjs")) {
     LootJS.lootTables(event => {
         const tables = event.modifyLootTables(/.*/)
-        disableList.forEach(id => tables.removeItem(id))
+        itemsToRemove.forEach(id => tables.removeItem(id))
     })
 };

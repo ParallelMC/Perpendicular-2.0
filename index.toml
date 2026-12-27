@@ -141,6 +141,10 @@ file = "config/emi.css"
 hash = "ffd438ca6cecb6bd9e3fb7a22ab1b8ff9cd83ca0cc3cdd611fd71db0b36f493e"
 
 [[files]]
+file = "config/enderio/base-common.toml"
+hash = "8017e3af53d6dc1e401334847218c33786eea49913a98fd7d5ac8486fa26ed4c"
+
+[[files]]
 file = "config/everycomp-entries.toml"
 hash = "150576a25fa937b4877f85c473ce4bdbd5a597fa57d8afafa36e25ddbb1567c0"
 
@@ -2070,7 +2074,7 @@ hash = "a051c64fa23dfa40ce3d4ee550ac1055ec14c13c611dd55db6b302a21fc0ff49"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
-hash = "0c3d72ade3cbba40d98c185d7b2211486a8b5bbe7b09592fde2e75bc223d77c3"
+hash = "eed959593584f2b89cf141e95677b832327538d9c56579ba2013932b60cdeca5"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/enderio.js"
@@ -2111,10 +2115,6 @@ hash = "8510e0363383c90994005e5e40be1e111c18d5301f1c6c5db4ce33362f4ade7e"
 [[files]]
 file = "kubejs/server_scripts/recipes/oritech.js"
 hash = "b2ac47bc27999bdc70f86e1492adb08af58e3f869173c3ce6b6491879fc3aec8"
-
-[[files]]
-file = "kubejs/server_scripts/recipes/remove.js"
-hash = "650796affec795fe5d4b07cbdad98ace3f1fcf3701a0871694a33980c21225e1"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
