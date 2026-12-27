@@ -621,6 +621,14 @@ file = "kubejs/data/aether/kubejs/recipe_schema/swet_ball_conversion.json"
 hash = "a13d8e42deb817c5e2a010bbc63bfbcc1a0c4f1c524b3d4268115cf3d347ba01"
 
 [[files]]
+file = "kubejs/data/aether/worldgen/structure_set/bronze_dungeon.json"
+hash = "a85a7b533a4ec7af287f9c441a8d6d86656a0bcf880a7b1c839e7c2b741d5d20"
+
+[[files]]
+file = "kubejs/data/aether/worldgen/structure_set/large_aercloud.json"
+hash = "5faf5b99f26d463bf4ad2b99311141ae7313ced589a5db808ebd1503cb5bdd56"
+
+[[files]]
 file = "kubejs/data/architects_palette/kubejs/recipe_components.json"
 hash = "0c6d7987bae213ac92768b66a07a75f74968dfe7888a3f0e935e5acc88062653"
 
@@ -695,6 +703,18 @@ hash = "5f54b8dbe96ef3b162e026ad553ce302d377031ae81a0aab2b234b0a3766dca4"
 [[files]]
 file = "kubejs/data/cataclysm/kubejs/recipe_schema/weapon_fusion.json"
 hash = "b57f80f74a6f37d4cb528b8e5f1ac913ce4626db7c8fc7c8cb9ce78a91e66d80"
+
+[[files]]
+file = "kubejs/data/cataclysm/structure/acropolis_1.nbt"
+hash = "25ce51b1623df5bb36af166e031ead8e2457a4733ceb94030aad0ff7f1167788"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/structure_set/acropolis_avoid.json"
+hash = "9c39307feee51678126c27c7e63476828be7d5c0e519cfa4487a426e386f4ae4"
+
+[[files]]
+file = "kubejs/data/cataclysm/worldgen/structure/acropolis.json"
+hash = "14bb5ad3a73b18dd1e9aab09845ad1a5d10cda1b9664a5d7ce0af4c4695558e4"
 
 [[files]]
 file = "kubejs/data/caverns_and_chasms/kubejs/recipe_schema/miming.json"
@@ -1957,7 +1977,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "30ab458320bb17538436b68b84e48032124e9cde4d379fc8c2265c365fc3b375"
+hash = "79ff7bedb47c1d39e33ba06353f7b66d69ed82e0c9d96bd55f8ee62f8b12bd45"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"

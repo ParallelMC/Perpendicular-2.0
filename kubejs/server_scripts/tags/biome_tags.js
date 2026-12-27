@@ -12,4 +12,9 @@ ServerEvents.tags("worldgen/biome", (event) => {
     event.removeAll('pneumaticcraft:has_surface_oil_lakes')
     event.removeAll('pneumaticcraft:has_underground_oil_lakes')
 
+    // Move Cataclysm acropolis to the Aether
+    // This was 1 block too tall to fit in the dimension so there is a custom structure file as well
+    event.removeAll('cataclysm:has_structure/acropolis_biomes')
+    event.add('cataclysm:has_structure/acropolis_biomes', '#aether:is_aether')
+
 });

@@ -1,0 +1,20 @@
+{
+  "placement": {
+    "type": "cataclysm:cataclysm_random_spread",
+    "exclusion_zone": {
+      "chunk_count": 4,
+      "other_set": "aether:silver_and_gold_dungeons"
+    },
+    "super_exclusion_zone": {
+      "chunk_count": 12,
+      "other_set": "cataclysm:acropolis"
+    },
+    "salt": 32146754,
+    "separation": 5,
+    "spacing": 6,
+    "spread_type": "triangular"
+  },
+  "structures": [
+    { "structure": "aether:bronze_dungeon", "weight": 1 }
+  ]
+}
