@@ -149,16 +149,16 @@ file = "config/everycomp-entries.toml"
 hash = "150576a25fa937b4877f85c473ce4bdbd5a597fa57d8afafa36e25ddbb1567c0"
 
 [[files]]
-file = "config/fancymenu/assets/Perpendicular Logo 16x16.png"
+file = "config/fancymenu/assets/perpendicular_logo.icns"
+hash = "4302886f6df65f7b2ea10517a3207d689f30eb81098dcbea76e63b6a523cb739"
+
+[[files]]
+file = "config/fancymenu/assets/perpendicular_logo_16x16.png"
 hash = "14cbe12422248950f711da1d08ef410283ef1122efc7a61b34d8ddcea5d06624"
 
 [[files]]
-file = "config/fancymenu/assets/Perpendicular Logo 32x32.png"
+file = "config/fancymenu/assets/perpendicular_logo_32x32.png"
 hash = "7b3b7f12f9eab7ea4287be8de2bf0475bceae3fa3fc7aec03de106aac509f856"
-
-[[files]]
-file = "config/fancymenu/assets/Perpendicular Logo.icns"
-hash = "4302886f6df65f7b2ea10517a3207d689f30eb81098dcbea76e63b6a523cb739"
 
 [[files]]
 file = "config/fancymenu/options.txt"
