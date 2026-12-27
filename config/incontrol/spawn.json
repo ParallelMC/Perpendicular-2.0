@@ -35,7 +35,7 @@
     "result": "deny"
   },
   {
-    "mob": "naturalist:dragonfly",
+    "mob": "crittersandcompanions:dragonfly",
     "result": "deny"
   },
   {
@@ -68,6 +68,18 @@
       "caverns_and_chasms:oxidized_copper_golem",
       "friendsandfoes:copper_golem"
 	],
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:butterfly",
+    "result": "deny"
+  },
+  {
+    "mob": "upgrade_aquatic:nautilus",
+    "result": "deny"
+  },
+  {
+    "mob": "friendsandfoes:penguin",
     "result": "deny"
   }
 ]

@@ -226,7 +226,7 @@ hash = "d7cbbc8505532ed27d9f2949b0b858fa0d0a4960e5b306e93df4e03800aac783"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "3a1b49bc0afbf45d42583902135aa9f3d99e59c3047784ff4148a9c1c09b00c7"
+hash = "fdd8d1b21ac20dd0c632fa082c03cb3830a929baed7f7baad5276bcf6d8c5efa"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -2019,6 +2019,10 @@ hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
 [[files]]
 file = "kubejs/server_scripts/loot/chest_loot.js"
 hash = "024852d66822a5a40281f310843129c5a9bb499e0aa937975829dcf151a22909"
+
+[[files]]
+file = "kubejs/server_scripts/loot/mob_loot.js"
+hash = "890671b3bdf8125fdbe02e0bcbbc362a572ff76f9eb960da6f61e69edcc85f14"
 
 [[files]]
 file = "kubejs/server_scripts/loot/reward_loot.js"
