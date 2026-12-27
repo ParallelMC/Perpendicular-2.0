@@ -1045,6 +1045,14 @@ file = "kubejs/data/extendedae/kubejs/recipe_schema/crystal_fixer.json"
 hash = "51d90624fbff3a8a6399301a09c7e2a3ce378b26b237b020bfbc6de945a70779"
 
 [[files]]
+file = "kubejs/data/farmersrespite/kubejs/recipe_components.json"
+hash = "e1cdc1917ad4bd3bf792f4954b5f3119cc87b721445802484e8bbf109c9a6020"
+
+[[files]]
+file = "kubejs/data/farmersrespite/kubejs/recipe_schema/brewing.json"
+hash = "f7ce07b0586c0ff1f9a9c7b2bd0fdea88e403860c41ffddfe9cbee39af506ea8"
+
+[[files]]
 file = "kubejs/data/faunaandorchestra/kubejs/recipe_components.json"
 hash = "cc0d9d91c37f45a57bd8606599efeccd89f02330dfcf59e42393a63b70437c3c"
 

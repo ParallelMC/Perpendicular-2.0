@@ -1,0 +1,48 @@
+{
+  "keys": [
+    {
+      "name": "result",
+      "role": "output",
+      "type": "farmersrespite:brewing_fluid"
+    },
+    {
+      "name": "base",
+      "role": "input",
+      "type": "farmersrespite:brewing_fluid"
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient",
+        "min": 1,
+        "max": 2
+      }
+    },
+    {
+      "name": "cookingtime",
+      "type": "int",
+      "optional": 2400,
+      "function_names": [
+        "cookingtime",
+        "time",
+        "duration"
+      ]
+    },
+    {
+      "name": "experience",
+      "type": "float",
+      "optional": 0,
+      "function_names": [
+        "experience",
+        "xp"
+      ]
+    },
+    {
+      "name": "group",
+      "type": "optional_string",
+      "default_optional": true
+    }
+  ]
+}

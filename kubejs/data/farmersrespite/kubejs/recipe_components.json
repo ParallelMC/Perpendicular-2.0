@@ -1,0 +1,18 @@
+{
+  "farmersrespite:brewing_fluid": {
+    "type": "custom_object",
+    "keys": [
+      {
+        "name": "fluid",
+        "component": {
+          "type": "registry_element",
+          "registry": "fluid"
+        }
+      },
+      {
+        "name": "count",
+        "component": "int"
+      }
+    ]
+  }
+}
