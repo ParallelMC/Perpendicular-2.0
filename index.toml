@@ -357,6 +357,10 @@ file = "config/supplementaries-common.toml"
 hash = "ae1e275348100e0c38634865211ebb4a6daecbd2d73e46a78da0aabdf2f80da6"
 
 [[files]]
+file = "config/tfmg-common.toml"
+hash = "1192ce2522a75b80f87afbef3f467b49fcdd22001db34d0896d94a4174486078"
+
+[[files]]
 file = "config/thaumaturge-client.toml"
 hash = "8c32d82973099d832355b9c949e1357156ed191e455eb95194c79ee6c3805217"
 
