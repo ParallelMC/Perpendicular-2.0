@@ -305,6 +305,18 @@ file = "config/quark-common.toml"
 hash = "7cb6922a7ff9c1f8e01fb930b96516842fe8902fa0044cb2ff67fdc970e15b72"
 
 [[files]]
+file = "config/reliable_replacer/fungus_colonies.json"
+hash = "281dd8a063473957912a8b75abbba8956a22879a4164c2533b95c37af34c6097"
+
+[[files]]
+file = "config/reliable_replacer/swapper.json"
+hash = "603eba244ef547081c5487fd28b41e49628d2cd520324b6ede3ac53c5dc64822"
+
+[[files]]
+file = "config/reliable_replacer/tropicraft_plants.json"
+hash = "289067294106be03a87f7583bf59540785e4f23f66c64de6fcac3fa8d4a13ef5"
+
+[[files]]
 file = "config/resourcepackoverrides.json"
 hash = "a84deb2d3dac960fa2fc6975dad234add239a16a92a7c0da96ba83e96873b5b0"
 

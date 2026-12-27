@@ -1,0 +1,79 @@
+[
+  {
+    "input": "tropicraft:reeds",
+    "state_properties": {
+      "type": "single"
+    },
+    "neighbors": {
+      "up": "minecraft:air"
+    },
+    "output": "nomansland:cattail",
+    "output_state_properties": {
+      "half": "lower"
+    },
+    "additional_blocks": [
+      {
+        "y_offset": 1,
+        "output": "nomansland:cattail",
+        "output_state_properties": {
+          "half": "upper"
+        }
+      }
+    ]
+  },
+  {
+    "input": "tropicraft:reeds",
+    "state_properties": {
+      "type": "bottom",
+      "waterlogged": "true"
+    },
+    "output": "minecraft:water"
+  },
+  {
+    "input": "tropicraft:reeds",
+    "state_properties": {
+      "type": "bottom",
+      "waterlogged": "false"
+    },
+    "output": "nomansland:cattail",
+    "output_state_properties": {
+      "half": "lower"
+    }
+  },
+  {
+    "input": "tropicraft:reeds",
+    "state_properties": {
+      "type": "top"
+    },
+    "output": "nomansland:cattail",
+    "output_state_properties": {
+      "half": "upper"
+    },
+    "neighbors": {
+      "down": "nomansland:cattail"
+    }
+  },
+  {
+    "input": "tropicraft:reeds",
+    "state_properties": {
+      "type": "top"
+    },
+    "neighbors": {
+      "down": "minecraft:water"
+    },
+    "output": "nomansland:cattail",
+    "output_state_properties": {
+      "half": "upper"
+    },
+    "additional_blocks": [
+      {
+        "y_offset": -1,
+        "output": "nomansland:cattail",
+        "output_state_properties": {
+          "half": "lower",
+          "waterlogged": "true"
+        }
+      }
+    ]
+  }
+]

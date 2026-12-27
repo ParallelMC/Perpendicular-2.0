@@ -1,0 +1,16 @@
+[
+  {
+    "input": "somemoreblocks:crimson_fungus_colony",
+    "output": "mynethersdelight:crimson_fungus_colony",
+    "output_state_properties": {
+      "age": "3"
+    }
+  },
+  {
+    "input": "somemoreblocks:warped_fungus_colony",
+    "output": "mynethersdelight:warped_fungus_colony",
+    "output_state_properties": {
+      "age": "3"
+    }
+  }
+]
