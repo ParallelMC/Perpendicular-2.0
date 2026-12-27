@@ -1,0 +1,26 @@
+{
+  "sub_biomes": [
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:beach",
+      "biome": "nomansland:mud_beach",
+      "criterion": {
+        "type": "biolith:any_of",
+        "criteria": [
+          { "type": "biolith:neighbor", "biome": "minecraft:swamp" },
+          { "type": "biolith:neighbor", "biome": "minecraft:mangrove_swamp" },
+          { "type": "biolith:neighbor", "biome": "nomansland:bayou" },
+          { "type": "biolith:neighbor", "biome": "nomansland:bog" },
+          { "type": "biolith:neighbor", "biome": "nomansland:dark_swamp" },
+          {
+            "type": "biolith:all_of",
+            "criteria": [
+              { "type": "biolith:value", "parameter": "humidity", "min": 0.35, "max": 2.0 },
+              { "type": "biolith:value", "parameter": "erosion", "min": 0.25, "max": 2.0 }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

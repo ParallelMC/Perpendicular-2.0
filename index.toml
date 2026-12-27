@@ -1197,6 +1197,10 @@ file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring_desert.json"
 hash = "c933d9129cfb5b7e9c5516da0e87171fcbefa77370b71d21ac9fd0ebb2aa16cf"
 
 [[files]]
+file = "kubejs/data/perpendicular/biolith/biome_placement.json"
+hash = "5ae8021a762a6a630af1ce70367a8d17094bdd992d8002c8703fda81062ab220"
+
+[[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
 
@@ -1953,7 +1957,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "ea1d1e3b23bffe03e218f3e4ce0d5f1aa6fee4019bb3b887324f83bacf0b2f37"
+hash = "30ab458320bb17538436b68b84e48032124e9cde4d379fc8c2265c365fc3b375"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
