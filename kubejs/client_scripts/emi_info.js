@@ -1,4 +1,6 @@
-// Item informationn
+// priority: 0
+
+// Item information
 RecipeViewerEvents.addInformation('item', event => {
     event.add('morphtool:tool', [
         'A multitool that can hold wrench-like items from various mods.',

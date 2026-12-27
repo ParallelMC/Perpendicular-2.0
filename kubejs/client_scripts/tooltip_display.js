@@ -7,4 +7,6 @@ ItemEvents.modifyTooltips(event => {
 
     // Structure locators
     event.add('#perpendicular:structure_locators', Text.gold('Used to locate a structure.'))
-})
+
+    // Disabled items
+    event.add('#perpendicular:removed', Text.red('This item has been removed.\nReport to the modpack developers how you obtained this!'))})

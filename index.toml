@@ -510,15 +510,15 @@ hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
-hash = "50c2d8ff5be50b6d979cdc29d01fd43388d593875e6382022e409eedc065ffbe"
+hash = "778b7254e7cae67f2eb5e94536d06fa832ecffb69ad471335b99b93a5a158d72"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
-hash = "f3bb8badf2e9d29b4bb397548a88438b7a9adfbab03e27c862b2fb833feb1476"
+hash = "e1dc25ccfb641bc790caae7babf63b444528596d0acb00ad16d2ff2ad2cc0ef5"
 
 [[files]]
-file = "kubejs/client_scripts/tooltips.js"
-hash = "0f050ff7529e7cae4a8797d77c2cd441cb88d0e754033f13955b71681953ede1"
+file = "kubejs/client_scripts/tooltip_display.js"
+hash = "787d2751f0512e7bb1d64520ce1576d63e6845554a61698b4a6b685b2b2d2e5a"
 
 [[files]]
 file = "kubejs/data/accents/kubejs/recipe_schema/sewing.json"
