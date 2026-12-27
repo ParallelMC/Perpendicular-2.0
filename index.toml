@@ -1789,6 +1789,14 @@ file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
 hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
 
 [[files]]
+file = "kubejs/data/spectrum/worldgen/structure_set/forsaken_cathedral.json"
+hash = "197880a1bdec407d5e91144544b9d19dd3f23d6051b02e72042c42796c1aa822"
+
+[[files]]
+file = "kubejs/data/spectrum/worldgen/structure_set/undergrowth_manor.json"
+hash = "42c75de6647a85478081c046573d915ba5bd2b6f097776204f2f339eaae41a86"
+
+[[files]]
 file = "kubejs/data/subterrous/separated_leaves/azalea.json"
 hash = "51a4502bd4c4b63d2ec81022a21fec585b38ff9ac95e76590ee2701f266a434a"
 
