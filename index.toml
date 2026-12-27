@@ -1221,6 +1221,18 @@ file = "kubejs/data/oritech/kubejs/recipe_schema/steam_engine.json"
 hash = "4cc13ea78cb08f392baf4f6e676d7c9059cc7a4ca6cde15c2e43119f3fd1948a"
 
 [[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_common.json"
+hash = "7fa8750f654ddc86c702f24a99033bef398950727f38eff39ac330d924bb0487"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_other.json"
+hash = "00ffeaa2f9a418a36acdd7a64e8dda6a8afc37b50eaaa435917333de371e589d"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
+hash = "d1a9369ea3731240169038bd1f961be154bd1fe9cca530810146f621ffc57979"
+
+[[files]]
 file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring.json"
 hash = "58f38ce04d02b0616e2aa7e948f2707fa2f4412c91fe68366eae595ec599d9db"
 

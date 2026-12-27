@@ -1,0 +1,47 @@
+{
+  "type": "oritech:resource_node",
+  "config": {
+    "nodeSize": 6,
+    "nodeOreChance": 0.4,
+    "boulderRadius": 3,
+    "nodeOres": [
+      "oritech:resource_node_copper",
+      "oritech:resource_node_copper",
+      "oritech:resource_node_copper",
+      "oritech:resource_node_iron",
+      "oritech:resource_node_iron",
+      "oritech:resource_node_nickel",
+      "oritech:resource_node_nickel",
+      "oritech:resource_node_coal",
+      "oritech:resource_node_coal"
+    ],
+    "boulderOres": [
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "darkerdepths:grimestone",
+      "upgrade_aquatic:embedded_ammonite"
+    ],
+    "overlayBlock": "oritech:still_oil_block",
+    "overlayHeight": 5
+  }
+}
