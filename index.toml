@@ -721,6 +721,10 @@ file = "kubejs/data/cataclysm/worldgen/structure_set/cursed_pyramid.json"
 hash = "8c74a415faef6d6640b2fe0ad910d3cda4371d91bf42d8a97d3cc190be62e2bc"
 
 [[files]]
+file = "kubejs/data/cataclysm/worldgen/structure_set/frosted_prison.json"
+hash = "8ac9751672383d4c30a8c07f5df26082e4f118f89f6a486c62127f4d11394d1c"
+
+[[files]]
 file = "kubejs/data/cataclysm/worldgen/structure_set/sunken_city.json"
 hash = "95deebf19a9d5a0f6c499a958ffd694d40f2a434ba17cd562110d52df9e1a061"
 
@@ -1985,7 +1989,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "79ff7bedb47c1d39e33ba06353f7b66d69ed82e0c9d96bd55f8ee62f8b12bd45"
+hash = "54ae69792f6dabdefda32b32394a2fc661a720b9f3b86614cb95a919f00f7380"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
