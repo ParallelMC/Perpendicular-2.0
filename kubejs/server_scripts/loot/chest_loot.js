@@ -9,16 +9,18 @@ const chestLootToRemove = [
 
     // Ender IO
     'enderio:dark_steel_ingot',
-
-    // Redundant items
-    'darkerdepths:rope',
-    'farmersdelight:rope'
 ]
 
 LootJS.lootTables(event => {
     const chests = event.modifyLootTables(LootType.CHEST)
     chestLootToRemove.forEach(id => chests.removeItem(id))
+
+    // Item replacements
     chests.replaceItem('darkerdepths:amber', 'thaumaturge:amber')
+    chests.replaceItem('darkerdepths:rope', 'supplementaries:rope')
+    chests.replaceItem('etcetera:cotton_seeds', 'weaversparadise:cotton_seeds')
+    chests.replaceItem('farmersdelight:rope', 'supplementaries:rope')
+    chests.replaceItem('caverns_and_chasms:depth_gauge', 'spelunkery:depth_gauge')
 })
 
 

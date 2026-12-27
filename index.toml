@@ -122,7 +122,7 @@ hash = "c133ff594ff2b8512803d389bf39af8da9a734bec32a16c3b3734b4bd6b7afc6"
 
 [[files]]
 file = "config/darkerdepths-common.toml"
-hash = "8abf6583e3beb186a4efab5f034822bf37f57e1a64dd0b470ee542abf44da3e8"
+hash = "6a5a56589aac0fa28d0591df26501eaf8c3eec4d774bc82dadd620ef565c1cbf"
 
 [[files]]
 file = "config/dimdoors-config.json5"
@@ -239,6 +239,10 @@ hash = "fdd8d1b21ac20dd0c632fa082c03cb3830a929baed7f7baad5276bcf6d8c5efa"
 [[files]]
 file = "config/item_descriptions.toml"
 hash = "4cef421c0870153db34fd1c6c2c12f049e08a8ead1a0e91467c5c9560b5747b5"
+
+[[files]]
+file = "config/jaopca/modules/create_compat.toml"
+hash = "130f1d6cab1b6f08d620d1d63314c3645ea35a5902581ea3a530760f879c8ffb"
 
 [[files]]
 file = "config/lmft.json"
@@ -2025,19 +2029,28 @@ file = "kubejs/package.json"
 hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
 
 [[files]]
+file = "kubejs/server_scripts/loot/archaeology_loot.js"
+hash = "f7d3204bf868f9263a07b9cbb16e603220ffc988cac4f2df523ba9d80999e930"
+
+[[files]]
+file = "kubejs/server_scripts/loot/block_loot.js"
+hash = "6f757629bb9336a1f6ca96bdef40cc2042aa8ce67b937710438ced09a7e0d931"
+
+[[files]]
 file = "kubejs/server_scripts/loot/chest_loot.js"
-hash = "024852d66822a5a40281f310843129c5a9bb499e0aa937975829dcf151a22909"
+hash = "e42842049aea80094dbcaa24eb7465cfe2a7e154e4dc6e3b3e4042c707a5c50d"
 
 [[files]]
 file = "kubejs/server_scripts/loot/mob_loot.js"
 hash = "890671b3bdf8125fdbe02e0bcbbc362a572ff76f9eb960da6f61e69edcc85f14"
 
 [[files]]
+file = "kubejs/server_scripts/loot/remove_maps_from_nml_pots.js"
+hash = "d9d2815ed203f416c67b7a23d7b82fb8f56eab017bbcfdec5e1b87f621ff6260"
+
+[[files]]
 file = "kubejs/server_scripts/loot/reward_loot.js"
 hash = "03e0cbf1ad43fa780c11e964cfecb468b37d8841927efd7e0d9a9ddd86156476"
-
-file = "kubejs/server_scripts/dungeon_loot.js"
-hash = "e89d59717b7f5a50cc62d53f1dc05f94bf18c5e382f37fa8d28ad49a1439832a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
@@ -2108,10 +2121,6 @@ file = "kubejs/server_scripts/recipes/stonecutting.js"
 hash = "0793b0b75ec5c0507b12f0548dcc5183c8d4fd62cfa3ef77b2b25d54a4b6d211"
 
 [[files]]
-file = "kubejs/server_scripts/remove_maps_from_nml_pots.js"
-hash = "510751f8aa5849c5c8542dc8d013ba33d25bdb6bbf8f854c0b7c00b69bac01d3"
-
-[[files]]
 file = "kubejs/server_scripts/starter_items.js"
 hash = "6e89a31fd8b4f73801d2e46956b3ceeabf2a741c71acc83a1910a0092038b451"
 
@@ -2154,6 +2163,10 @@ hash = "6bda6ef086375743c30403f73df7f4fad70f1922515df527cbc6b3265d21be7d"
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
 hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
+
+[[files]]
+file = "kubejs/startup_scripts/villager_trades.js"
+hash = "75f62a3847624f42c904a200b0287c6f8a3b994793ce9a03211e0cca4f5d9f0d"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
@@ -2601,10 +2614,6 @@ hash = "8cb7ed61c9d40c9f60a3c7d360f7fba1e3902a75127a6377ce2f0733825982d0"
 metafile = true
 
 [[files]]
-file = "config/create_connected-common.toml"
-hash = "5df05a3af2a7e62ed1cce80823b4905c014ae2c3d8c3ba8ef07c04d1181353c2"
-
-[[files]]
 file = "mods/create-aeronautics-compatability.pw.toml"
 hash = "889d2c573f46e94318761c1e26d84e3c0520425cf12187f4b97ad3d51fd26363"
 metafile = true
@@ -2786,7 +2795,7 @@ metafile = true
 
 [[files]]
 file = "mods/darker-depths.pw.toml"
-hash = "6a5a56589aac0fa28d0591df26501eaf8c3eec4d774bc82dadd620ef565c1cbf"
+hash = "50d2f0dabc282b3980680da752ccf054750e8e7abdc6b73a742ed559f592ae58"
 metafile = true
 
 [[files]]
@@ -3293,10 +3302,6 @@ metafile = true
 file = "mods/item-descriptions.pw.toml"
 hash = "762350fb46111e573903b9cf32204bc04b30d0ea2dab6b6aa2d2f778ab76c722"
 metafile = true
-
-[[files]]
-file = "config/jaopca/modules/create_compat.toml"
-hash = "130f1d6cab1b6f08d620d1d63314c3645ea35a5902581ea3a530760f879c8ffb"
 
 [[files]]
 file = "mods/item-flicker.pw.toml"
