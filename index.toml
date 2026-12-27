@@ -2073,6 +2073,10 @@ file = "kubejs/server_scripts/recipes/create.js"
 hash = "a051c64fa23dfa40ce3d4ee550ac1055ec14c13c611dd55db6b302a21fc0ff49"
 
 [[files]]
+file = "kubejs/server_scripts/recipes/cross_mod.js"
+hash = "943d7cadc052b76d83a2d15ff0cea1ebe87af7456a567c7f0761d9ce6a52f26a"
+
+[[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
 hash = "eed959593584f2b89cf141e95677b832327538d9c56579ba2013932b60cdeca5"
 
