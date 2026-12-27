@@ -1540,6 +1540,34 @@ file = "kubejs/data/sliceanddice/kubejs/recipe_schema/cutting.json"
 hash = "fe79fe704aa93a375a1e4c33583bbed6d2f25ced93d5f152d118d07f4ff3b3b5"
 
 [[files]]
+file = "kubejs/data/snuffles/recipe/frosty_fluff_carpet_from_frosty_fluff.json"
+hash = "00ca17f0467a191a9e2ccd75ae746740d8eb5b2ac511408725190f1911bd3736"
+
+[[files]]
+file = "kubejs/data/snuffles/recipe/frosty_fluff_carpet_from_snuffle_fluff_carpet.json"
+hash = "8de02d5a0c5deb8ac112c15f477c23d9d8c7612388696f042312510cd4ed1c79"
+
+[[files]]
+file = "kubejs/data/snuffles/recipe/frosty_fluff_from_snuffle_fluff.json"
+hash = "330b5c8c6900f508339f624e7723214a89f16dc4960b8af28b6bbc90614a292a"
+
+[[files]]
+file = "kubejs/data/snuffles/recipe/snuffle_fluff_carpet_from_frosty_fluff_carpet.json"
+hash = "738b28e083dd88259cfced816758fe718de75e6590b6adb4eeeff97cf7cd8a8f"
+
+[[files]]
+file = "kubejs/data/snuffles/recipe/snuffle_fluff_carpet_from_snuffle_fluff.json"
+hash = "6c073e2106ad7c9654fe9c2caf658604da7d22fb4e63db76832485bb755c0b8b"
+
+[[files]]
+file = "kubejs/data/snuffles/recipe/snuffle_fluff_from_frosty_fluff.json"
+hash = "c47ab641129fd6e169e2d601c2083ba6da70bc64c8f1d8f40bf0b64547bf3527"
+
+[[files]]
+file = "kubejs/data/snuffles/tags/item/snuffle_food.json"
+hash = "9a6453503c6c8fb22185393f16c7484a4fb8caf6eb4800a31b57d3ebc10aae2c"
+
+[[files]]
 file = "kubejs/data/someassemblyrequired/kubejs/recipe_schema/sandwich_spouting.json"
 hash = "939679c5b1a07548d7c3a998cbecdde2ef10e61f28a30c2d4ee125bf70bafc4e"
 
