@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": {
+        "config": {},
+        "type": "minecraft:no_op"
+      },
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.2,
+        "feature": "nomansland:towering_willow_checked"
+      }
+    ]
+  }
+}

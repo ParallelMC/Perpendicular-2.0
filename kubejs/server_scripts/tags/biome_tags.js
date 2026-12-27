@@ -2,6 +2,40 @@
 
 ServerEvents.tags("worldgen/biome", (event) => {
 
+    // We'll often be removing these biomes from tags because WWOO changes these biomes to be wasteland-esque
+    const windsweptBiomesToRemove = [
+        'minecraft:windswept_forest',
+        'minecraft:windswept_gravelly_hills',
+        'minecraft:windswept_hills'
+    ]
+
+    // Remove NML clovers from WWOO's windswept forest/hills/gravelly hills
+    const cloverTag = 'nomansland:feature_addition/has_clovers'
+    const cloverBiomes = event.get(cloverTag).getObjectIds()
+        .filter(id => !windsweptBiomesToRemove.includes(String(id)))
+    event.removeAll(cloverTag)
+    event.add(cloverTag, cloverBiomes)
+
+    // Remove NML fallen trees from WWOO's windswept forest
+    event.remove('nomansland:feature_addition/has_fallen_trees_sparse', 'minecraft:windswept_forest')
+
+    // Remove NML field mushroom from WWOO's windswept forest/hills/gravelly hills
+    event.remove('nomansland:feature_addition/has_field_mushroom', windsweptBiomesToRemove)
+
+    // Remove NML overworld foliage from WWOO's windswept forest/hills/gravelly hills
+    const overworldFoliageTag = 'nomansland:feature_addition/has_overworld_foliage'
+    const overworldFoliageBiomes = event.get(overworldFoliageTag).getObjectIds()
+        .filter(id => !windsweptBiomesToRemove.includes(String(id)))
+    event.removeAll(overworldFoliageTag)
+    event.add(overworldFoliageTag, overworldFoliageBiomes)
+
+    // Remove NML ponds from WWOO's windswept forest/hills/gravelly hills
+    const pondsTag = 'nomansland:feature_addition/has_pond_common'
+    const pondsBiomes = event.get(pondsTag).getObjectIds()
+        .filter(id => !windsweptBiomesToRemove.includes(String(id)))
+    event.removeAll(pondsTag)
+    event.add(pondsTag, pondsBiomes)
+
     // Fixed bugged biome modifier from Jaden's Nether Expansion
     event.add('netherexp:soul_has_feature/ecto_soul_sand', '#netherexp:has_feature/ecto_soul_sand')
 

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": {
+        "config": {},
+        "type": "minecraft:no_op"
+      },
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.02,
+        "feature": "perpendicular:fancy_oak_apple_01_always_apples"
+      }
+    ]
+  }
+}
