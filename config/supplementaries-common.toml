@@ -57,7 +57,7 @@
 		fall_height_required = 5
 
 	[redstone.enderman_head]
-		enabled = true
+		enabled = false
 		drop_head = true
 		#Time to increase 1 power level when being looked at
 		# Default: 15
@@ -312,13 +312,13 @@
 			glowing_duration = 200
 
 [building]
-	lapis_bricks = true
+	lapis_bricks = false
 	deepslate_lamp = true
 	end_stone_lamp = true
 	blackstone_lamp = true
 	stone_lamp = true
-	stone_tile = true
-	blackstone_tile = true
+	stone_tile = false
+	blackstone_tile = false
 	#Buntings are automatically disabled if 'rope' feature is disabled
 	bunting = true
 	pancake = true
@@ -335,7 +335,7 @@
 	redstone_lantern = true
 
 	[building.spider_head]
-		enabled = true
+		enabled = false
 
 	[building.barnacles]
 		enabled = true
@@ -833,7 +833,7 @@
 		#Allow to right click with a compass to display current coordinates in numerical form
 		compass_right_click = true
 		#Allow these features to work in dimensions like nether or end where normally clocks don't work
-		works_in_unnatural_dimensions = false
+		works_in_unnatural_dimensions = true
 
 	[tweaks.piston_tweaks]
 		#If true, pistons can push blocks that have a block entity (e.g. chests, furnaces). Blocks whose push reaction is BLOCK are still immovable regardless of this setting.
@@ -847,6 +847,6 @@
 
 	[tweaks.extra_crafting]
 		#Adds a recipe to add 'lore' strings to an item by combining it with a named nametag
-		item_lore = true
+		item_lore = false
 		#Adds recipes to craft suspicious gravel and suspicious sand
 		sus_recipes = true

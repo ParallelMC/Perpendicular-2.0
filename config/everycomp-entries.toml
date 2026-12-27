@@ -1,0 +1,374 @@
+		[types.cake.createaddition]
+			chocolate_cake = true
+			honey_cake = true
+
+		[types.cake.dungeonsdelight]
+			monster_cake = true
+
+		[types.cake.farmersrespite]
+			coffee_cake = true
+
+		[types.cake.neapolitan]
+			vanilla_cake = true
+			chocolate_cake = true
+			strawberry_cake = true
+			banana_cake = true
+			mint_cake = true
+			adzuki_cake = true
+
+		[types.cake.nomansland]
+			fruit_cake = true
+
+		[types.lantern.aether_beyond_parity]
+			ambrosium_lantern = true
+
+		[types.lantern.architects_palette]
+			nether_brass_lantern = true
+
+		[types.lantern.caverns_and_chasms]
+			cupric_lantern = true
+			copper_lantern = true
+			exposed_copper_lantern = true
+			weathered_copper_lantern = true
+			oxidized_copper_lantern = true
+			waxed_copper_lantern = true
+			waxed_exposed_copper_lantern = true
+			waxed_weathered_copper_lantern = true
+			waxed_oxidized_copper_lantern = true
+
+		[types.lantern.darkerdepths]
+			glowshroom_lantern = true
+
+		[types.lantern.dungeonsdelight]
+			living_lantern = true
+
+		[types.lantern.neovitae]
+			blood_lantern = true
+
+		[types.lantern.netherdescent]
+			pendorite_lantern = true
+
+		[types.lantern.netherexp]
+			treacherous_lantern = true
+
+		[types.lantern.rubinated_nether]
+			ruby_lantern = true
+
+		[types.lantern.supplementaries]
+			redstone_lantern = true
+
+		[types.lantern.subterrous]
+			redstone_lantern = true
+
+		[types.wood_type.aether]
+			skyroot = true
+
+		[types.wood_type.architects_palette]
+			twisted = true
+
+		[types.wood_type.arts_and_crafts]
+			cork = true
+
+		[types.wood_type.betterarcheology]
+			rotten = true
+
+		[types.wood_type.cataclysm]
+			chorus = true
+
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
+		[types.wood_type.darkerdepths]
+			petrified = true
+
+		[types.wood_type.dawnoftimebuilder]
+			waxed_oak = true
+			charred_spruce = true
+
+		[types.wood_type.dimdoors]
+			driftwood = true
+
+		[types.wood_type.dungeonsdelight]
+			wormwood = true
+
+		[types.wood_type.ghosts]
+			haunted = true
+
+		[types.wood_type.minecraft]
+			pale_oak = true
+			poplar = true
+
+		[types.wood_type.moresnifferflowers]
+			corrupted = true
+			vivicus = true
+
+		[types.wood_type.mynethersdelight]
+			powdery = true
+
+		[types.wood_type.netherdescent]
+			wailing = true
+			embur = true
+			arisian = true
+			sythian = true
+
+		[types.wood_type.netherexp]
+			claret = true
+
+		[types.wood_type.nomansland]
+			pine = true
+			maple = true
+			walnut = true
+			willow = true
+
+		[types.wood_type.quark]
+			azalea = true
+			ancient = true
+			blossom = true
+
+		[types.wood_type.spectrum]
+			ivory_noxwood = true
+			slate_noxwood = true
+			ebony_noxwood = true
+			chestnut_noxwood = true
+			black = true
+			blue = true
+			brown = true
+			cyan = true
+			gray = true
+			green = true
+			light_blue = true
+			light_gray = true
+			lime = true
+			magenta = true
+			orange = true
+			pink = true
+			purple = true
+			red = true
+			white = true
+			yellow = true
+			weeping_gala = true
+
+		[types.wood_type.thaumaturge]
+			greatwood = true
+			silverwood = true
+
+		[types.wood_type.tropicraft]
+			mahogany = true
+			palm = true
+
+		[types.wood_type.upgrade_aquatic]
+			driftwood = true
+			river = true
+
+		[types.wood_type.vinery]
+			dark_cherry = true
+
+		[types.wood_type.subterrous]
+			rootwood = true
+			virid = true
+
+		[types.leaves_type.aether]
+			skyroot = true
+			golden_oak = true
+			crystal = true
+			crystal_fruit = true
+			holiday = true
+			decorated_holiday = true
+
+		[types.leaves_type.architects_palette]
+			twisted = true
+
+		[types.leaves_type.arts_and_crafts]
+			cork = true
+
+		[types.leaves_type.dimdoors]
+			driftwood = true
+
+		[types.leaves_type.faunaandorchestra]
+			gingko_biloba = true
+
+		[types.leaves_type.galosphere]
+			opal = true
+
+		[types.leaves_type.ghosts]
+			haunted = true
+
+		[types.leaves_type.minecraft]
+			pale_oak = true
+			red_poplar = true
+			orange_poplar = true
+			yellow_poplar = true
+
+		[types.leaves_type.moresnifferflowers]
+			corrupted = true
+			vivicus = true
+
+		[types.leaves_type.netherdescent]
+			arisian = true
+
+		[types.leaves_type.nomansland]
+			autumnal_oak = true
+			frosted = true
+			pale_cherry = true
+			red_maple = true
+			yellow_birch = true
+			pine = true
+			maple = true
+			walnut = true
+			willow = true
+			apple_fruit = true
+			pear_fruit = true
+
+		[types.leaves_type.quark]
+			ancient = true
+			blue_blossom = true
+			lavender_blossom = true
+			orange_blossom = true
+			yellow_blossom = true
+			red_blossom = true
+
+		[types.leaves_type.spectrum]
+			weeping_gala = true
+			nephrite_blossom = true
+			spirit_sallow = true
+			black = true
+			blue = true
+			brown = true
+			cyan = true
+			gray = true
+			green = true
+			light_blue = true
+			light_gray = true
+			lime = true
+			magenta = true
+			orange = true
+			pink = true
+			purple = true
+			red = true
+			white = true
+			yellow = true
+
+		[types.leaves_type.thaumaturge]
+			greatwood = true
+			silverwood = true
+
+		[types.leaves_type.tropicraft]
+			mahogany = true
+			palm = true
+			kapok = true
+			fruit = true
+			grapefruit = true
+			lemon = true
+			lime = true
+			orange = true
+			papaya = true
+			white_flowering = true
+			red_flowering = true
+			blue_flowering = true
+			purple_flowering = true
+			yellow_flowering = true
+			plantain = true
+			jocote = true
+			red_mangrove = true
+			tall_mangrove = true
+			tea_mangrove = true
+			black_mangrove = true
+
+		[types.leaves_type.upgrade_aquatic]
+			river = true
+
+		[types.leaves_type.vinery]
+			grapevine = true
+			dark_cherry = true
+			apple = true
+
+		[types.leaves_type.subterrous]
+			yellow_azalea = true
+			white_azalea = true
+
+		[entries.wood_type.architects_palette]
+			board_stairs = true
+			railing = true
+			boards = true
+			board_slab = true
+			board_wall = true
+
+		[entries.wood_type.beautify]
+			blinds = true
+			picture_frame = true
+			trellis = true
+
+		[entries.wood_type.boatload]
+			large_boat = true
+			furnace_boat = true
+
+		[entries.wood_type.create]
+			window_pane = true
+			window = true
+
+		[entries.wood_type.dawnoftimebuilder]
+			planks_edge = true
+			wall = true
+			couch = true
+			planks_plate = true
+			support_beam = true
+			legless_chair = true
+			low_table = true
+			support_slab = true
+			fancy_fence = true
+			lattice = true
+			beam = true
+			footstool = true
+			pergola = true
+
+		[entries.wood_type.decorative_blocks]
+			beam = true
+			support = true
+			seat = true
+			palisade = true
+
+		[entries.wood_type.dramaticdoors]
+			short_door = true
+			tall_door = true
+
+		[entries.wood_type.envelope]
+			pigeonhole = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.friendsandfoes]
+			beehive = true
+
+		[entries.wood_type.functionalstorage]
+			1 = true
+			4 = true
+			2 = true
+
+		[entries.wood_type.nomansland]
+			trimmed_planks = true
+			bookshelf = false
+
+		[entries.wood_type.quark]
+			vertical_planks = true
+			chest = true
+			ladder = true
+			hollow_log = true
+			post = true
+			trapped_chest = true
+			bookshelf = true
+			stripped_post = true
+			vertical_slab = true
+
+		[entries.wood_type.shutter]
+			shutter = true
+
+		[entries.wood_type.tropicraft]
+			boardwalk = true
+
+		[entries.wood_type.vanillabackport]
+			shelf = true
+
+		[entries.leaves_type.quark]
+			hedge = true
+			leaf_carpet = true

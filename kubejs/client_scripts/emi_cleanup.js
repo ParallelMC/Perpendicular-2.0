@@ -13,9 +13,7 @@ const itemsToUnhide = [
     'tropicraft:eudialyte_ore',
     'tropicraft:manganese_ore',
     'tropicraft:shaka_ore',
-    'tropicraft:zircon_ore',
-    // Override Almost Unified for Crossroads salt
-    'crossroads:dust_salt'
+    'tropicraft:zircon_ore'
 ]
 
 RecipeViewerEvents.addEntries('item', event => {

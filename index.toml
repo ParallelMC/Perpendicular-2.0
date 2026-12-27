@@ -50,7 +50,7 @@ hash = "3b76abd31496a83e778a0c957b853372fe8b7a3575d66e9f47698c5f253b3382"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "b891cdc46cabbe722632c7898e1547219958d9892ce19f1fc791a5af36bbefe0"
+hash = "5cbeafe4c08f875a1ccac3e59bb749b0e2599b43dbbd0fe1c03a198150493bab"
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -101,6 +101,10 @@ file = "config/crash_assistant/config.toml"
 hash = "d2c8c58c1007ef40eb5359b0cf1ff7b9fe9cddc24a3b5aa0314b08511cccb44e"
 
 [[files]]
+file = "config/create_connected-common.toml"
+hash = "5df05a3af2a7e62ed1cce80823b4905c014ae2c3d8c3ba8ef07c04d1181353c2"
+
+[[files]]
 file = "config/create_extra_casing-common.toml"
 hash = "ac5721f07cf518814a8259315100f221d5b6479957cfe850a483faa576a0603e"
 
@@ -135,6 +139,10 @@ hash = "b1a0c3d3ff0b47cf2dfd75d14726eedcb9ce4ff51b35999f6f6a1952e187b2eb"
 [[files]]
 file = "config/emi.css"
 hash = "ffd438ca6cecb6bd9e3fb7a22ab1b8ff9cd83ca0cc3cdd611fd71db0b36f493e"
+
+[[files]]
+file = "config/everycomp-entries.toml"
+hash = "150576a25fa937b4877f85c473ce4bdbd5a597fa57d8afafa36e25ddbb1567c0"
 
 [[files]]
 file = "config/fancymenu/assets/Perpendicular Logo 16x16.png"
@@ -302,7 +310,7 @@ hash = "ff2d3e79eb8aac3004ba0e41508bdba0185176840ae630dff22db1dc852c321a"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "7cb6922a7ff9c1f8e01fb930b96516842fe8902fa0044cb2ff67fdc970e15b72"
+hash = "dbe1fc81ca2ab6d1d93e9d3cae631605c0f7369c0934772a2dccb93649bd3681"
 
 [[files]]
 file = "config/reliable_replacer/fungus_colonies.json"
@@ -370,7 +378,7 @@ hash = "7422ae3cafc8aae23ebbbe06e3c04e7d22c19688d1b6bb16a33b6c76cd016089"
 
 [[files]]
 file = "config/supplementaries-common.toml"
-hash = "ae1e275348100e0c38634865211ebb4a6daecbd2d73e46a78da0aabdf2f80da6"
+hash = "e14a3dfbedc5314325940f1b0cb395290c42b725ca7b4282e7eb7390d8978b37"
 
 [[files]]
 file = "config/tfmg-common.toml"
@@ -526,7 +534,7 @@ hash = "91ea3bfc49f6705ace3df7cf9b523205221cab731ebcef39cee89c30aaf64a64"
 
 [[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
-hash = "778b7254e7cae67f2eb5e94536d06fa832ecffb69ad471335b99b93a5a158d72"
+hash = "ee3f366592b46e46a0fc5b93bc37493577cf778e978d103d921b0390e087af04"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
@@ -2585,6 +2593,10 @@ hash = "8cb7ed61c9d40c9f60a3c7d360f7fba1e3902a75127a6377ce2f0733825982d0"
 metafile = true
 
 [[files]]
+file = "config/create_connected-common.toml"
+hash = "5df05a3af2a7e62ed1cce80823b4905c014ae2c3d8c3ba8ef07c04d1181353c2"
+
+[[files]]
 file = "mods/create-aeronautics-compatability.pw.toml"
 hash = "889d2c573f46e94318761c1e26d84e3c0520425cf12187f4b97ad3d51fd26363"
 metafile = true
@@ -3273,6 +3285,10 @@ metafile = true
 file = "mods/item-descriptions.pw.toml"
 hash = "762350fb46111e573903b9cf32204bc04b30d0ea2dab6b6aa2d2f778ab76c722"
 metafile = true
+
+[[files]]
+file = "config/jaopca/modules/create_compat.toml"
+hash = "130f1d6cab1b6f08d620d1d63314c3645ea35a5902581ea3a530760f879c8ffb"
 
 [[files]]
 file = "mods/item-flicker.pw.toml"

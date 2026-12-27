@@ -4,6 +4,7 @@
     "kubejs",
 	"enderio",
 	"ae2",
+    "spectrum",
 	"oreganized",
 	"caverns_and_chasms",
 	"oritech",
@@ -14,9 +15,11 @@
 	"neovitae",
 	"ratatouille",
 	"createpropulsion",
+    "rubinated_nether",
     "crossroads",
     "darkerdepths",
-    "etcetera"
+    "etcetera",
+    "subterrous"
   ],
   "priority_overrides": {
 	"c:nuggets/netherite": "caverns_and_chasms",
@@ -27,7 +30,10 @@
     "c:dusts/nickel": "neovitae",
     "c:dusts/platinum": "neovitae",
     "c:dusts/tin": "neovitae",
-    "c:dusts/uranium": "neovitae"
+    "c:dusts/uranium": "neovitae",
+    "c:dusts/amethyst": "spectrum",
+    "c:plates/plastic": "pneumaticcraft",
+    "c:plastic": "pneumaticcraft"
   },
   "stone_variants": [
     "stone",
@@ -56,11 +62,17 @@
     "c:wires/{material}"
   ],
   "ignored_tags": [],
-  "ignored_items": [],
+  "ignored_items": [
+    "crossroads:dust_salt"
+  ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
-  "ignored_recipe_ids": [],
+  "ignored_recipe_ids": [
+    "create:crushing/(deepslate_)?(coal|copper|diamond|emerald|gold|iron|lapis|redstone|zinc)_ore",
+    "create:crushing/nether_(gold|quartz)_ore",
+    "spectrum:mod_integration/create/crushing/ores/.*_ore"
+  ],
   "recipe_viewer_hiding": true,
   "loot_unification": false,
   "ignored_loot_tables": []
