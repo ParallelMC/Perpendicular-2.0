@@ -38,7 +38,7 @@ hash = "011681c7ac9ef381fa2f9a9283c96d2324956ec373a82671a6505da903f83537"
 
 [[files]]
 file = "config/aether-common.toml"
-hash = "3bad081bb5dd4a515838da9e09ab212cad02582a1072c8debd8d5dfb5f2d13c8"
+hash = "0dc85d281768ca1aeca0595457faf5229767a00d5a501781ceeb5ef9efee4229"
 
 [[files]]
 file = "config/allurement-common.toml"
@@ -99,6 +99,10 @@ hash = "24421e88c65724e395339fdd9f5988515f855ff41670f1e2d2dd27a6149cc2d3"
 [[files]]
 file = "config/crash_assistant/config.toml"
 hash = "d2c8c58c1007ef40eb5359b0cf1ff7b9fe9cddc24a3b5aa0314b08511cccb44e"
+
+[[files]]
+file = "config/create_extra_casing-common.toml"
+hash = "ac5721f07cf518814a8259315100f221d5b6479957cfe850a483faa576a0603e"
 
 [[files]]
 file = "config/createrailwaysnavigator-client.toml"
@@ -1834,6 +1838,10 @@ hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
 [[files]]
 file = "kubejs/server_scripts/loot/chest_loot.js"
 hash = "024852d66822a5a40281f310843129c5a9bb499e0aa937975829dcf151a22909"
+
+[[files]]
+file = "kubejs/server_scripts/loot/reward_loot.js"
+hash = "03e0cbf1ad43fa780c11e964cfecb468b37d8841927efd7e0d9a9ddd86156476"
 
 file = "kubejs/server_scripts/dungeon_loot.js"
 hash = "e89d59717b7f5a50cc62d53f1dc05f94bf18c5e382f37fa8d28ad49a1439832a"
