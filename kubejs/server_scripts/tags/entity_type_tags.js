@@ -1,4 +1,4 @@
-// priority: 100
+// priority: 150
 
 ServerEvents.tags('entity_type', event => {
 

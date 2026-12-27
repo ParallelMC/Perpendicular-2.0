@@ -1,124 +1,14 @@
-// priority: 100
+// priority: 150
 
 // Reasons why something is commented out:
 // <M-R> == A mod was removed/not in pack, And this line is not-longer applicable.
 // <F-R> == Something that was from Forge, And is now something diffrent in Neoforge.
 
 ServerEvents.tags('item', event => {
-    // Structure locators
-    event.add('perpendicular:structure_locators', [
-        'minecraft:ender_eye',
-        'ae2:meteorite_compass',
-        'aquamirae:echo_compass',
-        'bosses_of_mass_destruction:blazing_eye',
-        'bosses_of_mass_destruction:soul_star',
-        'bosses_of_mass_destruction:void_lily',
-        /cataclysm:.*eye/,
-        'netherexp:sanctum_compass',
-        'piglinproliferation:travelers_compass',
-        'quark:soul_bead',
-        'spectrum:mysterious_compass'
-    ]);
 
-    // Eccentric Tome books
-    event.add('perpendicular:tomes', [
-        'patchouli:guide_book',
-        'aether:book_of_lore',
-        'ae2:guide',
-        'aquamirae:logbook',
-        'astralsorcery:tome',
-        'essentials:guide_book',
-        'ftbquests:book',
-        'guided:guide_book',
-        'modonomicon:modonomicon',
-        'moresnifferflowers:beroot_cook_book',
-        'neovitae:guide_book',
-        'pulsetech:datasheet',
-        'spectrum:guidebook',
-        'spectrum:imbrifer_cookbook',
-        'spectrum:imperial_cookbook',
-        'spectrum:melochites_cookbook_vol_1',
-        'spectrum:melochites_cookbook_vol_2',
-        'spectrum:brewers_handbook',
-        'spectrum:poisoners_handbook',
-        'starcatcher:starcatcher_guide',
-        'thaumaturge:thaumonomicon'
-    ]);
-
-    // Morph-O-Tool wrench-like items
-    event.add('perpendicular:morph_tools', [
-        'advanced_ae:throughput_monitor_configurator',
-        'ae2:memory_card',
-        'ae2:network_tool',
-        'astralsorcery:wand',
-        'astralsorcery:linking_tool',
-        'betterp2p:advanced_memory_card',
-        'caverns_and_chasms:tuning_fork',
-        'create:wrench',
-        'crossroads:omnimeter',
-        'essentials:circuit_wrench',
-        'essentials:linking_tool',
-        'essentials:wrench',
-        'faunaandorchestra:baton',
-        'faunaandorchestra:legendary_baton',
-        'fluxnetworks:flux_configurator',
-        'functionalstorage:configuration_tool',
-        'functionalstorage:linking_tool',
-        'immersive_furniture:mallet',
-        'littletiles:wrench',
-        'neovitae:node_router',
-        'neovitae:ritual_reader',
-        'oritech:wrench',
-        'oritech:target_designator',
-        'oritechthings:advanced_target_designator',
-        'oritechthings:frame_placer',
-        'pneumaticcraft:camo_applicator',
-        'pneumaticcraft:logistics_configurator',
-        'pneumaticcraft:pneumatic_wrench',
-        'sfm:labelgun',
-        'sfm:network_tool',
-        'spectrum:paintbrush',
-        'supplementaries:wrench',
-        'tfmg:electricians_wrench',
-        'tfmg:screwdriver',
-        'thaumaturge:golem_bell',
-        'tracks:suspension_key'
-    ]);
-
-    // Knives
-    event.add('c:tools/knife', [
-        'aether:lightning_knife',
-        'dungeonsdelight:zanite_knife',
-        'dungeonsdelight:gravitite_knife'
-    ]);
-
-    // Milk
-    event.add('c:drinks/milk', [
-        'aether:skyroot_milk_bucket'
-    ]);
-
-    // Rubber
-    event.add('perpendicular:rubber', [
-        'etcetera:rubber',
-        'tfmg:rubber_sheet'
-    ]);
-
-    // Rubber
-    event.add('perpendicular:magnets', [
-        'neovitae:sigil_magnetism',
-        'tfmg:magnet',
-        'spelunkery:item_magnet',
-        'enderio:electromagnet',
-        'the_beyond:magnet'
-    ]);
-
-    // Plastic
-    event.add('c:plates/plastic', [
-        'pneumaticcraft:plastic'
-    ]);
-
-    // Salt
-    event.add('c:dusts/salt', 'spelunkery:salt');
+    // -----------------
+    // Tags for custom recipes
+    // -----------------
 
     // Rock salt blocks
     event.add('perpendicular:rock_salt_blocks', [
@@ -127,75 +17,172 @@ ServerEvents.tags('item', event => {
         'galosphere:pastel_pink_salt'
     ]);
 
-    // Amber
-    event.add('c:storage_blocks/amber', [
-        'moresnifferflowers:amber_block'
+    // Rubber
+    event.add('perpendicular:rubber', [
+        'etcetera:rubber',
+        'tfmg:rubber_sheet'
     ]);
 
-    // Limestone blocks
+    // Magnets
+    event.add('perpendicular:magnets', [
+        'neovitae:sigil_magnetism',
+        'tfmg:magnet',
+        'spelunkery:item_magnet',
+        'enderio:electromagnet',
+        'the_beyond:magnet'
+    ]);
+
+    // Trident materials
+    event.add('perpendicular:trident_tips', [
+        'upgrade_aquatic:thrasher_tooth',
+        'friendsandfoes:barnacle_tooth',
+        'create_aquatic_ambitions:spiky_shell',
+        'block_factorys_bosses:kraken_tooth'
+    ]);
+
+    // Teeth
+    event.add('perpendicular:teeth', [
+        'upgrade_aquatic:thrasher_tooth',
+        'friendsandfoes:barnacle_tooth',
+        'endermanoverhaul:enderman_tooth',
+        'naturalist:tooth'
+    ]);
+
+    // Healing bandages
+    event.add('perpendicular:healing_bandages', [
+        'nomansland:medicinal_bandage',
+        'pneumaticcraft:bandage'
+    ]);
+
+    // Pearls
+    event.add('perpendicular:pearls', [
+        'crittersandcompanions:pearl',
+        'the_beyond:pearl_bead',
+        'starcatcher:pearl',
+        'tropicraft:white_pearl'
+    ]);
+
+    // Seashells
+    event.add('perpendicular:seashells', [
+        'minecraft:nautilus_shell',
+        '#tropicraft:shells',
+        'create_aquatic_ambitions:spiky_shell',
+        'nomansland:seashells',
+        'tropicraft:white_pearl'
+    ]);
+
+
+    /*
+    // Limestone blocks <M-R>
     event.add('perpendicular:limestone_blocks', [
         //'alexscaves:limestone', //<M-R>
         'create:limestone',
         'quark:limestone',
         //'meadow:limestone' //<M-R>
     ]);
+    */
+
 
     // -----------------
-    // Curios and accessories
+    // JAOPCA compat
     // -----------------
 
-    // Add dedicated slot for wireless terminals
-    const wirelessTerminals = [
-        /ae2:wireless.*terminal/,
-        'merequester:wireless_requester_terminal',
-        /ae2wtlib:wireless.*terminal/,
-        'extendedae:wireless_ex_pat',
-        'advanced_ae:wireless_quantum_crafter_terminal'
+    const rawMaterials = [
+        //['spectrum:raw_azurite', 'azurite'],
+        ['spectrum:raw_malachite', 'malachite'],
+        ['spectrum:raw_bloodstone', 'bloodstone'],
     ]
-    wirelessTerminals.forEach((entry) => {
-        event.remove('curios:curio', entry)
-        event.add('curios:wireless_terminal', entry)
+
+    rawMaterials.forEach(([id, type]) => {
+        event.add('c:raw_materials', id)
+        event.add(`c:raw_materials/${type}`, id)
     });
 
-    // Restrict portable AE2 cells to the main inventory, for consistency with the AE2 addons
-    event.remove('curios:curio', [
-        /ae2:portable_item_cell/,
-        /ae2:portable_fluid_cell/
+
+
+    // Dusts
+    const dusts = [
+        ['spelunkery:salt', 'salt'],
+        ['crossroads:dust_salt', 'salt'],
+        ['spectrum:amethyst_powder', 'amethyst'],
+        ['spectrum:citrine_powder', 'citrine'],
+        ['spectrum:topaz_powder', 'topaz'],
+        ['spectrum:onyx_powder', 'onyx'],
+        ['spectrum:moonstone_powder', 'moonstone']
+    ]
+
+    dusts.forEach(([id, type]) => {
+        event.add('c:dusts', id)
+        event.add(`c:dusts/${type}`, id)
+    });
+
+    // Gems
+    const gems = [
+        //['spectrum:citrine_shard', 'citrine'],
+        //['spectrum:topaz_shard', 'topaz'],
+        //['spectrum:onyx_shard', 'onyx'],
+        //['spectrum:moonstone_shard', 'moonstone']
+    ]
+
+    gems.forEach(([id, type]) => {
+        event.add('c:gems', id)
+        event.add(`c:gems/${type}`, id)
+    });
+
+    // -----------------
+    // General materials
+    // -----------------
+
+    // Plastic
+    event.add('c:plates/plastic', 'pneumaticcraft:plastic');
+
+
+    // -----------------
+    // Foods
+    // -----------------
+
+    // Bread
+    event.remove('c:foods/bread', 'mynethersdelight:slices_of_bread')
+    event.add('c:foods/bread', 'someassemblyrequired:bread_slice')
+
+    // Milk
+    event.add('c:drinks/milk', 'aether:skyroot_milk_bucket');
+
+    // Coffee
+    event.add('c:crops/coffee', 'tropicraft:raw_coffee_bean')
+    event.add('rusticdelight:coffee_ingredients', 'tropicraft:roasted_coffee_bean')
+
+    // Pearls
+    event.add('supplementaries:chocolate_bars', [
+        'create_confectionery:bar_of_black_chocolate',
+        'create_confectionery:bar_of_white_chocolate',
+        'create_confectionery:bar_of_ruby_chocolate'
     ]);
 
-    // Allow glasses in both the face and head slots
-    event.add('curios:face', [
-        'advancedperipherals:smart_glasses',
-        'advancedperipherals:smart_glasses_netherite',
-        'create:goggles',
-        'thaumaturge:goggles_revealing'
+
+    // -----------------
+    // Equipment
+    // -----------------
+
+    // Knives
+    event.add('c:tools/knife', [
+        'aether:lightning_knife',
+        'dungeonsdelight:zanite_knife',
+        'dungeonsdelight:gravitite_knife'
     ]);
 
-    event.add('curios:head', [
-        'spectrum:glow_vision_goggles'
-    ]);
 
-    // Restrict backpacks to the curios back slot
-    event.remove('accessories:back', [
-        /sophisticatedbackpacks:.*backpack/
-    ]);
+    // -----------------
+    // Other items
+    // -----------------
+    
+    // Cotton
+    event.add('c:seeds', 'weaversparadise:cotton_seeds')
+    event.add('c:seeds/cotton', 'weaversparadise:cotton_seeds')
+    event.add('c:crops', 'weaversparadise:raw_cotton')
+    event.add('c:crops/cotton', 'weaversparadise:raw_cotton')
 
-    // Add more options for the waist and talisman slots
-    event.remove('curios:hands', 'netherman:chance_totem')
-    event.remove('curios:ring', 'netherman:chance_totem')
-    event.remove('curios:curio', 'pneumaticcraft:memory_stick')
-    event.add('curios:belt', 'pneumaticcraft:memory_stick')
-    event.add('curios:charm', 'pneumaticcraft:memory_stick')
-    event.add('curios:waist', [
-        'pneumaticcraft:memory_stick',
-        'supplementaries:quiver',
-        'supplementaries:key'
-    ]);
-    event.add('curios:talisman', [
-        'pneumaticcraft:memory_stick',
-        'minecraft:totem_of_undying',
-        'friendsandfoes:totem_of_freezing',
-        'friendsandfoes:totem_of_illusion',
-        'netherman:chance_totem'
-    ]);
+    // Salt
+    event.add('c:salts', 'crossroads:dust_salt')
+
 });

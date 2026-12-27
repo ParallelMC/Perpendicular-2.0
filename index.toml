@@ -2121,7 +2121,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "1ef4630453ab6e5f925f8cab681cc9fe2d7cb34b0f7cab434a5143a85e0cb258"
+hash = "65c9eab9604b0c81204d7f880f9cc39f2a3e6756a59bf383f0ed67843505c2fa"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
@@ -2129,19 +2129,27 @@ hash = "32a5505ca216a31f74f7e2accffddd084bea8ad132e88344acd7890d86eca9c2"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
-hash = "c0f4734126667f44dec49c8a432c5b0c031935d72a97678b23f6c7f16b70e21c"
+hash = "94ca53a5cacb8b5851ab97258be8d40b38de083115be6822fd258531f1e418f3"
+
+[[files]]
+file = "kubejs/server_scripts/tags/curios.js"
+hash = "24336dacc668595a62ebcfe39eb617e349914b4b1a1f25c1fcd93ddce5d69388"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"
-hash = "b5db128b90b80d906671c3cac1086b42a7dcaa291a52a55a1f6cf8021e3aa41e"
+hash = "1f84c6fdb12ece5ecb35187a45c6f324824dc801eba580a73ab8fd2fcbb9c1c3"
 
 [[files]]
 file = "kubejs/server_scripts/tags/fluid_tags.js"
-hash = "337c6f85834e0205d519837acfd0ac67e3fdb75cb2bb7e60fbcd29a11d7fb2bc"
+hash = "8a830efda7e4e87f8581fee4be362715c060c21e5a08cc92f2b8854e1d422ef6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "3870afb1c9aac1330d9ad800375141ee3f1b59fb973585862189fd5fe7f1bcb9"
+hash = "44f8cec7357d121a8080b95e2c40738caf536d6561e41ec378739d2ea2f3b2b1"
+
+[[files]]
+file = "kubejs/server_scripts/tags/tooltip_assignments.js"
+hash = "6bda6ef086375743c30403f73df7f4fad70f1922515df527cbc6b3265d21be7d"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"

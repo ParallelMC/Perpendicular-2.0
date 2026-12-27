@@ -1,18 +1,31 @@
-// priority: 100
+// priority: 150
 
 ServerEvents.tags('fluid', event => {
 
-    // TFMG fluid compatibility
+    // Fuels
     event.add('c:crude_oil', 'oritech:still_oil')
     event.add('c:heavy_oil', 'oritech:still_heavy_oil')
     event.add('c:lubrication_oil', 'pneumaticcraft:lubricant')
+    event.add('c:biofuel', 'pneumaticcraft:biodiesel')
+
+    event.remove('c:diesel', 'oritech:diesel')
+    event.remove('c:diesel', 'tfmg:diesel')
+    event.remove('c:naphtha', 'tfmg:naphtha')
+    event.remove('c:lubrication_oil', 'tfmg:lubrication_oil')
+    event.remove('c:kerosene', 'tfmg:kerosene')
+    event.remove('c:gasoline', 'tfmg:gasoline')
+    event.remove('c:biofuel', 'createaddition:bioethanol')
+    event.remove('c:biofuel', 'oritech:still_biofuel')
+    event.remove('c:biodiesel', 'oritech:still_biofuel')
+    event.remove('c:lpg', 'tfmg:lpg')
+    event.remove('c:heavy_oil', 'tfmg:heavy_oil')
+    event.remove('c:plantoil', 'createaddition:seed_oil')
 
     const fireboxFuels = [
-        'pneumaticcraft:lpg',
-        'oritech:still_diesel',
-        'pneumaticcraft:diesel',
-        'oritech:still_naphtha',
-        'pneumaticcraft:kerosene'
+        '#c:lpg',
+        '#c:diesel',
+        '#c:naphtha',
+        '#c:kerosene'
     ]
     fireboxFuels.forEach((entry) => {
         event.add('tfmg:firebox_fuel', entry)
@@ -32,7 +45,7 @@ ServerEvents.tags('fluid', event => {
     });
 
     const gases = [
-        'pneumaticcraft:lpg',
+        '#c:lpg',
         'createbb:hydrogen',
         'createbb:oxygen'
     ]
