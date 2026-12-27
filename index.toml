@@ -1185,8 +1185,17 @@ file = "kubejs/data/oritech/kubejs/recipe_schema/steam_engine.json"
 hash = "4cc13ea78cb08f392baf4f6e676d7c9059cc7a4ca6cde15c2e43119f3fd1948a"
 
 [[files]]
+file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring.json"
+hash = "58f38ce04d02b0616e2aa7e948f2707fa2f4412c91fe68366eae595ec599d9db"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring_desert.json"
+hash = "c933d9129cfb5b7e9c5516da0e87171fcbefa77370b71d21ac9fd0ebb2aa16cf"
+
+[[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
+
 [[files]]
 file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/ammonite.json"
 hash = "23415d0d7780e327af87e352f5306cb3569d90d6bccbbe1e0cea96ab04936ace"
@@ -1929,6 +1938,10 @@ hash = "6e89a31fd8b4f73801d2e46956b3ceeabf2a741c71acc83a1910a0092038b451"
 [[files]]
 file = "kubejs/server_scripts/tags/README.txt"
 hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
+
+[[files]]
+file = "kubejs/server_scripts/tags/biome_tags.js"
+hash = "1ef4630453ab6e5f925f8cab681cc9fe2d7cb34b0f7cab434a5143a85e0cb258"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
