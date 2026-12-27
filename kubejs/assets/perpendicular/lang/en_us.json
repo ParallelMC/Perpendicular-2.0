@@ -148,5 +148,6 @@
     "enchantment.rubinated_nether.leeching_curse.desc" : "When the wearer is hit, each cursed piece has a chance to heal the attacker.",
     "enchantment.rubinated_nether.misfortune_curse.desc" : "Each block mined has a chance to be destroyed without dropping anything, still costing 1 durability. Mined blocks also have a chance to give no experience.",
     "enchantment.rubinated_nether.ravaging_curse.desc" : "Mobs killed by the holder never drop their equipment.",
-    "enchantment.rubinated_nether.slow_charge_curse.desc" : "Increases the crossbow's charge time by 1 second."
+    "enchantment.rubinated_nether.slow_charge_curse.desc" : "Increases the crossbow's charge time by 1 second.",
+    "jei.plushie_buddies.workbench" : "Sewing Machine"
 }

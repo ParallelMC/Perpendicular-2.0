@@ -525,8 +525,12 @@ file = "kubejs/assets/curios/lang/en_us.json"
 hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
 
 [[files]]
+file = "kubejs/assets/moresnifferflowers/lang/en_us.json"
+hash = "320c59fc81befb2c2841b7e6e12854ec6ee2290eed187744eadb3e78036e06f1"
+
+[[files]]
 file = "kubejs/assets/perpendicular/lang/en_us.json"
-hash = "9a1d6b5940275fe6164cd72347b32ea1fe77a1ecb06e990cd322eafdd5dc05e9"
+hash = "aeb1bd2837f88664764286676d8eec4de4e9e983d8d31ab9b94b99e21c5e4ab2"
 
 [[files]]
 file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
