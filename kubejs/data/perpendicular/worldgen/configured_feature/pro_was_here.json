@@ -1,0 +1,8 @@
+{
+  "type": "lithostitched:structure_template",
+  "config": {
+    "template": "perpendicular:pro_was_here",
+    "processors": "minecraft:empty",
+    "liquid_settings": "ignore_waterlogging"
+  }
+}

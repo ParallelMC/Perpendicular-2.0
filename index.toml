@@ -1293,6 +1293,14 @@ file = "kubejs/data/perpendicular/lithostitched/biome_injector/sandy_catacombs.j
 hash = "4d187643f0275ae2b13d2c650ea861e9c6cc4d6b7257265e5b2e3a2670c2838b"
 
 [[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/pro_was_here_deeper_down.json"
+hash = "641686c1021188e5f939709882358279ff45864364dc8074ab0b62bb2372678d"
+
+[[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/pro_was_here_limbo.json"
+hash = "35611675c901fb73c98493408391cdc20c25cdb50667360fa0a85b982ba86f56"
+
+[[files]]
 file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/ammonite.json"
 hash = "23415d0d7780e327af87e352f5306cb3569d90d6bccbbe1e0cea96ab04936ace"
 
@@ -1311,6 +1319,22 @@ hash = "4c06151ad3685aae771c663f3a6374081ae108460529187e184a719a935e2392"
 [[files]]
 file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/remove_oritech_resource_nodes.json"
 hash = "70af71f6cf341b8e628cb746caf9155db93af6d35e8a0ae7b19ed943325c66e1"
+
+[[files]]
+file = "kubejs/data/perpendicular/structure/pro_was_here.nbt"
+hash = "41064664b3fe6b559ef4daae7db377a3fdd51e24ca09764684c27ed4d83a9a67"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/configured_feature/pro_was_here.json"
+hash = "6606c55fd6ccbc6b45336fcfc109a7e62284a5be442d810f3ad8a2b7609c53b2"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/pro_was_here_deeper_down.json"
+hash = "68b27ae5ea918d15f7a6fbaf5ae69e6eb0d15edaf97bf746a8ac30ba0bea213f"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/pro_was_here_limbo.json"
+hash = "2874198e16c045934847f83e92ad975ca07d9342f67a53c368f59bfa8b724cdc"
 
 [[files]]
 file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/astralsorcery/placed_aquamarine_shale_ore.json"
