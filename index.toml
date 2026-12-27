@@ -550,7 +550,7 @@ hash = "ee3f366592b46e46a0fc5b93bc37493577cf778e978d103d921b0390e087af04"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
-hash = "e1dc25ccfb641bc790caae7babf63b444528596d0acb00ad16d2ff2ad2cc0ef5"
+hash = "8fe70ed1225f6f560fb7e401381b9c7f6361ce85097222b231ea9a22c7d23755"
 
 [[files]]
 file = "kubejs/client_scripts/tooltip_display.js"
@@ -2074,7 +2074,7 @@ hash = "37f8c964d9f5a6412212d753b6503383da85de2d6d1db8fa57bfe964fb4ba4b8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crafting.js"
-hash = "279ab5e5e8a8b4a55859fede7e50a131cf295a31d329f52a4db82484705b52ae"
+hash = "127cc9a6c4502a3be55fbc9757e02ef8043debcbc368b7d8c1275fa50065c2f9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
@@ -2087,6 +2087,10 @@ hash = "964831000fa5e758e48beba325cb069037f10f4f3c18bdea06a4ede18cfbe20a"
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
 hash = "eed959593584f2b89cf141e95677b832327538d9c56579ba2013932b60cdeca5"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/disk_coloring.js"
+hash = "b7550032bbf800e3cea703f4d8763f23621c748eaad328c15f14d7b5324b738d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/enderio.js"

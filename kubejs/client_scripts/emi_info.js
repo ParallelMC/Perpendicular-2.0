@@ -2,6 +2,12 @@
 
 // Item information
 RecipeViewerEvents.addInformation('item', event => {
+    event.add('computercraft:disk', [
+        'Use a Computer Tool to craft Floppy Disks with custom colors.',
+        'Each dye red, green and blue adds 9 to its color channel, up to 255. Previews show example colors.',
+        'White and black dyes reset the color.'
+    ])
+
     event.add('morphtool:tool', [
         'A multitool that can hold wrench-like items from various mods.',
         'Craft the Morphing Tool with a supported item to combine them.',
