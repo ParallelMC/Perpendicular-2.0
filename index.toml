@@ -510,7 +510,7 @@ hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
 file = "kubejs/assets/spectrum/lang/en_us.json"
-hash = "91ea3bfc49f6705ace3df7cf9b523205221cab731ebcef39cee89c30aaf64a64
+hash = "91ea3bfc49f6705ace3df7cf9b523205221cab731ebcef39cee89c30aaf64a64"
 
 [[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
@@ -1991,6 +1991,14 @@ hash = "df2ebab7da088347c74d5a5fb2716c84a4859b0b9aea6016c2fe6238fb5f016e"
 [[files]]
 file = "kubejs/data/weaversparadise/kubejs/recipe_schema/spinning_jenny.json"
 hash = "8128816980592df49e7f8eb407251c2747436333703248d30c7b2cf7c1486985"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/banyan.json"
+hash = "216107814cca0609167ff9311a15388dde2c851d46836f9cbdbedbfa0b0ed50c"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/palm.json"
+hash = "11c508fed8083f7b8bb246fa98da02819d6ec9d4444a3e122fac5c762ec2d38d"
 
 [[files]]
 file = "kubejs/package.json"
