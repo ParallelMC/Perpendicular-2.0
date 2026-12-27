@@ -1179,6 +1179,193 @@ hash = "4cc13ea78cb08f392baf4f6e676d7c9059cc7a4ca6cde15c2e43119f3fd1948a"
 [[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
+[[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/ammonite.json"
+hash = "23415d0d7780e327af87e352f5306cb3569d90d6bccbbe1e0cea96ab04936ace"
+
+[[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/minerals.json"
+hash = "b74604ef2fa0fda6d3cfaecd8041488c51f7963119ac3f16cd58648c4f36413e"
+
+[[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/ores.json"
+hash = "77487151640ab0e7d6efc6cb91132a4537b2155287aa4776f3c49062056d5f01"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/astralsorcery/placed_aquamarine_shale_ore.json"
+hash = "df28425efa8336b18f1345a02f455a5cadc6259120c5dd9cdeeeac6faa680e8a"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/astralsorcery/placed_marble_ore.json"
+hash = "d8506c4065ae005b3d1679ec32fdea9baae2957f0076895166832cd188bfad28"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/astralsorcery/placed_rock_crystal_ore.json"
+hash = "f0280d52e34880ae25078b23361290c52c95a0b94b223041b690a7d7d2ae003d"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/caverns_and_chasms/ore_silver_buried_with_gold.json"
+hash = "08e37db7eaba6a91d148a00666ddd4a4126b14f8e4270de08a75705a7d8520f9"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/caverns_and_chasms/ore_spinel.json"
+hash = "457f1a8a77bf8435328d9b49db155c35e3165cdcf7cc885a2c7fc34765a773b7"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/caverns_and_chasms/ore_spinel_buried.json"
+hash = "f9c652180dd6d9b78ecca79e539f2341d15d97afb8e2944ecacb6752a1646054"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/caverns_and_chasms/ore_tin.json"
+hash = "ab613bbea7a8770f64948b4cdd7927e5cfd3a2d2a6103c9bce13d70663a76c46"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/create/striated_ores_overworld.json"
+hash = "22a249c41a657a76166fd6a95ac9c9b4e54e06cf4511b47e44f9d529cbd93c38"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/create/zinc_ore.json"
+hash = "6cdebd0973daf3170b71f2ae7d22529476fccf5891ba7399bb8af11f21dd5883"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/createpropulsion/ore_platinum.json"
+hash = "de5f388406fa200480daa8bd6eb234df060e451a213462a41035e5199b733438"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/createpropulsion/ore_platinum_buried.json"
+hash = "8cec7d2ea2b77b90a804720e1a6a6f557caa03d8a2431215c995d72fa2e07e30"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/createpropulsion/ore_platinum_large.json"
+hash = "d4cdcbd06f1acb2400e1d86fb44e5892d1725fe4a828760a6a761853043199b7"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/createpropulsion/ore_platinum_medium.json"
+hash = "346b393137a318a3c50d38f394acfe2e57f101ba0a30ed6be189446993ac8ce3"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/crossroads/ore_tin_lower.json"
+hash = "d26134ea59ffde8af4897bd74b27640f105b548ddc1b25851df50881bda8dddc"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/crossroads/ore_tin_triangle.json"
+hash = "d75cabd0c477dc701965a17b88196eee8b5583f0b00ef7a39bfe26055e225017"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/galosphere/ore_silver_small.json"
+hash = "8604b89b665656a317f6633cbb3247194b35bb18043c68abf3322608d28e21e9"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/minecraft/ore_emerald.json"
+hash = "32c7c5b96a78083c1df9b8748abc78080f5eb8f66caaee59bb808d2f993640e9"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/opalescence/opal.json"
+hash = "004fabd7fda09ff168601c098d0eb2df3df4346d7c18bb57ec910db87634ddc5"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/opalescence/opal_upper.json"
+hash = "e79b078aeac3008cf4054fc33b1fc517fb323305437588e028f2d3c324522daf"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/oritech/ore_nickel.json"
+hash = "761eff33c0030869174247a71bfea42906b3cbee45593f92ec3b754f21e1c2d5"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/oritech/ore_platinum.json"
+hash = "d790b614761a4ec13c56c8475166a0ebc78ea9954f095a69bc84a01921c2882c"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/oritech/uranium_patch.json"
+hash = "7f0d751deb6a04477df55a6c6484c640dac8ab8d140cfca49d9e0358b6aea2b7"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spectrum/azurite_ore.json"
+hash = "8a02e38a7faefeb9f062733767b8581786f59e39c2c9aaa23ff3cfadf07451ba"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spectrum/shimmerstone_ore.json"
+hash = "2acc7d28dd1028bd039a6b7068af4ce0a6be254ac48ddc51bab5f9af406bc606"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spelunkery/diamond_ore_lava.json"
+hash = "5ec8c19dd2c1a9d6db9518463560af8a8cec0e4a04cb7b8f187e9e04fb75748a"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spelunkery/nephrite_geode.json"
+hash = "851cec6fef8184b794e9dc672a8cf484ce743b4e034cc37efadfedcde26a3bf5"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spelunkery/ore_aquifer.json"
+hash = "b90256514895e2b4c771634f64fc43bb1a8e314baac985917feb4ced6920bc5b"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spelunkery/rock_salt.json"
+hash = "24d082d50806588d8375ef6569f974f9a8c6aeb05afe62d936f17296b61c9951"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/spelunkery/sulfur_patch.json"
+hash = "a0562a7b66d4b7d2dd9c4886077df9c15e86af554ef2af0459cbfdf69b5dd12a"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/subterrous/ore_wolfram.json"
+hash = "d3299a72458f52b342d55b8bd6de18c3169f64ef0924f9f33a199c34e6592467"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/subterrous/ore_wolfram_buried.json"
+hash = "5267bdc013efff571619314517dc248f993d3489c9d1201bb12a23ab37c9a806"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/subterrous/ore_wolfram_large.json"
+hash = "7e9291fde676b7a3cab3b9536d88079489f4a1fcd6ff9c999c6c6402b02de1b1"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/subterrous/ore_wolfram_medium.json"
+hash = "cc985eca933c7de98f7608f4b773a8be2d9488259bf73bb98f6d773726534fc6"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/tfmg/bauxite.json"
+hash = "4f4592140cfb939147c53497438363d394fc8dac350b2c642248819f572f9844"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/tfmg/galena.json"
+hash = "24eb564f1c4691fdd9f207fb1c798c13bbe590d012a9060de2a963f1f8292046"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/tfmg/lead_ore.json"
+hash = "48cc56bd52c5c0f3ae152fa2821ed5426ccf9dde5eb444f378bf6fffc27c2aaf"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/tfmg/lignite.json"
+hash = "286b22b6eeb62b8f4948da938f5426230c70a2de151f5dba95bc707accbf5e9d"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/tfmg/lithium_ore.json"
+hash = "266824852b6bcfd8a5fdfdade6ffa2205e7eb45d433de02f5e8e762fbae13d0a"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/tfmg/nickel_ore.json"
+hash = "b48dbb6670439b58c59ab643408f166b8174d204f2b3b48ef6e852f4b079141b"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/thaumaturge/crystals.json"
+hash = "5494aa1dac8ed4b816756417bc46ee80fd2a9b64853331ebf21f37abdf52ea41"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/thaumaturge/ore_amber.json"
+hash = "20f1c2ba1a8a13ee150bd76314bb507d7e9916c2dd9241009e8db9850dda8196"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/thaumaturge/ore_cinnabar.json"
+hash = "1119fc83e4b370e008bd4c99c4e6eefa985510b0258eeaa39d8579d6feaefd2f"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/thaumaturge/ore_quartz.json"
+hash = "038346c0f78e36c3b8800ff06474e4496d04337e8860c62c12f14197ecb6fed2"
+
+[[files]]
+file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/upgrade_aquatic/ore_ammonite.json"
+hash = "84280384381f402e17d340f3c1ec090a42fe25ee19994de727ed3f5e0f521ef2"
 
 [[files]]
 file = "kubejs/data/pneumaticcraft/kubejs/recipe_components.json"
@@ -1547,6 +1734,26 @@ hash = "fa44b84840971233dc40402f2b003f1793d4d0c21de40038daf4ae0e09d1f753"
 [[files]]
 file = "kubejs/data/thaumaturge/kubejs/recipe_schema/salis_mundus.json"
 hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
+
+[[files]]
+file = "kubejs/data/tropicraft/worldgen/placed_feature/azurite.json"
+hash = "02d9eb0e873fe37a499ae84c97d037e3546449d41a8b31a15fd5e67d46e73875"
+
+[[files]]
+file = "kubejs/data/tropicraft/worldgen/placed_feature/eudialyte.json"
+hash = "49c19c52f4b38d04eafb2256a97814aa68d739f1bafdc8b1bcb9141c4feca74e"
+
+[[files]]
+file = "kubejs/data/tropicraft/worldgen/placed_feature/manganese.json"
+hash = "898fdabef62848dbb2dde292ab5a028718cecad120c22513c98370a3802b4c9f"
+
+[[files]]
+file = "kubejs/data/tropicraft/worldgen/placed_feature/shaka.json"
+hash = "20afbe7a303baab2a66a75e35ef11e5d893cf3d1c249ae269231d917b063cefd"
+
+[[files]]
+file = "kubejs/data/tropicraft/worldgen/placed_feature/zircon.json"
+hash = "5dea3816fc5e6a4a36aaf5c340af80124868148cc8b5242404d68c1ef98e01b5"
 
 [[files]]
 file = "kubejs/data/vinery/kubejs/recipe_components.json"
