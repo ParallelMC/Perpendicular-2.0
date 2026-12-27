@@ -16,9 +16,63 @@ ServerEvents.tags("worldgen/biome", (event) => {
     event.add('cataclysm:has_structure/frosted_prison_biomes', [
         'minecraft:ice_spikes', 'minecraft:snowy_taiga', 'nomansland:frozen_woods'
     ])
+
     // Move Cataclysm acropolis to the Aether
     // This was 1 block too tall to fit in the dimension so there is a custom structure file as well
     event.removeAll('cataclysm:has_structure/acropolis_biomes')
     event.add('cataclysm:has_structure/acropolis_biomes', '#aether:is_aether')
+
+    // Tropicraft biomes for structures and ore generation
+    const rainforests = '#perpendicular:tropics/rainforests'
+    const mangroves = '#perpendicular:tropics/mangroves'
+    const oceans = '#perpendicular:tropics/ocean'
+    const campBiomes = ['tropicraft:tropics', 'tropicraft:rainforest', 'tropicraft:osa_rainforest']
+    const allTropics = '#perpendicular:tropics/all'
+
+    event.add('perpendicular:tropics/cave_structures', ['#minecraft:is_overworld', allTropics])
+    event.add('perpendicular:tropics/rainforests', ['tropicraft:rainforest', 'tropicraft:osa_rainforest', 'tropicraft:bamboo_rainforest'])
+    event.add('perpendicular:tropics/mangroves', ['tropicraft:mangroves', 'tropicraft:overgrown_mangroves'])
+    event.add('perpendicular:tropics/inland', ['tropicraft:tropics', 'tropicraft:tropical_peaks', rainforests])
+    event.add('perpendicular:tropics/ocean', ['tropicraft:kelp_forest', 'tropicraft:ocean'])
+    event.add('perpendicular:tropics/all', ['#perpendicular:tropics/inland', mangroves, 'tropicraft:river', 'tropicraft:beach', 'tropicraft:ocean', 'tropicraft:kelp_forest'])
+
+    const moveToTropics = (tag, biomes) => {
+        event.removeAll(tag)
+        event.add(tag, biomes)
+    }
+
+    // Edit tags to avoid changing unrelated structures
+    event.add('perpendicular:tropics/amethyst_nest', ['minecraft:lush_caves', rainforests])
+    event.add('perpendicular:tropics/jungle_structures', ['#nova_structures:collections/jungles', rainforests])
+    event.add('perpendicular:tropics/mangrove_structures', ['minecraft:mangrove_swamp', mangroves])
+
+    // Surface structures
+    moveToTropics('block_factorys_bosses:kraken_ship', oceans)
+    event.add('supplementaries:has_galleons', oceans)
+    event.add('grim_kingdoms:ship2', oceans)
+    event.add('minecraft:has_structure/shipwreck', oceans)
+    event.add('minecraft:has_structure/shipwreck_beached', 'tropicraft:beach')
+    event.add('minecraft:has_structure/buried_treasure', 'tropicraft:beach')
+    moveToTropics('ribbits:has_structure/ribbit_village', mangroves)
+    moveToTropics('betterarcheology:has_structure/archeologist_camp_grassy', campBiomes)
+    event.add('minecraft:has_structure/abandoned_camp_bamboo_jungle', 'tropicraft:bamboo_rainforest')
+    event.add('minecraft:has_structure/abandoned_camp_sparse_jungle', campBiomes)
+    event.add('betterarcheology:has_structure/temple_jungle', rainforests)
+    event.add('betterarcheology:has_structure/fossil_jungle_0', rainforests)
+    event.add('betterarcheology:has_structure/fossil_jungle_1', rainforests)
+
+    // Underground structures
+    // Used only by the Rootwood dwelling and No Man's Land small dungeon overrides.
+    event.add('betterdungeons:has_structure/skeleton_dungeon', allTropics)
+    event.add('betterdungeons:has_structure/small_dungeon', allTropics)
+    event.add('betterdungeons:has_structure/spider_dungeon', allTropics)
+    event.add('betterdungeons:has_structure/zombie_dungeon', allTropics)
+    event.add('zhopo:has_structure/bamboo_mineshaft', 'tropicraft:bamboo_rainforest')
+    event.add('zhopo:has_structure/jungle_mineshaft', rainforests)
+    event.add('zhopo:has_structure/mangrove_mineshaft', mangroves)
+    event.add('zhopo:has_structure/mud_mineshaft', [mangroves, 'tropicraft:river'])
+    event.add('galosphere:has_structure/forgotten_ruins', allTropics)
+    moveToTropics('cataclysm:has_structure/ancient_factory_biomes', allTropics)
+    moveToTropics('spectrum:has_structure/preservation_ruins', allTropics)  // This is a consequential progression change - note in Spectrum guidebook
 
 });

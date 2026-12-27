@@ -52,7 +52,7 @@
 		weirdness_max = 1.0
 		# Default: 0.0
 		# Range: -2.0 ~ 2.0
-		offset = 0.0
+		offset = 2.0
 
 	#Climate parameters for the glowshroom_forest biome.
 	["Biome Parameters".glowshroom_forest]

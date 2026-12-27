@@ -1,0 +1,9 @@
+{
+  "type": "subterrous:cave_dwelling",
+  "dwelling_type": "rootwood",
+  "variants": 5,
+  "biomes": "#perpendicular:tropics/cave_structures",
+  "spawn_overrides": {},
+  "step": "underground_structures",
+  "terrain_adaptation": "subterrous_beard_thinner"
+}

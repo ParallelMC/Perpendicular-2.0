@@ -509,6 +509,10 @@ file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
 hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
+file = "kubejs/assets/spectrum/lang/en_us.json"
+hash = "91ea3bfc49f6705ace3df7cf9b523205221cab731ebcef39cee89c30aaf64a64
+
+[[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
 hash = "778b7254e7cae67f2eb5e94536d06fa832ecffb69ad471335b99b93a5a158d72"
 
@@ -715,6 +719,10 @@ hash = "9c39307feee51678126c27c7e63476828be7d5c0e519cfa4487a426e386f4ae4"
 [[files]]
 file = "kubejs/data/cataclysm/worldgen/structure/acropolis.json"
 hash = "14bb5ad3a73b18dd1e9aab09845ad1a5d10cda1b9664a5d7ce0af4c4695558e4"
+
+[[files]]
+file = "kubejs/data/cataclysm/worldgen/structure/amethyst_nest.json"
+hash = "4fafe02aa7581a1387cc610c73fed8a8e972f6029b5d99d5171bd755ebf73f95"
 
 [[files]]
 file = "kubejs/data/cataclysm/worldgen/structure_set/cursed_pyramid.json"
@@ -1137,6 +1145,38 @@ file = "kubejs/data/nomansland/kubejs/recipe_schema/cauldron_interaction.json"
 hash = "a62c8318c79fc297e8ff75946c22ad22a79d2d7b319603cbe69a4051c8af5601"
 
 [[files]]
+file = "kubejs/data/nomansland/worldgen/structure/alchemist_ruins.json"
+hash = "ad62be6d508a0a05a218a7aff698bded418e9635150bbc9143e550be97726464"
+
+[[files]]
+file = "kubejs/data/nomansland/worldgen/structure/small_dungeon.json"
+hash = "12507e3d8ef7b07de389f198356d7d59234f3f8903f0bc51ebdb0c482ee7a25e"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure/firewatch_tower_jungle.json"
+hash = "78de203cc1a99c0c0d6ab4d6bb37e434b4e77fbbe0bc88f0e3193f1d9954ec77"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure/firewatch_tower_mangrove.json"
+hash = "f9b4317594c9f504d8248f00f6667111df5970822ec421aa6d110c9526af0496"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure/illager_hideout.json"
+hash = "f6d282a506823357c293e1b45ce6a1797fd04fa373b326af8cbc2a3a54d26251"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure/mangrove_witch_hut.json"
+hash = "d65b211c147ca8703cdd80dfeba19914c2fc83faad7e6e526ccab048191869c9"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure/well_jungle.json"
+hash = "d0886fcc200476f05251518cca35dc09008e727887c1aba44bfbcb6a0ebda1df"
+
+[[files]]
+file = "kubejs/data/nova_structures/worldgen/structure/wild_ruin.json"
+hash = "9579775f0b8003619de05db46dd752acbfd309cdd8f6bc636eef0f031aa08ee2"
+
+[[files]]
 file = "kubejs/data/oreganized/kubejs/recipe_schema/scribe.json"
 hash = "ef5447b2cb6d4ee0c16d45e8f1e3c606ee28f58c310fd7fe151521bd2bbc2c51"
 
@@ -1247,6 +1287,10 @@ hash = "5ae8021a762a6a630af1ce70367a8d17094bdd992d8002c8703fda81062ab220"
 [[files]]
 file = "kubejs/data/perpendicular/curios/slots/wireless_terminal.json"
 hash = "338b69d2df10a7d34247dcb531ad80a8c05dea5fc6a5e46fc01640a1551aa217"
+
+[[files]]
+file = "kubejs/data/perpendicular/lithostitched/biome_injector/sandy_catacombs.json"
+hash = "4d187643f0275ae2b13d2c650ea861e9c6cc4d6b7257265e5b2e3a2670c2838b"
 
 [[files]]
 file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/ammonite.json"
@@ -1757,6 +1801,10 @@ file = "kubejs/data/subterrous/separated_leaves/yellow_azalea.json"
 hash = "bd17075b20fce8302b453d64b9c342006d3f5f38c1ec13382b30f14cb5c32b90"
 
 [[files]]
+file = "kubejs/data/subterrous/worldgen/structure/cave_dwelling_rootwood.json"
+hash = "a10029efafe76e7557e923ec8076c7316227e5c3af58fed6b66d8bdbc7e5ead6"
+
+[[files]]
 file = "kubejs/data/tfmg/kubejs/recipe_schema/casting.json"
 hash = "22f6ebb9b9f97f4c9d98be42512364d17bcddfcabda867e4403e0fcacd70d85a"
 
@@ -2009,7 +2057,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "54ae69792f6dabdefda32b32394a2fc661a720b9f3b86614cb95a919f00f7380"
+hash = "1ef4630453ab6e5f925f8cab681cc9fe2d7cb34b0f7cab434a5143a85e0cb258"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js.disabled"
@@ -2662,7 +2710,7 @@ metafile = true
 
 [[files]]
 file = "mods/darker-depths.pw.toml"
-hash = "50d2f0dabc282b3980680da752ccf054750e8e7abdc6b73a742ed559f592ae58"
+hash = "6a5a56589aac0fa28d0591df26501eaf8c3eec4d774bc82dadd620ef565c1cbf"
 metafile = true
 
 [[files]]

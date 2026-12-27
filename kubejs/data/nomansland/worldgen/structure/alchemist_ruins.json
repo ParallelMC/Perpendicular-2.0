@@ -1,0 +1,28 @@
+{
+  "type": "nomansland:alchemist_ruins",
+  "start_pool": "nomansland:alchemist_ruins/core",
+  "size": 16,
+  "max_distance_from_center": 116,
+  "biomes": "#perpendicular:tropics/all",
+  "liquid_settings": "ignore_waterlogging",
+  "start_height": {
+    "type": "biased_to_bottom",
+    "max_inclusive": {
+      "absolute": 40
+    },
+    "min_inclusive": {
+      "absolute": 10
+    }
+  },
+  "dimension_padding": 10,
+  "step": "underground_structures",
+  "terrain_adaptation": "encapsulate",
+  "use_expansion_hack": false,
+  "spawn_overrides": {},
+  "feature_placeholders": {
+    "minecraft:blue_concrete": "nomansland:pots/pots_alchemist_treasure",
+    "minecraft:red_concrete": "nomansland:pots/pots_alchemist_potions",
+    "minecraft:yellow_concrete": "nomansland:pots/pots_alchemist_alchemy",
+    "minecraft:orange_concrete": "nomansland:pots/pots_alchemist_artisanship"
+  }
+}
