@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#perpendicular:tropics/all",
+  "features": [
+    "oritech:resource_node_common",
+    "oritech:resource_node_other",
+    "oritech:resource_node_rare"
+  ],
+  "steps": "top_layer_modification"
+}

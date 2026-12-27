@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#perpendicular:tropics/all",
+  "features": [
+    "perpendicular:tropics/opalescence/opal",
+    "perpendicular:tropics/opalescence/opal_upper",
+    "perpendicular:tropics/spelunkery/rock_salt",
+    "perpendicular:tropics/spelunkery/sulfur_patch"
+  ],
+  "step": "raw_generation"
+}

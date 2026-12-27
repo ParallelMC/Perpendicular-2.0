@@ -1213,6 +1213,14 @@ file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/ores.json"
 hash = "77487151640ab0e7d6efc6cb91132a4537b2155287aa4776f3c49062056d5f01"
 
 [[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/remove_oritech_oil_springs.json"
+hash = "4c06151ad3685aae771c663f3a6374081ae108460529187e184a719a935e2392"
+
+[[files]]
+file = "kubejs/data/perpendicular/neoforge/biome_modifier/tropics/remove_oritech_resource_nodes.json"
+hash = "70af71f6cf341b8e628cb746caf9155db93af6d35e8a0ae7b19ed943325c66e1"
+
+[[files]]
 file = "kubejs/data/perpendicular/worldgen/placed_feature/tropics/astralsorcery/placed_aquamarine_shale_ore.json"
 hash = "df28425efa8336b18f1345a02f455a5cadc6259120c5dd9cdeeeac6faa680e8a"
 

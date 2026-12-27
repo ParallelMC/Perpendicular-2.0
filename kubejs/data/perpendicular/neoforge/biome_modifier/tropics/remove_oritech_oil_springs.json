@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#perpendicular:tropics/all",
+  "features": [
+    "oritech:oil_spring",
+    "oritech:oil_spring_desert"
+  ],
+  "steps": "lakes"
+}
