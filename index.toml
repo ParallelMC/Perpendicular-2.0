@@ -4669,6 +4669,11 @@ hash = "543a37a1f5ab6a4a9cd9f20cd64f1c3c84a5965baa8678f122d5678de65c45ea"
 metafile = true
 
 [[files]]
+file = "mods/worldjs.pw.toml"
+hash = "bdd016dab6d4377571de25ac18f633a3203f70a584c77a566c7ff2620db3db5d"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "70e12b988f0efd4df56597d3f37fe37608584b876ff3e713e4f5d966a37a4a25"
 metafile = true
