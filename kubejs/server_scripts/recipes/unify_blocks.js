@@ -187,6 +187,7 @@ const blocksToHide = [
     // - Use Weavers Paradise wild cotton over Fauna and Orchestra wild cotton
     // - Use No Mans Land reeds over Some More Blocks version
     // - Use Some More Blocks beachgrass over No Mans Land and Upgrade Aquatic versions
+    // - Use No Mans Land barrel cactus over Some More Blocks tiny cactus
 
     'friendsandfoes:buttercup',
     'somemoreblocks:cattail',

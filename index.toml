@@ -326,7 +326,7 @@ hash = "281dd8a063473957912a8b75abbba8956a22879a4164c2533b95c37af34c6097"
 
 [[files]]
 file = "config/reliable_replacer/swapper.json"
-hash = "603eba244ef547081c5487fd28b41e49628d2cd520324b6ede3ac53c5dc64822"
+hash = "558819efb9f0a97e1d790f6b8435b50ae0e9174e7f7ab7471153b50ed9c75b42"
 
 [[files]]
 file = "config/reliable_replacer/tropicraft_plants.json"
@@ -2490,7 +2490,7 @@ hash = "c1fc516e921b8e37183b704201e18dfbeffbc844029050298e8461d0b15fc8d9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/unify_blocks.js"
-hash = "20407a457f9d631c55b271bc98250e49261927a1e4e47fea29aea18fd4221a60"
+hash = "662be691b0db8669144dea22ea521d0981c3f7535e6c8660ace2d9feff90ff0b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/unify_fluids.js"

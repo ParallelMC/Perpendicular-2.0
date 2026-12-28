@@ -53,6 +53,7 @@
     "somemoreblocks:tall_brown_mushroom_colony": "minecraft:air",
     "somemoreblocks:red_mushroom_colony": "minecraft:air",
     "somemoreblocks:red_mushroom_colony_wall": "minecraft:air",
-    "somemoreblocks:tall_red_mushroom_colony": "minecraft:air"
+    "somemoreblocks:tall_red_mushroom_colony": "minecraft:air",
+    "somemoreblocks:tiny_cactus": "nomansland:barrel_cactus"
   }
 }
