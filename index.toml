@@ -989,6 +989,22 @@ file = "kubejs/data/dimdoors/kubejs/recipe_schema/shapeless_tesselating.json"
 hash = "430105d43dbcc617c507d728fa1cdee247aacf0dd90d6357fabb02b8dfcfa9aa"
 
 [[files]]
+file = "kubejs/data/dimdoors/pockets/groups/dungeon.json"
+hash = "c5f8180d966924ab2d580fa2d6d6f284233e4acd664dcd59b1d44363bad9a24c"
+
+[[files]]
+file = "kubejs/data/dimdoors/pockets/schematic/myth/jungle_boss.schem"
+hash = "7354c9925c43b31ecd04b5b62159e0852f8dc326f63621341ecf14b250a95ab2"
+
+[[files]]
+file = "kubejs/data/dimdoors/pockets/schematic/myth/jungle_village.schem"
+hash = "9e0f3ddcd5c641343a747366af8a02ccd006dc71b1e79605cd3534eef63f270c"
+
+[[files]]
+file = "kubejs/data/dimdoors/pockets/virtual/dungeon/default.json"
+hash = "e01e45a9ca66e139c68cd63d274fb66e3586337016faa64d31d9e2b299555e86"
+
+[[files]]
 file = "kubejs/data/dndesires/kubejs/recipe_components.json"
 hash = "3b4924b1943aeb3715adf826decebae3723b108a036eb20b3625d90615eabb66"
 
