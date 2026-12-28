@@ -39,7 +39,7 @@
     "limboReturnDistanceMax": 0,
     "limboReturnDistanceMin": 0,
     "decaySurroundings": false,
-    "tryPlayerBedSpawn": true,
+    "tryPlayerBedSpawn": false,
     "defaultToWorldSpawn": true,
     "limboBlocksCorruptingExitWorldAmount": 5.0,
     "escapeTargetWorld": "minecraft:overworld"

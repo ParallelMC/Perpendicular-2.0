@@ -126,7 +126,7 @@ hash = "6a5a56589aac0fa28d0591df26501eaf8c3eec4d774bc82dadd620ef565c1cbf"
 
 [[files]]
 file = "config/dimdoors-config.json5"
-hash = "1656386db9b956073280bfc3af159a3a1d01c9f91dadbfeca47a466086b76480"
+hash = "1484af820c10318263765532e2c5f4c05de66395e6c916bffd23101b4b75e609"
 
 [[files]]
 file = "config/dummmmmmy-common.toml"
