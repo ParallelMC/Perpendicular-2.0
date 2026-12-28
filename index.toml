@@ -541,16 +541,16 @@ file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
 hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
-file = "kubejs/assets/spectrum/lang/en_us.json"
-hash = "91ea3bfc49f6705ace3df7cf9b523205221cab731ebcef39cee89c30aaf64a64"
-
-[[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
 hash = "ee3f366592b46e46a0fc5b93bc37493577cf778e978d103d921b0390e087af04"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
 hash = "8fe70ed1225f6f560fb7e401381b9c7f6361ce85097222b231ea9a22c7d23755"
+
+[[files]]
+file = "kubejs/client_scripts/spectrum_guidebook.js"
+hash = "692bbab87b83a3b79216f8fa5a28dc577edc3145c3f39f7b5f7735e41bb6ab10"
 
 [[files]]
 file = "kubejs/client_scripts/tooltip_display.js"
