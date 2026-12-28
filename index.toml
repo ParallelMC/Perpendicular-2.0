@@ -1401,6 +1401,10 @@ file = "kubejs/data/neovitae/kubejs/recipe_schema/sentient_downgrade.json"
 hash = "542fbfca99fe736c8c04faab66c4a0d34326a3bc190110e54fd69f7a6677c1db"
 
 [[files]]
+file = "kubejs/data/netherman/worldgen/structure_set/pipes.json"
+hash = "08236caf40e4d253c0413285882f1168074e49c9dfa0919c376531c450b7f5a4"
+
+[[files]]
 file = "kubejs/data/nomansland/kubejs/recipe_schema/cauldron_interaction.json"
 hash = "a62c8318c79fc297e8ff75946c22ad22a79d2d7b319603cbe69a4051c8af5601"
 
