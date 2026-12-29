@@ -4,6 +4,10 @@ ServerEvents.recipes(event => {
     // Fluid standardization
     // -----------------
 
+    // Allow Crossroads and Oritech steam to work interchangeably
+    event.remove({ id: 'oritech:cooler/snow' })
+    event.recipes.oritech.cooler('3x minecraft:snow_block', [], 200, { fluid: '#c:steam', amount: 1000 }).id('perpendicular:cooler/snow')
+
     // Vegetable oil (use PNC version)
     event.remove({id: 'createaddition:compacting/seed_oil'})
     event.recipes.create.compacting(Fluid.of('pneumaticcraft:vegetable_oil', 40), Ingredient.of('#c:seeds')).id('perpendicular:compacting/vegetable_oil')
