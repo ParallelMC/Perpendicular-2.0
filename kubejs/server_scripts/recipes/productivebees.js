@@ -186,7 +186,9 @@ ServerEvents.recipes(event => {
         { item: { item: 'minecraft:mutton' }, chance: 0.2 }
     ], 'create:honey', 100)
 
-    if (Platform.isLoaded('neovitae')) {
+    function addNeovitaeBees() {
+        if (!Platform.isLoaded('neovitae')) return
+
         addAnimalBeeProduction('hematophagous', [
             { item: { item: 'productivebees:wax' } }
         ], 'neovitae:essentia_vitae_source', 100)
@@ -240,4 +242,5 @@ ServerEvents.recipes(event => {
             minDrain: 1200.0
         }).id('productivebees:neovitae/hellfire_forge/hellfire_bee')
     }
+    addNeovitaeBees()
 })

@@ -2998,7 +2998,7 @@ hash = "9e778e8c3574d7379f1558c988c6013b73f13a44d599833c4d73584bae25f99e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/productivebees.js"
-hash = "896e7d0d96e892718e376a9739644107b47fc6c3d9c1f46495ca417fac2ce8bf"
+hash = "d3112228304a56f6c56f6cf675dd5486ccb1f127c7e3ac02f8eac16889ce0bc8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/stonecutting.js"
