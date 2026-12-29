@@ -1,0 +1,4 @@
+{
+  "leaves": ["minecraft:oak_leaves", "nomansland:apple_fruit_leaves"],
+  "logs": ["#minecraft:oak_logs"]
+}

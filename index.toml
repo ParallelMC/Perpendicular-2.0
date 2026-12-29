@@ -677,6 +677,14 @@ file = "kubejs/data/aether/kubejs/recipe_schema/swet_ball_conversion.json"
 hash = "a13d8e42deb817c5e2a010bbc63bfbcc1a0c4f1c524b3d4268115cf3d347ba01"
 
 [[files]]
+file = "kubejs/data/aether/separated_leaves/golden_oak.json"
+hash = "672f662d141db97186423339dcd3573b160e437140dbad6072cb5b8fedd9f681"
+
+[[files]]
+file = "kubejs/data/aether/separated_leaves/skyroot.json"
+hash = "dc524f9d16b9f36c5bd20de3b1777ffa9f5151a1a0ce3936fee74ae70d707861"
+
+[[files]]
 file = "kubejs/data/aether/worldgen/structure_set/bronze_dungeon.json"
 hash = "a85a7b533a4ec7af287f9c441a8d6d86656a0bcf880a7b1c839e7c2b741d5d20"
 
@@ -691,6 +699,10 @@ hash = "0c6d7987bae213ac92768b66a07a75f74968dfe7888a3f0e935e5acc88062653"
 [[files]]
 file = "kubejs/data/architects_palette/kubejs/recipe_schema/warping.json"
 hash = "ba530f8898bf73566ed7055564f67900ac4ae064b83ee925a4affc0a1d7a71ea"
+
+[[files]]
+file = "kubejs/data/architects_palette/separated_leaves/twisted.json"
+hash = "ab03a904f0edda23b265616b21b1c427cd31ae4377313223b694111bdd7c13a9"
 
 [[files]]
 file = "kubejs/data/astralsorcery/kubejs/recipe_components.json"
@@ -1117,12 +1129,24 @@ file = "kubejs/data/faunaandorchestra/kubejs/recipe_schema/sewing.json"
 hash = "a4964d915ba05d3843650475c18797935c56b5430f5c34e6d488b58d8e593b42"
 
 [[files]]
+file = "kubejs/data/faunaandorchestra/separated_leaves/gingko_biloba.json"
+hash = "a3de1ecf205d033dbf16a2f8a37a5d9cc5241770190edda7cfc51edf2a6498db"
+
+[[files]]
 file = "kubejs/data/functionalstorage/kubejs/recipe_schema/copy_components.json"
 hash = "2b9f44ea2ca0bc8acf05f74b588f987bf02826d16aafd8457b63fd81e4d8163f"
 
 [[files]]
 file = "kubejs/data/functionalstorage/kubejs/recipe_schema/custom_compacting.json"
 hash = "cedbe337607ab0053a1539e424076e66ff3c4c1652b6fca16f8bae7e1cf49035"
+
+[[files]]
+file = "kubejs/data/galosphere/separated_leaves/opal.json"
+hash = "aadbee4658a7dd186c4aa9cfd3822baacaf8d6adaa23cb8ee280c23e0ddc5161"
+
+[[files]]
+file = "kubejs/data/ghosts/separated_leaves/haunted.json"
+hash = "f82fdd03b03a0fcb5cc131809f6608c4d5baab28777e8230273c04e0a0f503ea"
 
 [[files]]
 file = "kubejs/data/lilis_pottery/kubejs/recipe_schema/firing.json"
@@ -1357,6 +1381,14 @@ file = "kubejs/data/moresnifferflowers/kubejs/recipe_schema/cropressing.json"
 hash = "fee4dc9a758a7da7f37de66b25c9df9784a815806bdaf1863d6d11f25d2904eb"
 
 [[files]]
+file = "kubejs/data/moresnifferflowers/separated_leaves/corrupted.json"
+hash = "79c6f210319e5f4bd2ce3dfb2099ece48511bf08090d8e82e36cab1e6712b79c"
+
+[[files]]
+file = "kubejs/data/moresnifferflowers/separated_leaves/vivicus.json"
+hash = "bb96ab23bba926e7142c4a848de04eca82dc5c72cb0d63fcacb43f3190325b65"
+
+[[files]]
 file = "kubejs/data/neovitae/kubejs/recipe_components.json"
 hash = "1e6f920d20684216b3bf3538d95e410ed3e18112c6eb52e3f6d671afab8e047d"
 
@@ -1437,12 +1469,52 @@ file = "kubejs/data/neovitae/kubejs/recipe_schema/sentient_downgrade.json"
 hash = "542fbfca99fe736c8c04faab66c4a0d34326a3bc190110e54fd69f7a6677c1db"
 
 [[files]]
+file = "kubejs/data/netherdescent/separated_leaves/arisian.json"
+hash = "7671c7bfd94199255631eb645b548717d868580a27776c0f7606394b768e7cb5"
+
+[[files]]
 file = "kubejs/data/netherman/worldgen/structure_set/pipes.json"
 hash = "08236caf40e4d253c0413285882f1168074e49c9dfa0919c376531c450b7f5a4"
 
 [[files]]
 file = "kubejs/data/nomansland/kubejs/recipe_schema/cauldron_interaction.json"
 hash = "a62c8318c79fc297e8ff75946c22ad22a79d2d7b319603cbe69a4051c8af5601"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/autumnal_oak.json"
+hash = "424be47780c16bd3cbdc0365e2d3701f4e577a00fe609db88cbc44bc6ff6df42"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/frosted.json"
+hash = "6c12e6d847083e4f7c11e51c1ef4ed1c733295551ccd34968988762fbce4b92b"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/maple.json"
+hash = "366ee3a1b7b5ef34afd872bad79d7a136fa0f8d08bd2971141fbd3fcec2cdb99"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/oak.json"
+hash = "cdd096a92ce35f376f6978065b9ded84c4da7be1aefeae82ce9fe65f5431b13a"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/pale_cherry.json"
+hash = "e60415d897401875669a5484954203539184a7e46e75ca2d23f0b9d11361f074"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/pine.json"
+hash = "911290cfce503d35c8397b51e8f22ea3d775ec5674e7cee5f0654a9a5672a793"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/walnut.json"
+hash = "1a4c3feee50327ae496c8996cfbdda02050c92f3c6ee9169cd718a58a3805984"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/willow.json"
+hash = "8a86092e8af3d78f5d22b4edb575d94adc7599015e4b68d33e47663088d57de3"
+
+[[files]]
+file = "kubejs/data/nomansland/separated_leaves/yellow_birch.json"
+hash = "37acdf5ec7bbc591c7c1d069b244b25842c411047e21b1e06b4127e8a6141d86"
 
 [[files]]
 file = "kubejs/data/nomansland/worldgen/configured_feature/biome_trees/trees_cherry_grove.json"
@@ -2485,6 +2557,82 @@ file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
 hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
 
 [[files]]
+file = "kubejs/data/spectrum/separated_leaves/black.json"
+hash = "3396c80d8688e610b47c5178e3e5ba95ae4797e0cf5478f4873fbecb7b07d784"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/blue.json"
+hash = "fab53de80996598357549794077bb5bf202a99dd7c264840d0043efa63af9732"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/brown.json"
+hash = "f517272d412ed82a5bf32a4c7dc5e38654dfa1ad87297b1a40fdca147d292bf4"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/cyan.json"
+hash = "3a75e0b7d11f48ef36bf9d48b5a0fe6bad75c0a9e16b081824f8145908db2e83"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/gray.json"
+hash = "05108bfbfd61ff856023c16072bd139481639d8729cf3b5976b8cb4472c5dd17"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/green.json"
+hash = "34ac3cfc59cf92fb6c93041b58556b4af57c660678d24454d4a876418f4f9f3c"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/light_blue.json"
+hash = "bb7af8d52cec09485510304156059d95f606cc11eff4963a7bdb17d33e498432"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/light_gray.json"
+hash = "b86a28399d1b865892abb70a0d6ee9bbbca6491abe988011b59d21a8cc105e17"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/lime.json"
+hash = "a27420a9761aa838d617ac0cfefe153431420af11afdf0523d5b84db501369c3"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/magenta.json"
+hash = "d36a7760814f85f7b67737a6583128a8b2c91f8bdce7b067f5c1f7ce8334a2ab"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/nephrite_blossom.json"
+hash = "9338ef9a4a312d48baa4539854ae78cd30c58eb2f8810b9432dca890160576a3"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/orange.json"
+hash = "b25c03c2f59886e6ddc1f91234fbc2a0e64f105488a0a18c495f5d183d6494ae"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/pink.json"
+hash = "e12384c0ca0aa88be78cf62fcd92a95e98f9a999f1da3add81f0bb98767401f2"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/purple.json"
+hash = "d82f6c0eb9a77c68b5c8a2ff80e77096ee92b1b41f6079f26f416fe1b727d35b"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/red.json"
+hash = "b5e48b961b3d7fe0962ed983d548ae394b59d894e09fbd8278841bfdcdb3a777"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/spirit_sallow.json"
+hash = "85f7652cfa2523d2cde64f090f52c8e5c7b90c35ce895f19439980cd0b9a2d58"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/weeping_gala.json"
+hash = "de14ee18cedddc65dcce77d5230aee35f3fb461b07be1aa7ca68cf8bf0994c70"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/white.json"
+hash = "69595f5b2e184f6eea179bc302f793a2bc7239851ab6c20f9e6fbece97bbb054"
+
+[[files]]
+file = "kubejs/data/spectrum/separated_leaves/yellow.json"
+hash = "e9965af55ba09c95e025e9da288bd25faccdc61af6379bf8b151ccd020f7fb47"
+
+[[files]]
 file = "kubejs/data/spectrum/worldgen/structure_set/forsaken_cathedral.json"
 hash = "197880a1bdec407d5e91144544b9d19dd3f23d6051b02e72042c42796c1aa822"
 
@@ -2593,12 +2741,56 @@ file = "kubejs/data/thaumaturge/kubejs/recipe_schema/salis_mundus.json"
 hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
 
 [[files]]
+file = "kubejs/data/thaumaturge/separated_leaves/greatwood.json"
+hash = "b99aad1c798f6f2aad1d5f3f9bccecce2bd1b26529a3d52c1886be42964cf05e"
+
+[[files]]
+file = "kubejs/data/thaumaturge/separated_leaves/silverwood.json"
+hash = "d89c45c4d8865a7b5ee1663a5f07c61ac60d188463cecc2e4bfb6c099fc1a781"
+
+[[files]]
 file = "kubejs/data/thaumaturge/worldgen/configured_feature/magic_forest_flora.json"
 hash = "a2cbc8761d8ac0105fb2b1c00256198cfbc350a2d6f0155af0e55b26c5fe7dd4"
 
 [[files]]
 file = "kubejs/data/tropicraft/neoforge/biome_modifier/overworld_palm_trees.json"
 hash = "fa567b310e327f694a04f19003da5ef5f40defae8491d110de996537eaadffbb"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/black_mangrove.json"
+hash = "2bd79fd437f38d6fad3ecec5eddc3a1fa1324fafa8191af576eaa85ce415e810"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/citrus.json"
+hash = "64f1630e807f4aaf8aabedd35939710e03b01fd143883ba05d768b09b9b834a3"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/jocote.json"
+hash = "e038dde11e33ef3b45619c4fe50e3662054739b5a4eebaa2d95a7a5fb6fe3e52"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/light_mangrove.json"
+hash = "17a6bed44a2da7e580d9f5dc765c9f5fe649c82aab8e8f5d3612732ef3177e88"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/mahogany.json"
+hash = "b40a3a7c6bfd98d468fd60715b75051fe2622e881a7f6b014deb89849ed94bee"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/palm.json"
+hash = "4b2128c5dc7caf4a3af46c7b249886e75ee88fc3b9c6eafeb1530e49d178d68f"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/papaya.json"
+hash = "fff2e10e0e969a7fa9ee75572dcef78dff220397e89658bcf56c570221f68855"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/plantain.json"
+hash = "3ccf5fe25d962824a40ad91599cf74dbb5a940842add910f8933de95b55f947d"
+
+[[files]]
+file = "kubejs/data/tropicraft/separated_leaves/red_mangrove.json"
+hash = "cc148e6a33dcf7a6ebace17c4b2781e43330296c67473841435af00cd9356969"
 
 [[files]]
 file = "kubejs/data/tropicraft/worldgen/placed_feature/azurite.json"
@@ -2625,6 +2817,14 @@ file = "kubejs/data/tropicraft/worldgen/placed_feature/zircon.json"
 hash = "5dea3816fc5e6a4a36aaf5c340af80124868148cc8b5242404d68c1ef98e01b5"
 
 [[files]]
+file = "kubejs/data/vanillabackport/separated_leaves/pale_oak.json"
+hash = "efc77616321a490bde926a76b2a25695fb8491104f41a22faff54221f80c8ccc"
+
+[[files]]
+file = "kubejs/data/vanillabackport/separated_leaves/poplar.json"
+hash = "287c010e57c267c9af9160e31ee2ac0b265fbf359d6c7949fcd11f9f3a1d4901"
+
+[[files]]
 file = "kubejs/data/vinery/kubejs/recipe_components.json"
 hash = "3412fd5f2c30ede578b3f6bdcfa0e63d3eec309815a4ea0a6da5e47f233b3baf"
 
@@ -2639,6 +2839,14 @@ hash = "31e6a4ea231702f5187fbae231ba9f2d810c8f8f9244219697da4fbba29a41e9"
 [[files]]
 file = "kubejs/data/vinery/kubejs/recipe_schema/wine_fermentation.json"
 hash = "32c7a080b4944c702b1c0d2f7a1d822fd69bca299a8d7df34275cfeff1d0339c"
+
+[[files]]
+file = "kubejs/data/vinery/separated_leaves/apple_tree.json"
+hash = "8574e01bcb9dd2233d3b2d66f89cc4f7e6c14d5992cbb2922940036094bc0d60"
+
+[[files]]
+file = "kubejs/data/vinery/separated_leaves/dark_cherry.json"
+hash = "564705866f5c0ceadf7b398ab92885db65a389ce6e261e0b6bf0c9fe8997c464"
 
 [[files]]
 file = "kubejs/data/weaversparadise/kubejs/recipe_components.json"
@@ -2669,12 +2877,44 @@ file = "kubejs/data/weaversparadise/kubejs/recipe_schema/spinning_jenny.json"
 hash = "8128816980592df49e7f8eb407251c2747436333703248d30c7b2cf7c1486985"
 
 [[files]]
+file = "kubejs/data/wwoo/separated_leaves/aspen.json"
+hash = "64d5046769a05ce608a098585c791c311b65a48d8b77fdda4fb97ea23eeec8f7"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/bamboo_palm.json"
+hash = "65620a90f95679a6ee461e6dbfa46294786ab8d7bac8c9c5a4dec729d95e5ed1"
+
+[[files]]
 file = "kubejs/data/wwoo/separated_leaves/banyan.json"
 hash = "216107814cca0609167ff9311a15388dde2c851d46836f9cbdbedbfa0b0ed50c"
 
 [[files]]
+file = "kubejs/data/wwoo/separated_leaves/jungle_mangrove.json"
+hash = "d10db15711b5abc03a5819614cb73a958e455d09a9af6124fcaa508e761cb08d"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/mangrove_oak.json"
+hash = "e1cf0d90bc3327b11d29bbec451a68c8e3965e4f48ee06fa08d65c278571c04e"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/olive.json"
+hash = "b8922685cf350291cb395bd7717aa7acbdb93b55e3f878988af5ef23027c2183"
+
+[[files]]
 file = "kubejs/data/wwoo/separated_leaves/palm.json"
 hash = "11c508fed8083f7b8bb246fa98da02819d6ec9d4444a3e122fac5c762ec2d38d"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/ponderosa_pine.json"
+hash = "47e21770abdc8a598ba8354f3e19430318868c4464b6cbd3f994c3c231d9e119"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/savanna_oak.json"
+hash = "98f9eb7f8e048d6db194d3db849fbac4e66da82c9c32866e36191b05e33e8d1e"
+
+[[files]]
+file = "kubejs/data/wwoo/separated_leaves/scrub.json"
+hash = "90d1729d296e5561a46fcaaa9b059fc050314fbc7944d038631b0050a3fed209"
 
 [[files]]
 file = "kubejs/data/wythers/worldgen/configured_feature/vegetation/tree/ancient_dark_oak.json"

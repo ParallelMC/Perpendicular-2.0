@@ -1,0 +1,9 @@
+{
+  "leaves": ["moresnifferflowers:vivicus_leaves"],
+  "logs": [
+    "moresnifferflowers:vivicus_log",
+    "moresnifferflowers:vivicus_wood",
+    "moresnifferflowers:stripped_vivicus_log",
+    "moresnifferflowers:stripped_vivicus_wood"
+  ]
+}

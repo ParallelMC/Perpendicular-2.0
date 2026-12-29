@@ -1,0 +1,8 @@
+{
+  "leaves": [
+    "minecraft:orange_poplar_leaves",
+    "minecraft:red_poplar_leaves",
+    "minecraft:yellow_poplar_leaves"
+  ],
+  "logs": ["#minecraft:poplar_logs"]
+}

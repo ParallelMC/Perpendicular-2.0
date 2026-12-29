@@ -1,0 +1,8 @@
+{
+  "leaves": ["ghosts:haunted_leaves"],
+  "logs": [
+    "ghosts:haunted_log",
+    "ghosts:haunted_eye_log",
+    "ghosts:stripped_haunted_log"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "leaves": ["moresnifferflowers:corrupted_leaves", "moresnifferflowers:corrupted_leaves_bush"],
+  "logs": [
+    "moresnifferflowers:corrupted_log",
+    "moresnifferflowers:corrupted_wood",
+    "moresnifferflowers:stripped_corrupted_log",
+    "moresnifferflowers:stripped_corrupted_wood"
+  ]
+}

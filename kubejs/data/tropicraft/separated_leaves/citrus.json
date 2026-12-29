@@ -1,0 +1,10 @@
+{
+  "leaves": [
+    "tropicraft:fruit_leaves",
+    "tropicraft:grapefruit_leaves",
+    "tropicraft:lemon_leaves",
+    "tropicraft:lime_leaves",
+    "tropicraft:orange_leaves"
+  ],
+  "logs": ["#minecraft:oak_logs"]
+}

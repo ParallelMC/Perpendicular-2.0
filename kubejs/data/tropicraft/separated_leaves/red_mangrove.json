@@ -1,0 +1,9 @@
+{
+  "leaves": ["tropicraft:red_mangrove_leaves"],
+  "logs": [
+    "tropicraft:red_mangrove_log",
+    "tropicraft:red_mangrove_wood",
+    "tropicraft:stripped_mangrove_log",
+    "tropicraft:stripped_mangrove_wood"
+  ]
+}
