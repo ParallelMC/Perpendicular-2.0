@@ -245,8 +245,16 @@ file = "config/item_descriptions.toml"
 hash = "4cef421c0870153db34fd1c6c2c12f049e08a8ead1a0e91467c5c9560b5747b5"
 
 [[files]]
+file = "config/jaopca/main.toml"
+hash = "6e6c634c2bedfd78d579c4c0b1821b32139133346dce0d791b3e6994c3e0fca0"
+
+[[files]]
 file = "config/jaopca/modules/create_compat.toml"
 hash = "130f1d6cab1b6f08d620d1d63314c3645ea35a5902581ea3a530760f879c8ffb"
+
+[[files]]
+file = "config/jaopca/modules/storage_blocks.toml"
+hash = "ace54d0bc514c9375b82c462d4a16cca6acb3783298aa8baaee30113a1917459"
 
 [[files]]
 file = "config/lmft.json"
@@ -527,6 +535,10 @@ hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
 [[files]]
 file = "kubejs/assets/curios/lang/en_us.json"
 hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
+
+[[files]]
+file = "kubejs/assets/jaopca/lang/en_us.json"
+hash = "de105e19dca73159bb2b7815125a7fb523189a8e06e37b77e2de4a169f23628a"
 
 [[files]]
 file = "kubejs/assets/moresnifferflowers/lang/en_us.json"

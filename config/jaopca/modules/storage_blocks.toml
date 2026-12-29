@@ -1,0 +1,4 @@
+[general]
+    # These materials have no matching ingot item in Perpendicular.
+    # Keep their other JAOPCA forms and integrations available.
+    materialBlacklist = ["cobalt", "osmium"]

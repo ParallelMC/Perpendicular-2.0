@@ -1,0 +1,7 @@
+[materialOverrides]
+    # Keep the default gem overrides and classify Oritech uranium as a gem.
+    gem = ["diamond", "emerald", "lapis", "prismarine", "quartz", "uranium"]
+
+[itemTags]
+    # JAOPCA discovers materials before KubeJS applies the item tag additions.
+    customDefined = ["c:gems/uranium"]
