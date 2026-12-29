@@ -2593,6 +2593,10 @@ file = "kubejs/data/thaumaturge/kubejs/recipe_schema/salis_mundus.json"
 hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
 
 [[files]]
+file = "kubejs/data/thaumaturge/worldgen/configured_feature/magic_forest_flora.json"
+hash = "a2cbc8761d8ac0105fb2b1c00256198cfbc350a2d6f0155af0e55b26c5fe7dd4"
+
+[[files]]
 file = "kubejs/data/tropicraft/neoforge/biome_modifier/overworld_palm_trees.json"
 hash = "fa567b310e327f694a04f19003da5ef5f40defae8491d110de996537eaadffbb"
 
