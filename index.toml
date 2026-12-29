@@ -254,7 +254,7 @@ hash = "130f1d6cab1b6f08d620d1d63314c3645ea35a5902581ea3a530760f879c8ffb"
 
 [[files]]
 file = "config/jaopca/modules/storage_blocks.toml"
-hash = "ace54d0bc514c9375b82c462d4a16cca6acb3783298aa8baaee30113a1917459"
+hash = "a199f053742eb8871529fbbb7eaab27001a76db7bb840403fd51808ed220263a"
 
 [[files]]
 file = "config/lmft.json"
@@ -2269,6 +2269,14 @@ file = "kubejs/data/productivebees/productivebees/fluxnetworks/flux.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
+file = "kubejs/data/productivebees/productivebees/gems/citrine.json"
+hash = "290cc6b78cad843abe5862bd6aa3b8915c912e121e2900b213eed947c809c07a"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/gems/pearl.json"
+hash = "290cc6b78cad843abe5862bd6aa3b8915c912e121e2900b213eed947c809c07a"
+
+[[files]]
 file = "kubejs/data/productivebees/productivebees/gems/rose_quartz.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
@@ -2287,6 +2295,10 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 [[files]]
 file = "kubejs/data/productivebees/productivebees/modern_industrialization/manganese.json"
 hash = "38012b238720d5eea653b95512088c3433f8a38b7674a3ec3793bd8f7e67bacc"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/neovitae/hellfire.json"
+hash = "ceb29b8611b965dbc63f32bbe3f3c6c1b68663876409aac6fa449b669afa6f8e"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/oritech/adamant.json"
@@ -2986,7 +2998,7 @@ hash = "9e778e8c3574d7379f1558c988c6013b73f13a44d599833c4d73584bae25f99e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/productivebees.js"
-hash = "52871142f460b417b81a2959a966142e9c91d507c1b470af5846f929c102e749"
+hash = "896e7d0d96e892718e376a9739644107b47fc6c3d9c1f46495ca417fac2ce8bf"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/stonecutting.js"

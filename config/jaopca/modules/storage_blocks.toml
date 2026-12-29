@@ -1,4 +1,4 @@
 [general]
-    # These materials have no matching ingot item in Perpendicular.
-    # Keep their other JAOPCA forms and integrations available.
-    materialBlacklist = ["cobalt", "osmium"]
+    # Cobalt and osmium have no matching ingot; retain native citrine blocks.
+    # Keep other material forms and integrations available.
+    materialBlacklist = ["cobalt", "osmium", "citrine"]

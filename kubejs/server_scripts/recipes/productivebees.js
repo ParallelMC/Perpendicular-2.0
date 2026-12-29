@@ -23,7 +23,20 @@ ServerEvents.recipes(event => {
         'productivebees:centrifuge/raw_materials/honeycomb_osmium',
         'productivebees:centrifuge/tconstruct/honeycomb_cobalt',
         'productivebees:item_conversion/reactors/ludicrite_bee',
-        'productivebees:tconstruct/honeycomb/cobalt'
+        'productivebees:tconstruct/honeycomb/cobalt',
+
+        // Removed gem bees.
+        'productivebees:bee_conversion/gems/pearl_bee',
+        'productivebees:bee_produce/gems/pearl_bee',
+        'productivebees:centrifuge/gems/honeycomb_pearl',
+        'productivebees:bee_conversion/gems/citrine_bee',
+        'productivebees:bee_produce/gems/citrine_bee',
+        'productivebees:centrifuge/gems/honeycomb_citrine',
+
+        // Replace the broken/missing production recipes below.
+        'productivebees:bee_produce/butcher_bee',
+        'productivebees:centrifuge/honeycomb_butcher',
+        'productivebees:centrifuge/fluids/honeycomb_butcher'
     ]
 
     disabledBeeRecipes.forEach(id => event.remove({ id: id }))
@@ -139,4 +152,92 @@ ServerEvents.recipes(event => {
     }
     addOreBees('tropicraft', tropicalOreBees)
     addOreBees('aether', aetherOreBees)
+
+    // Animal-pollinating bees.
+    function addAnimalBeeProduction(bee, outputs, fluid, amount) {
+        const beeType = `productivebees:${bee}`
+        const comb = {
+            type: 'productivebees:component',
+            components: { 'productivebees:bee_type': beeType },
+            items: 'productivebees:configurable_honeycomb'
+        }
+        event.custom({
+            type: 'productivebees:advanced_beehive',
+            ingredient: beeType,
+            results: [
+                { item: comb },
+                { item: { tag: 'c:pollens' }, chance: 0.05 }
+            ]
+        }).id(`perpendicular:bees/production/${bee}`)
+        event.custom({
+            type: 'productivebees:centrifuge',
+            ingredient: comb,
+            outputs: outputs,
+            fluid: { fluid: fluid, amount: amount }
+        }).id(`perpendicular:bees/centrifuge/${bee}`)
+    }
+
+    // Preserve the original butcher meat chances
+    // Its old 0 mB fluid amount is invalid for the centrifuge recipe serializer
+    addAnimalBeeProduction('butcher', [
+        { item: { item: 'minecraft:beef' }, chance: 0.2 },
+        { item: { item: 'minecraft:porkchop' }, chance: 0.2 },
+        { item: { item: 'minecraft:chicken' }, chance: 0.2 },
+        { item: { item: 'minecraft:mutton' }, chance: 0.2 }
+    ], 'create:honey', 100)
+
+    if (Platform.isLoaded('neovitae')) {
+        addAnimalBeeProduction('hematophagous', [
+            { item: { item: 'productivebees:wax' } }
+        ], 'neovitae:essentia_vitae_source', 100)
+
+        // Keep Neo Vitae's bee acquisition path and costs:
+        // Nomad -> Hematophagous -> Regenerative -> Hellfire
+        const beeEgg = bee => ({
+            id: 'productivebees:spawn_egg_configurable_bee',
+            count: 1,
+            components: {
+                'minecraft:entity_data': {
+                    id: 'productivebees:configurable_bee',
+                    type: `productivebees:${bee}`
+                }
+            }
+        })
+        const beeEggIngredient = bee => ({
+            type: 'productivebees:component',
+            items: 'productivebees:spawn_egg_configurable_bee',
+            components: beeEgg(bee).components
+        })
+
+        const neovitaeBeeRecipes = [
+            ['hematophagous', { item: 'productivebees:spawn_egg_nomad_bee' }, 1, 5000],
+            ['regenerative', beeEggIngredient('hematophagous'), 3, 10000]
+        ]
+        neovitaeBeeRecipes.forEach(([bee, input, tier, blood]) => {
+            event.remove({ id: `productivebees:neovitae/${bee}_bee` })
+            event.custom({
+                type: 'neovitae:ara_vitae_recipe',
+                input: input,
+                output: beeEgg(bee),
+                minTier: tier,
+                bloodNeeded: blood,
+                craftSpeed: 30,
+                drainSpeed: 50
+            }).id(`productivebees:neovitae/${bee}_bee`)
+        })
+
+        event.remove({ id: 'productivebees:neovitae/hellfire_forge/hellfire_bee' })
+        event.custom({
+            type: 'neovitae:hellfire_forge',
+            inputs: [
+                beeEggIngredient('regenerative'),
+                { item: 'neovitae:hellforged_parts' },
+                { item: 'neovitae:hellforged_parts' },
+                { item: 'neovitae:hellforged_parts' }
+            ],
+            output: beeEgg('hellfire'),
+            drain: 100.0,
+            minDrain: 1200.0
+        }).id('productivebees:neovitae/hellfire_forge/hellfire_bee')
+    }
 })
