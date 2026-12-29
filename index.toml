@@ -346,7 +346,7 @@ hash = "289067294106be03a87f7583bf59540785e4f23f66c64de6fcac3fa8d4a13ef5"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "a84deb2d3dac960fa2fc6975dad234add239a16a92a7c0da96ba83e96873b5b0"
+hash = "c5a00fae74ee251910a5e68ee40f5e2583aeb090adc96987d3cf84857a0ece8f"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -531,14 +531,6 @@ hash = "3da849027b05a6d6619da9a84705a23b5792a3d52f74fca6997c0d615e27e59b"
 [[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
-
-[[files]]
-file = "kubejs/assets/accessories/lang/en_us.json"
-hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
-
-[[files]]
-file = "kubejs/assets/curios/lang/en_us.json"
-hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
 
 [[files]]
 file = "kubejs/assets/jaopca/lang/en_us.json"
@@ -5253,6 +5245,22 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Perpendicular Language Overrides/assets/accessories/lang/en_us.json"
+hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
+
+[[files]]
+file = "resourcepacks/Perpendicular Language Overrides/assets/curios/lang/en_us.json"
+hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
+
+[[files]]
+file = "resourcepacks/Perpendicular Language Overrides/assets/productivebees/lang/en_us.json"
+hash = "4b7471586e5449f59095ef224535f7ee67ee8cebf44362ae5d93fe372c1d38f4"
+
+[[files]]
+file = "resourcepacks/Perpendicular Language Overrides/pack.mcmeta"
+hash = "c7c12a7af6e292e4562e63559adc2b6bfebcb46569e2d06005c2ef1e8091acff"
 
 [[files]]
 file = "resourcepacks/aether-regenerated.pw.toml"

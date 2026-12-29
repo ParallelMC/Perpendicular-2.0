@@ -22,5 +22,12 @@
     ],
     "$$required_packs": {
         "required": true
+    },
+    "pack_overrides": {
+        "file/Perpendicular Language Overrides": {
+            "required": true,
+            "default_position": "top",
+            "fixed_position": true
+        }
     }
 }
