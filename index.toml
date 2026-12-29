@@ -5174,11 +5174,6 @@ hash = "3781bb6b82466dc09914bd1ba16f7e98741cddd404d4820d6375b9e7e744fc49"
 metafile = true
 
 [[files]]
-file = "mods/what-are-they-up-to.pw.toml"
-hash = "61387d427f7c5bfd71df275f731384b70ae12f6b1e520ee9e232ae8c175d42bd"
-metafile = true
-
-[[files]]
 file = "mods/wi-zoom.pw.toml"
 hash = "fe096cd780a90b80c183067e6f4e9be648983d358a4c30bb356257e020aa8509"
 metafile = true
