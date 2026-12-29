@@ -2801,6 +2801,10 @@ file = "kubejs/server_scripts/tags/item_tags.js"
 hash = "761362efb69eda500c48688cc3a024fa73ce6af98c4a99927508f04e99386d9d"
 
 [[files]]
+file = "kubejs/server_scripts/tags/sable_physics.js"
+hash = "73ac76268081b282970c2ea92bfae2c80d6dcf538a63167ea1803f16994c6de9"
+
+[[files]]
 file = "kubejs/server_scripts/tags/tooltip_assignments.js"
 hash = "6bda6ef086375743c30403f73df7f4fad70f1922515df527cbc6b3265d21be7d"
 
