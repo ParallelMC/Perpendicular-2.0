@@ -36,8 +36,7 @@ ServerEvents.tags('item', event => {
     event.add('perpendicular:trident_tips', [
         'upgrade_aquatic:thrasher_tooth',
         'friendsandfoes:barnacle_tooth',
-        'create_aquatic_ambitions:spiky_shell',
-        'block_factorys_bosses:kraken_tooth'
+        'create_aquatic_ambitions:spiky_shell'
     ]);
 
     // Teeth
@@ -118,6 +117,7 @@ ServerEvents.tags('item', event => {
 
     // Gems
     const gems = [
+        ['oritech:uranium_gem', 'uranium'],
         //['spectrum:citrine_shard', 'citrine'],
         //['spectrum:topaz_shard', 'topaz'],
         //['spectrum:onyx_shard', 'onyx'],

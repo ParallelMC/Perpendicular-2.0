@@ -151,11 +151,6 @@ ServerEvents.recipes(event => {
     // Since Naturalist snails are gone, rework shellstone to use seashells
     event.replaceInput({ id: 'naturalist:shellstone' }, 'naturalist:snail_shell', '#perpendicular:seashells');
 
-    // Use Supplementaries cannonballs for Bosses Rise version
-    event.remove({id: 'block_factorys_bosses:cannonball'})
-    event.shapeless('block_factorys_bosses:cannonball', 'supplementaries:cannonball').id('perpendicular:crafting/cannonball_conversion');
-
-
     // -----------------
     // Make items more useful
     // -----------------
@@ -173,6 +168,6 @@ ServerEvents.recipes(event => {
     event.shapeless('simulated:optical_sensor', ['create:brass_casing', 'rubinated_nether:ruby_laser']).id('perpendicular:crafting/optical_sensor');
 
     // Shell horn recipe for Captain Cornelia re-summoning
-    event.shapeless('aquamirae:shell_horn', ['create_aquatic_ambitions:spiky_shell', 'takesapillage:ravager_horn', 'block_factorys_bosses:kraken_tooth']).id('perpendicular:crafting/shell_horn');
+    event.shapeless('aquamirae:shell_horn', ['create_aquatic_ambitions:spiky_shell', 'takesapillage:ravager_horn', 'upgrade_aquatic:thrasher_tooth']).id('perpendicular:crafting/shell_horn');
 
 });

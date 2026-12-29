@@ -81,7 +81,6 @@ ServerEvents.tags("worldgen/biome", (event) => {
     event.add('perpendicular:tropics/mangrove_structures', ['minecraft:mangrove_swamp', mangroves])
 
     // Surface structures
-    moveToTropics('block_factorys_bosses:kraken_ship', oceans)
     event.add('supplementaries:has_galleons', oceans)
     event.add('grim_kingdoms:ship2', oceans)
     event.add('minecraft:has_structure/shipwreck', oceans)

@@ -2470,7 +2470,7 @@ hash = "c31ab508474ba68a39dee716fb136ea201af2f92a44884af177c2f33efdd0878"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/cross_mod.js"
-hash = "964831000fa5e758e48beba325cb069037f10f4f3c18bdea06a4ede18cfbe20a"
+hash = "f8207b639d6feb4da43a24d9bb4263511d9ab879eb0f64b5060e7c96ad06b029"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
@@ -2526,7 +2526,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "24abd644e41ac3b443926d1027c9032a5036b4f4f02fc067abf3a38c43781e61"
+hash = "8fa32efb30acf52436b8f3d95e3562bb62b0a4a642278b89c173749f5fe88014"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
@@ -2546,7 +2546,7 @@ hash = "8a830efda7e4e87f8581fee4be362715c060c21e5a08cc92f2b8854e1d422ef6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "44f8cec7357d121a8080b95e2c40738caf536d6561e41ec378739d2ea2f3b2b1"
+hash = "761362efb69eda500c48688cc3a024fa73ce6af98c4a99927508f04e99386d9d"
 
 [[files]]
 file = "kubejs/server_scripts/tags/tooltip_assignments.js"
@@ -2858,11 +2858,6 @@ metafile = true
 [[files]]
 file = "mods/bosses-of-mass-destruction-forge.pw.toml"
 hash = "fdcf6239ecfbc329a2c6aa9139450577cc99d38fa8ac527d646cf80f3366d76d"
-metafile = true
-
-[[files]]
-file = "mods/bossesrise.pw.toml"
-hash = "41679608577cd9aadf512999bdeb4690bce62393bdab682ec9c5cc306650c947"
 metafile = true
 
 [[files]]
