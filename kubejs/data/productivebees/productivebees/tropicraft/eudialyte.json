@@ -1,0 +1,10 @@
+{
+  "primaryColor": "#A55D70",
+  "secondaryColor": "#663443",
+  "tertiaryColor": "#B69EA4",
+  "particleColor": "#AC6175",
+  "flowerBlock": "tropicraft:eudialyte_block",
+  "size": 0.6,
+  "renderer": "default_crystal",
+  "conditions": [{ "type": "neoforge:mod_loaded", "modid": "tropicraft" }]
+}

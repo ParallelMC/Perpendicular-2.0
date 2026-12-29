@@ -51,6 +51,8 @@ const itemsToRemove = [
     'astralsorcery:celestial_gateway',
     'dimdoors:rift_signature',
     'dimdoors:stabilized_rift_signature',
+    'dimdoors:fuzzy_fireball',
+
     /* Turns out removing the teleposer recipe breaks the guidebook.
     'neovitae:teleposer',
     'neovitae:teleposer_focus',
@@ -64,7 +66,11 @@ const itemsToRemove = [
     'sophisticatedbackpacks:inception_upgrade',
 
     // Universal animal feed
-    'essentials:animal_feed'
+    'essentials:animal_feed',
+
+    // Top-tier Productive Bees upgrades
+    'productivelib:upgrade_productivity_4',
+    'productivelib:upgrade_block'
 ]
 
 ServerEvents.recipes((event) => {

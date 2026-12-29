@@ -1,0 +1,10 @@
+{
+  "primaryColor": "#DBD443",
+  "secondaryColor": "#6B5811",
+  "tertiaryColor": "#FAF9B4",
+  "particleColor": "#F4F260",
+  "flowerBlock": "aether:ambrosium_block",
+  "size": 0.6,
+  "renderer": "default_crystal",
+  "conditions": [{ "type": "neoforge:mod_loaded", "modid": "aether" }]
+}
