@@ -21,6 +21,7 @@ LootJS.lootTables(event => {
     chests.replaceItem('etcetera:cotton_seeds', 'weaversparadise:cotton_seeds')
     chests.replaceItem('farmersdelight:rope', 'supplementaries:rope')
     chests.replaceItem('caverns_and_chasms:depth_gauge', 'spelunkery:depth_gauge')
+    chests.replaceItem('caverns_and_chasms:silver_ingot', 'oreganized:silver_ingot')
 })
 
 

@@ -2694,7 +2694,7 @@ hash = "6f757629bb9336a1f6ca96bdef40cc2042aa8ce67b937710438ced09a7e0d931"
 
 [[files]]
 file = "kubejs/server_scripts/loot/chest_loot.js"
-hash = "e42842049aea80094dbcaa24eb7465cfe2a7e154e4dc6e3b3e4042c707a5c50d"
+hash = "e74fe6523a16751109dd2b6c5cc8c23e3e890c4550bd095833d397003f2c2217"
 
 [[files]]
 file = "kubejs/server_scripts/loot/mob_loot.js"
