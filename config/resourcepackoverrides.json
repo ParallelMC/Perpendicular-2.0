@@ -1,7 +1,6 @@
 {
     "schema_version": 2,
     "default_packs": [
-        "file/DetailedAnimationsReworkedXJustExpressions - V1.15.zip",
 		"file/PS Shielded - Xaero Frame 1.0.0.zip",		
 		"file/Vibrating Wither Fix.zip",		
         "file/Splendous Sniffers.zip",
@@ -13,7 +12,6 @@
         "force_compatible": true
     },
     "required_packs": [
-		"file/DetailedAnimationsReworkedXJustExpressions - V1.15.zip",
 		"file/Vibrating Wither Fix.zip",		
         "file/Splendous Sniffers.zip",
         "file/lanostry_foxes.zip",		

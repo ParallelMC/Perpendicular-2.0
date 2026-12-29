@@ -346,7 +346,7 @@ hash = "289067294106be03a87f7583bf59540785e4f23f66c64de6fcac3fa8d4a13ef5"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "c5a00fae74ee251910a5e68ee40f5e2583aeb090adc96987d3cf84857a0ece8f"
+hash = "2db17f8f9ad044a45f8a9ffe92652390f9b5a278b3619bccf8ecfee0aac25a43"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -5277,11 +5277,6 @@ hash = "c7c12a7af6e292e4562e63559adc2b6bfebcb46569e2d06005c2ef1e8091acff"
 [[files]]
 file = "resourcepacks/aether-regenerated.pw.toml"
 hash = "103bc4580db76d7e1eb9ee38ebe80d28f6ed3b914f11eb2e338b8ca5a48200f0"
-metafile = true
-
-[[files]]
-file = "resourcepacks/detailed-animations.pw.toml"
-hash = "d78bf1e1053681fcd5acbfd61e756adc2fbea150db2356783a8a2c99b5c4dd90"
 metafile = true
 
 [[files]]
