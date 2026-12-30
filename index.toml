@@ -3409,6 +3409,11 @@ hash = "9b8211d6db388c8f289d7134f584ed817b24a3ab202857e0f631a5c168972095"
 metafile = true
 
 [[files]]
+file = "mods/cc-tweaked-CURSEFORGE-OLD.pw.toml"
+hash = "5357e8ec0d8ca4b89c6447bfdd165c3f787073399314b375a03e5843e46859d2"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
