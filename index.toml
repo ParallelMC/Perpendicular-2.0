@@ -3086,7 +3086,7 @@ hash = "1b34db142b561ea2f39708045eb06c361d7d0909499cd8d7d151c664d4fea374"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
-hash = "97bd06e7ae4ffb62ef593e84ac2e5dbee0210c479f01d0573a28713a667f1e08"
+hash = "9da6a121b68f7fa23c38ad9443cf774523af06b16623cb0269385175ed9b1c53"
 
 [[files]]
 file = "kubejs/server_scripts/tags/curios.js"
