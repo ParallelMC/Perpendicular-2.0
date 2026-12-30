@@ -3110,6 +3110,10 @@ file = "kubejs/server_scripts/tags/sable_physics.js"
 hash = "73ac76268081b282970c2ea92bfae2c80d6dcf538a63167ea1803f16994c6de9"
 
 [[files]]
+file = "kubejs/server_scripts/tags/tag_fixes.js"
+hash = "ce978f5cc305223f1705983c9e29a15cb930c7fd75e0074de9e447c78fe68fd1"
+
+[[files]]
 file = "kubejs/server_scripts/tags/thermal_compat.js"
 hash = "314ba32c128268e05722d5e0dd7d5a6b71b1fe55fb6eeb23730126222e891565"
 
