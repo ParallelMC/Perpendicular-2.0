@@ -58,6 +58,20 @@ ServerEvents.tags('block', event => {
     // General mod compat
     // -----------------
 
+    // Beacon bases
+    event.add('minecraft:beacon_base_blocks', [
+        'oritech:nickel_block',
+        'oritech:platinum_block',
+        'etcetera:bismuth_block',
+        'netherdescent:pendorite_block',
+        'jaopca:storage_blocks.starmetal',
+        'rubinated_nether:ruby_block',
+        'caverns_and_chasms:spinel_block',
+        'tropicraft:azurite_block',
+        'tropicraft:eudialyte_block',
+        'tropicraft:zircon_block'
+    ].filter(id => Item.exists(id)))
+
     // AE2 growth accelerator compat
     event.add('ae2:growth_acceleratable', 'opalescence:budding_opal');
 
