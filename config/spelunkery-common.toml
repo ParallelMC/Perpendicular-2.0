@@ -8,7 +8,7 @@
 	# Range: 0 ~ 128
 	parachute_opening_delay = 10
 	enable_mores = true
-	enable_rough_gems = false
+	enable_rough_gems = true
 	enable_raw_nuggets = true
 
 [utilities]
