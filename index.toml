@@ -3082,7 +3082,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "8639c478d1bde524dcf66c307bb08a8ccb6e58156a69be685a53c2af9b9b9b54"
+hash = "1b34db142b561ea2f39708045eb06c361d7d0909499cd8d7d151c664d4fea374"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
