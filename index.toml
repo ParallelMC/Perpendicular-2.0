@@ -3444,6 +3444,11 @@ hash = "af7a7bc7b98551838c08343baa1883334f9c46a45af6fe8d113053edbf21b8cc"
 metafile = true
 
 [[files]]
+file = "mods/cleardespawn-neoforge.pw.toml"
+hash = "64fb336b2e083bd71c3b0a8f146597957e7faa99c51a0f8dff968d307d7fb820"
+metafile = true
+
+[[files]]
 file = "mods/clickable-advancements.pw.toml"
 hash = "97817764329c4fde747de7c41d29bfaef08e5926bf72efb43eb54fe0e1c30b3d"
 metafile = true
@@ -4201,11 +4206,6 @@ metafile = true
 [[files]]
 file = "mods/item-descriptions.pw.toml"
 hash = "762350fb46111e573903b9cf32204bc04b30d0ea2dab6b6aa2d2f778ab76c722"
-metafile = true
-
-[[files]]
-file = "mods/item-flicker.pw.toml"
-hash = "4978adc94c363be7d2475ec0b9988d5879150090a1995f0213bc637ad6cccea1"
 metafile = true
 
 [[files]]

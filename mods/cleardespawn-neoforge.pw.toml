@@ -1,0 +1,12 @@
+name = "ClearDespawn (NeoForge)"
+side = "client"
+filename = "cleardespawn-neoforge-1.0.0+mc1.21.1.jar"
+
+[update.curseforge]
+file-id = 9260806
+project-id = 1754915
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "195a152b74f77ff862ee44ee90a52258115736a6"
