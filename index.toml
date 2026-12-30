@@ -4810,7 +4810,7 @@ metafile = true
 
 [[files]]
 file = "mods/room-for-two.pw.toml"
-hash = "3cd500c4cc7f8891d71984c926c6fe1ec7a5a078e6cdeb411229a0d5d54b540b"
+hash = "c43736a7c852c407cea0f1f7aa62e68abda88d6f644f354cde874c4d04dda8b7"
 metafile = true
 
 [[files]]
