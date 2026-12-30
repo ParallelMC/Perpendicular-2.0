@@ -1,9 +1,3 @@
 {
-    "entity.productivebees.tungsten_bee": "Wolfram Bee",
-    "entity.productivebees.azurite_bee": "Azurite Bee",
-    "entity.productivebees.eudialyte_bee": "Eudialyte Bee",
-    "entity.productivebees.shaka_bee": "Shaka Bee",
-    "entity.productivebees.ambrosium_bee": "Ambrosium Bee",
-    "entity.productivebees.zanite_bee": "Zanite Bee",
-    "entity.productivebees.gravitite_bee": "Gravitite Bee"
+    "entity.productivebees.tungsten_bee": "Wolfram Bee"
 }

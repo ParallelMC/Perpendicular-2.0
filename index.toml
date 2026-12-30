@@ -574,7 +574,7 @@ hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
 
 [[files]]
 file = "kubejs/assets/productivebees/lang/en_us.json"
-hash = "585d2d53b961eecf37f4e95e09d4adc5faea41738b7f8db7001289901e90ed86"
+hash = "fdec607a305f4bde8d9823aa3c7ececc15836c614bcab7dfb48dc15317665040"
 
 [[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
@@ -2241,6 +2241,10 @@ file = "kubejs/data/productivebees/productivebees/alloys/steel.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
+file = "kubejs/data/productivebees/productivebees/astralsorcery/starmetal.json"
+hash = "ac526c0dd550d1af70d1e76b06f3d13cb2632d2bbd897a9f44bcacf8f74b1521"
+
+[[files]]
 file = "kubejs/data/productivebees/productivebees/create_enchantment_industry/super_experience.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
@@ -2259,6 +2263,10 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 [[files]]
 file = "kubejs/data/productivebees/productivebees/enderio/energetic_alloy.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/enderio/infinity.json"
+hash = "ac526c0dd550d1af70d1e76b06f3d13cb2632d2bbd897a9f44bcacf8f74b1521"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/enderio/pulsating_alloy.json"
@@ -2305,8 +2313,12 @@ file = "kubejs/data/productivebees/productivebees/gems/rose_quartz.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
+file = "kubejs/data/productivebees/productivebees/gems/turquoise.json"
+hash = "290cc6b78cad843abe5862bd6aa3b8915c912e121e2900b213eed947c809c07a"
+
+[[files]]
 file = "kubejs/data/productivebees/productivebees/gems/zircon.json"
-hash = "b5a0a48af676969f5ce64b8343e06f1e17bc3cef9b3b51e66cac35a408e647ae"
+hash = "ac526c0dd550d1af70d1e76b06f3d13cb2632d2bbd897a9f44bcacf8f74b1521"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/materials/plastic.json"
@@ -2318,7 +2330,7 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/modern_industrialization/manganese.json"
-hash = "38012b238720d5eea653b95512088c3433f8a38b7674a3ec3793bd8f7e67bacc"
+hash = "ac526c0dd550d1af70d1e76b06f3d13cb2632d2bbd897a9f44bcacf8f74b1521"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/neovitae/hellfire.json"
@@ -3042,7 +3054,7 @@ hash = "9e778e8c3574d7379f1558c988c6013b73f13a44d599833c4d73584bae25f99e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/productivebees.js"
-hash = "d3112228304a56f6c56f6cf675dd5486ccb1f127c7e3ac02f8eac16889ce0bc8"
+hash = "541a20e68f78d5c1d91b27d0efc7b151e3eb153573e48850105d0a9d3e2c9c9b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/stonecutting.js"
@@ -3090,7 +3102,8 @@ hash = "8a830efda7e4e87f8581fee4be362715c060c21e5a08cc92f2b8854e1d422ef6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "761362efb69eda500c48688cc3a024fa73ce6af98c4a99927508f04e99386d9d"
+hash = "809a09f90a718d74f986da130950c879b62532c2012280df9792d9b5b9f5ec74"
+
 
 [[files]]
 file = "kubejs/server_scripts/tags/sable_physics.js"
