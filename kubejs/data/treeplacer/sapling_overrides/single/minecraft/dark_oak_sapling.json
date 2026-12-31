@@ -1,0 +1,9 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/maple_tall",
+	"minecraft:savanna": "wythers:vegetation/tree/mpingo",
+	"minecraft:jungle": "wythers:vegetation/tree/sandy_jungle",
+	"minecraft:swamp": "wythers:vegetation/tree/ebony"
+    }
+}

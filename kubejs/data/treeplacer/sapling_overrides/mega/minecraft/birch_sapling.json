@@ -1,0 +1,9 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/ancient_birch",
+	"minecraft:old_growth_birch_forest": "wythers:vegetation/tree/eucalyptus_deanei_white",
+	"minecraft:old_growth_pine_taiga": "wythers:vegetation/tree/eucalyptus_deanei_white",
+	"minecraft:old_growth_spruce_taiga": "wythers:vegetation/tree/eucalyptus_deanei_white"
+    }
+}

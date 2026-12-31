@@ -1,0 +1,8 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/birch",
+	"minecraft:savanna": "wythers:vegetation/tree/corymbia_aparrerinja",
+	"minecraft:swamp": "wythers:vegetation/tree/swamp_forest_birch"
+    }
+}

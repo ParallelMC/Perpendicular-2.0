@@ -1,0 +1,8 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/big_spruce/1",
+	"minecraft:old_growth_pine_taiga": "wythers:vegetation/tree/huge_spruce/10",
+	"minecraft:old_growth_spruce_taiga": "wythers:vegetation/tree/huge_spruce/10"
+    }
+}

@@ -1,0 +1,14 @@
+{
+"replace": false,
+"values":{
+	"minecraft:savanna": "wythers:vegetation/tree/marula",
+	"minecraft:flower_forest": "wythers:vegetation/tree/sclerophylous",
+	"minecraft:sunflower_plains": "wythers:vegetation/tree/sclerophylous_birch",
+	"minecraft:bamboo_jungle": "wythers:vegetation/tree/bamboo_jungle",
+	"minecraft:taiga": "wythers:vegetation/tree/azalea_conifer",
+	"minecraft:old_growth_pine_taiga": "wythers:vegetation/tree/azalea_conifer",
+	"minecraft:old_growth_spruce_taiga": "wythers:vegetation/tree/azalea_conifer",
+	"minecraft:snowy_taiga": "wythers:vegetation/tree/azalea_conifer",
+	"minecraft:jungle": "wythers:vegetation/tree/teak"
+    }
+}

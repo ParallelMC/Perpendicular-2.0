@@ -1,0 +1,14 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/mahogany",
+	"minecraft:plains": "wythers:vegetation/tree/olive",
+	"minecraft:sunflower_plains": "wythers:vegetation/tree/olive",
+	"minecraft:flower_forest": "wythers:vegetation/tree/olive",
+	"minecraft:savanna": "wythers:vegetation/tree/acacia_plains",
+	"minecraft:taiga": "wythers:vegetation/tree/ponderosa_pine",
+	"minecraft:old_growth_pine_taiga": "wythers:vegetation/tree/ponderosa_pine",
+	"minecraft:old_growth_spruce_taiga": "wythers:vegetation/tree/ponderosa_pine",
+	"minecraft:snowy_taiga": "wythers:vegetation/tree/ponderosa_pine"
+    }
+}

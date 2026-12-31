@@ -1,0 +1,11 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/eucalyptus_deanei_gray",
+	"minecraft:savanna": "wythers:vegetation/tree/baobab_short",
+	"minecraft:jungle": "wythers:vegetation/tree/kapok",
+	"minecraft:swamp": "wythers:vegetation/tree/kapok",
+	"minecraft:old_growth_pine_taiga": "wythers:vegetation/tree/huge_sequoia/4",
+	"minecraft:old_growth_spruce_taiga": "wythers:vegetation/tree/huge_sequoia/4"
+    }
+}

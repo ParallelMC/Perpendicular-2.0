@@ -2801,6 +2801,70 @@ file = "kubejs/data/thaumaturge/worldgen/configured_feature/magic_forest_flora.j
 hash = "a2cbc8761d8ac0105fb2b1c00256198cfbc350a2d6f0155af0e55b26c5fe7dd4"
 
 [[files]]
+file = "kubejs/data/treeplacer/README.md"
+hash = "663f968d671477dd88135f9f85605a10ffe15fcee2667624a2389645921ee48c"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/acacia_sapling.json"
+hash = "cee9f4ac18905c7f399c5d8bf03979413620fb197adb95c56b49eef5c61586f2"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/birch_sapling.json"
+hash = "9d250f56553cd549c3421e3d285ed4e669bea36cce2493ce095e56d976e3c9b6"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/dark_oak_sapling.json"
+hash = "88ff3f2030dbe0fd46e21ec3cf7f56ad98a58bd612cb99420fd4b928862d3c03"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/jungle_sapling.json"
+hash = "bab40d723cf9ff48d39b699541835f2248830ee98275990e8c91e155c5b3e4ac"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/mangrove_propagule.json"
+hash = "8997620bcd7aaaeb97b6ed2f1b230e3ec290b791b3fe0a6e0bb8cc548cd87039"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/oak_sapling.json"
+hash = "f0b76057b7a65594aa0cb86be554906f0b3f6ee46ce6399fb130cd2249ee8713"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/mega/minecraft/spruce_sapling.json"
+hash = "64a14fdbb8e14b3ea71b72901e0d75c7490efba9babb28ab7ace5425e03b64d5"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/acacia_sapling.json"
+hash = "0957f77a99b349d0aabfa82f393a7b80ed27471db6f197531f750430db447eb1"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/birch_sapling.json"
+hash = "26c6733000eea68723e2c97cdfe92940b607f78e69ff02a8ef0f13902e8f55e8"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/cherry_sapling.json"
+hash = "c0f1d2cb0bbd8a6b2ce2eacb293676f4dc415e02f85b541d9ca045c1a1480068"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/dark_oak_sapling.json"
+hash = "b438fc0c43133c5bc9bf1a95b5cf1b3e4dbbc86e75c4b32723f548943ee46b39"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/jungle_sapling.json"
+hash = "bae6e33e174690995541e14426d1ccee71cac281bf504c4aaf0af9f2898c8d7d"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/mangrove_propagule.json"
+hash = "ef82b9a7d8b4593c17a8e3ded25de82d1ee1ce30d7899540a746e324a044e847"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/oak_sapling.json"
+hash = "74845bee5232e0d9cd740dcfe8b9bc5fb4836d295ef37ac599bfe861e4f3c46d"
+
+[[files]]
+file = "kubejs/data/treeplacer/sapling_overrides/single/minecraft/spruce_sapling.json"
+hash = "445380d0c48f55ef23b9b196080679680a9e9ea41659a8fc0b6ab0b4da941c07"
+
+[[files]]
 file = "kubejs/data/tropicraft/neoforge/biome_modifier/overworld_palm_trees.json"
 hash = "fa567b310e327f694a04f19003da5ef5f40defae8491d110de996537eaadffbb"
 
@@ -5173,6 +5237,11 @@ metafile = true
 [[files]]
 file = "mods/trade-cycling.pw.toml"
 hash = "4c2ebca514c1361d66b449611059a1d4024be6cf5cc33ca3ed274bc355109dae"
+metafile = true
+
+[[files]]
+file = "mods/treeplacer.pw.toml"
+hash = "9d6cbb30ac025acb0bdabe4ef1bc324ee57ccc46347720a81a8a4d8aaa3423f5"
 metafile = true
 
 [[files]]

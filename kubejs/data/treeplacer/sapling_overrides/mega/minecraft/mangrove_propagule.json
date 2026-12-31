@@ -1,0 +1,7 @@
+{
+"replace": false,
+"values":{
+        "minecraft:swamp": "wythers:vegetation/tree/banyan",
+	"minecraft:jungle": "wythers:vegetation/tree/brazilwood"
+    }
+}

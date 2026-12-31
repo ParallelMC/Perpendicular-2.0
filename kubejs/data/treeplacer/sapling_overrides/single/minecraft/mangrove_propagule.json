@@ -1,0 +1,7 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/red_ivorywood",
+	"minecraft:jungle": "wythers:vegetation/tree/rosewood"
+    }
+}

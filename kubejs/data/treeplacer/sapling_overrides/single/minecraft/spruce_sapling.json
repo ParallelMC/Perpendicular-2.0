@@ -1,0 +1,15 @@
+{
+"replace": false,
+"values":{
+        "treeplacer:all_biomes": "wythers:vegetation/tree/pine",
+	"minecraft:cherry_grove": "wythers:vegetation/tree/huangshan_pine",
+	"minecraft:flower_forest": "wythers:vegetation/tree/mediterranean_cypress",
+	"minecraft:plains": "wythers:vegetation/tree/mediterranean_cypress",
+	"minecraft:sunflower_plains": "wythers:vegetation/tree/mediterranean_cypress",
+	"minecraft:taiga": "wythers:vegetation/tree/spruce/3",
+	"minecraft:old_growth_pine_taiga": "wythers:vegetation/tree/spruce/3",
+	"minecraft:old_growth_spruce_taiga": "wythers:vegetation/tree/spruce/3",
+	"minecraft:snowy_taiga": "wythers:vegetation/tree/spruce/3",
+	"minecraft:grove": "wythers:vegetation/tree/spruce/2"
+    }
+}
