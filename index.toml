@@ -3155,7 +3155,7 @@ hash = "f8207b639d6feb4da43a24d9bb4263511d9ab879eb0f64b5060e7c96ad06b029"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
-hash = "02db4a1be4cab0a99c444d9c799b74ffa51bcd036811ad003a1a2a45ebc9c50a"
+hash = "a2d2dd3b4d61d4ebca937ed3ffb9e98ecc6b1ae9adbb863662a873032de10ff0"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/disk_coloring.js"
