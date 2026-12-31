@@ -294,7 +294,7 @@ hash = "5147df6baea542bc2127416595b15fcb0f70802821a3c3655293a49f7ae29271"
 
 [[files]]
 file = "config/nomansland-common.toml"
-hash = "eb9f1d52e14e43b46abd955f0160d648d3f74f1f1f90373f1ea611be43271aa1"
+hash = "def680fae54777a3f06cfe5edb72b183fba28e63820e5b693111d55c667bb044"
 
 [[files]]
 file = "config/notenoughanimations.json"
