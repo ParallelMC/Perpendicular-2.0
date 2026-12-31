@@ -1,0 +1,13 @@
+name = "Elytra Tuning"
+filename = "elytra-tuning-0.3.2+1.21-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db3405445951ac1eafe410c1d2a72b7c058dbaf5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8899081
+project-id = 1389983
