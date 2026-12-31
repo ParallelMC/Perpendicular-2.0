@@ -1,0 +1,1 @@
+The sapling_overrides folder is adapted from Slaxlax's [Treeplacer for WWOO datapack](https://modrinth.com/datapack/treeplacer-for-wwoo-datapack) under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en).
