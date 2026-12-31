@@ -4887,11 +4887,6 @@ hash = "a4a670f4b467518d39b9d1bc340d4c0592d1319f43adb821c0ebe96bd5f1ade7"
 metafile = true
 
 [[files]]
-file = "mods/playeranimator.pw.toml"
-hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
-metafile = true
-
-[[files]]
 file = "mods/plushie-buddies.pw.toml"
 hash = "3e565bd0d88160ee3ae25abe8e4139c0b18ad009b70a8563d317ec247e93b1f5"
 metafile = true
