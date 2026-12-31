@@ -66,4 +66,7 @@ ServerEvents.registry('neoforge:biome_modifier', event => {
 	event.create('nomansland:swamp/remove_features', 'none')
 	event.create('nomansland:warm_ocean/remove_features', 'none')
 
+	// Remove some Some More Blocks features
+	event.create('somemoreblocks:patch_cattail', 'none') // Patches out reeds too
+	event.create('somemoreblocks:patch_cattail_swamp', 'none')
 })

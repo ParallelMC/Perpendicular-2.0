@@ -345,12 +345,12 @@ file = "config/quark-common.toml"
 hash = "dbe1fc81ca2ab6d1d93e9d3cae631605c0f7369c0934772a2dccb93649bd3681"
 
 [[files]]
-file = "config/reliable_replacer/fungus_colonies.json"
+file = "config/reliable_replacer/fungus_colonies.json.disabled"
 hash = "281dd8a063473957912a8b75abbba8956a22879a4164c2533b95c37af34c6097"
 
 [[files]]
 file = "config/reliable_replacer/swapper.json"
-hash = "558819efb9f0a97e1d790f6b8435b50ae0e9174e7f7ab7471153b50ed9c75b42"
+hash = "287239cc114a3f29f75be3c09b713355cca2acd87f3e102884e51e4ea5d84939"
 
 [[files]]
 file = "config/reliable_replacer/tropicraft_plants.json"
@@ -1499,6 +1499,30 @@ hash = "08236caf40e4d253c0413285882f1168074e49c9dfa0919c376531c450b7f5a4"
 [[files]]
 file = "kubejs/data/nomansland/kubejs/recipe_schema/cauldron_interaction.json"
 hash = "a62c8318c79fc297e8ff75946c22ad22a79d2d7b319603cbe69a4051c8af5601"
+
+[[files]]
+file = "kubejs/data/nomansland/nomansland/worldgen/ore_vein/andesite_strata_vein.json"
+hash = "c9ee8ac7c4849410b33b09000a27ef89862189bee18b6c31e8398ab1290c3396"
+
+[[files]]
+file = "kubejs/data/nomansland/nomansland/worldgen/ore_vein/basalt_strata_vein.json"
+hash = "c9ee8ac7c4849410b33b09000a27ef89862189bee18b6c31e8398ab1290c3396"
+
+[[files]]
+file = "kubejs/data/nomansland/nomansland/worldgen/ore_vein/granite_diorite_strata_vein.json"
+hash = "c9ee8ac7c4849410b33b09000a27ef89862189bee18b6c31e8398ab1290c3396"
+
+[[files]]
+file = "kubejs/data/nomansland/nomansland/worldgen/ore_vein/higher_tuff_strata_vein.json"
+hash = "c9ee8ac7c4849410b33b09000a27ef89862189bee18b6c31e8398ab1290c3396"
+
+[[files]]
+file = "kubejs/data/nomansland/nomansland/worldgen/ore_vein/tuff_strata_vein.json"
+hash = "c9ee8ac7c4849410b33b09000a27ef89862189bee18b6c31e8398ab1290c3396"
+
+[[files]]
+file = "kubejs/data/nomansland/nomansland/worldgen/ore_vein/tuff_strata_vein_sparse.json"
+hash = "c9ee8ac7c4849410b33b09000a27ef89862189bee18b6c31e8398ab1290c3396"
 
 [[files]]
 file = "kubejs/data/nomansland/separated_leaves/autumnal_oak.json"
@@ -3038,7 +3062,7 @@ hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
 
 [[files]]
 file = "kubejs/server_scripts/biome_modifiers.js"
-hash = "c43d3e71d3e646bcae772241ae353fdda39fd0bed34f2f025471cafc42160662"
+hash = "4ebf15785d41e9a59d6d905f728fc7269573f2bbb4eccde1ef31c99cf92c67d9"
 
 [[files]]
 file = "kubejs/server_scripts/loot/archaeology_loot.js"
@@ -3150,7 +3174,7 @@ hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/biome_tags.js"
-hash = "1b34db142b561ea2f39708045eb06c361d7d0909499cd8d7d151c664d4fea374"
+hash = "f19ccbf340d8a93ebd366a052752793ba7186ab5e54e311e9c97be3d2badc847"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"

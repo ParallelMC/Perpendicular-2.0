@@ -24,6 +24,9 @@ ServerEvents.tags("worldgen/biome", (event) => {
     'tropicraft:ocean'
   ])
 
+  // Remove NML beachgrass
+  event.removeAll('nomansland:feature_addition/has_beachgrass')
+
   // Remove NML clovers from WWOO's windswept forest/hills/gravelly hills
   const cloverTag = 'nomansland:feature_addition/has_clovers'
   const cloverBiomes = event.get(cloverTag).getObjectIds()
@@ -407,7 +410,7 @@ ServerEvents.tags("worldgen/biome", (event) => {
     'nomansland:lavender_field'
   ])
   event.add('friendsandfoes:has_structure/beekeeper_hut', 'nomansland:lavender_field')
-  event.add('friendsandfoes:has_buttercup_patch', '#c:is_flower_forest')
+  event.removeAll('friendsandfoes:has_buttercup_patch')
   event.add('friendsandfoes:has_crab', 'nomansland:tropical_beach')
   event.add('friendsandfoes:has_desert_mauler', '#c:is_desert')
   event.add('friendsandfoes:has_penguin', '#c:is_stony_shores')
@@ -607,11 +610,10 @@ ServerEvents.tags("worldgen/biome", (event) => {
     'nomansland:blackwater_river',
     'nomansland:bog'
   ])
-  event.add('somemoreblocks:generates/brown_mushroom_colony', [
-    '#nomansland:old_growth_forest',
-    'nomansland:bog',
-    'nomansland:dark_swamp'
-  ])
+  event.removeAll('somemoreblocks:generates/brown_mushroom_colony')
+  event.removeAll('somemoreblocks:generates/crimson_fungus_colony')
+  event.removeAll('somemoreblocks:generates/red_mushroom_colony')
+  event.removeAll('somemoreblocks:generates/warped_fungus_colony')
   event.removeAll('somemoreblocks:generates/clover')
   // event.add('somemoreblocks:generates/clover', [
   //   'minecraft:dappled_forest',
@@ -625,14 +627,9 @@ ServerEvents.tags("worldgen/biome", (event) => {
   //   "neapolitan:strawberry_fields",
   //   "nomansland:prairie"
   // ])
-  event.add('somemoreblocks:generates/crimson_fungus_colony', 'netherdescent:crimson_gardens')
+
   event.add('somemoreblocks:generates/large_snow_fern', 'nomansland:frozen_woods')
   event.add('somemoreblocks:generates/nether_clover', 'netherdescent:crimson_gardens')
-  event.add('somemoreblocks:generates/red_mushroom_colony', [
-    "#nomansland:old_growth_forest",
-    'nomansland:bog',
-    'nomansland:dark_swamp'
-  ])
   event.add('somemoreblocks:generates/small_lily_pads', [
     'nomansland:bayou',
     'nomansland:lush_river',
