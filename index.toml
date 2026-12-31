@@ -2801,7 +2801,7 @@ file = "kubejs/data/thaumaturge/worldgen/configured_feature/magic_forest_flora.j
 hash = "a2cbc8761d8ac0105fb2b1c00256198cfbc350a2d6f0155af0e55b26c5fe7dd4"
 
 [[files]]
-file = "kubejs/data/treeplacer/README.md"
+file = "kubejs/data/treeplacer/readme.md"
 hash = "663f968d671477dd88135f9f85605a10ffe15fcee2667624a2389645921ee48c"
 
 [[files]]
