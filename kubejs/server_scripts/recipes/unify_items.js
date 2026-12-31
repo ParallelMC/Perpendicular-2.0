@@ -13,16 +13,16 @@ const wrenches = [
 
 // Copper equipment (use Vanilla Backport versions)
 const copperEquipment = [
-    'caverns_and_chasms:copper_helmet',
-    'caverns_and_chasms:copper_chestplate',
-    'caverns_and_chasms:copper_leggings',
-    'caverns_and_chasms:copper_boots',
-    'caverns_and_chasms:copper_shovel',
-    'caverns_and_chasms:copper_pickaxe',
-    'caverns_and_chasms:copper_axe',
-    'caverns_and_chasms:copper_hoe',
-    'caverns_and_chasms:copper_sword',
-    'caverns_and_chasms:copper_horse_armor'
+    'copper_helmet',
+    'copper_chestplate',
+    'copper_leggings',
+    'copper_boots',
+    'copper_shovel',
+    'copper_pickaxe',
+    'copper_axe',
+    'copper_hoe',
+    'copper_sword',
+    'copper_horse_armor'
 ]
 
 // Silver equipment (use Oreganized versions)
@@ -415,7 +415,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'dungeonsdelight:amethyst_rock_candy'})
 
     // Venison
-    event.replaceInput({id: 'nomansland:seared_venison'}, 'nomansland:cooked_venison', 'naturalist:cooked_venison')
+    event.replaceInput({id: 'nomansland:food/seared_venison'}, 'nomansland:cooked_venison', 'naturalist:cooked_venison')
 
     // Honeyed apple (use No Mans Land version)
     event.remove({ id: 'buzzier_bees:honey_apple' })
@@ -442,7 +442,8 @@ ServerEvents.recipes(event => {
     event.remove({ output: wrenches })
     event.replaceInput({ id: 'ae2:tools/network_tool' }, '#ae2:quartz_wrench', 'supplementaries:wrench');
 
-    copperEquipment.forEach(recipe => event.remove({ id: recipe }));
+    copperEquipment.forEach(recipe => event.remove({ id: `caverns_and_chasms:${recipe}` }));
+    copperEquipment.forEach(recipe => event.remove({ id: `caverns_and_chasms:caverns_and_chasms.toolbox.wax.item.caverns_and_chasms.${recipe}` }));
 
     // Netherite equipment (use Vanilla Backport versions)
     event.remove({ id: 'caverns_and_chasms:netherite_horse_armor_smithing' });

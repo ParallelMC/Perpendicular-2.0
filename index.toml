@@ -3195,7 +3195,7 @@ hash = "d357a434c1a636931e7e8267fb09569dab9677dcabbd728360176f00f0952d39"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/unify_items.js"
-hash = "b9733b1e1eac8b29aad61e2feae8ad3c931d446489b36c0afbed2c4a4dd1c49d"
+hash = "70c3a99b79272b40acaa230882e699d6a010fd6d8fa896a36b5054ea4f1fbab5"
 
 [[files]]
 file = "kubejs/server_scripts/starter_items.js"
