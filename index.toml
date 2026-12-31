@@ -829,6 +829,34 @@ file = "kubejs/data/caverns_and_chasms/separated_leaves/azalea.json"
 hash = "1e0fb068ffafb98ffe622ec863c97958a8518139d66adf219de5dddbbc80665a"
 
 [[files]]
+file = "kubejs/data/crazy_chambers/structure/spawner/vv_gelid.nbt"
+hash = "acd725513d6b639ac1b38b554f80f166c85153c4d636548fa36530df91f65d2a"
+
+[[files]]
+file = "kubejs/data/crazy_chambers/structure/spawner/vv_murk.nbt"
+hash = "f9f1f9ecaf288ef6a06d99aafa2bb2b4487770ccc73b26c3d52dfcae6a64f936"
+
+[[files]]
+file = "kubejs/data/crazy_chambers/structure/spawner/vv_thicket.nbt"
+hash = "cece76caecb1cb5235aa171aec0e552f3ad27bb63cad75823ec25612a23f9d9e"
+
+[[files]]
+file = "kubejs/data/crazy_chambers/structure/spawner/vv_verdant.nbt"
+hash = "eb717d20bcb94adbc3978c1f7adb8c524f8fe33bc363c2b5a5cee0135b90dd5e"
+
+[[files]]
+file = "kubejs/data/crazy_chambers/worldgen/template_pool/spawner/melee_spawner.json"
+hash = "92b813228564435ae2318d84310e98f42be6297ae3b6dcfa81b5360eefe9c3d7"
+
+[[files]]
+file = "kubejs/data/crazy_chambers/worldgen/template_pool/spawner/ranged_spawner.json"
+hash = "2daadd744becb195e29789ff88b4a607e6f8206ad6ddb1f65ace713e3e55d59d"
+
+[[files]]
+file = "kubejs/data/crazy_chambers/worldgen/template_pool/spawner/spawner.json"
+hash = "45f4c705924f7dc3c029ee7b1e07208dbf42618bdb1378842b3e5b4688d6a118"
+
+[[files]]
 file = "kubejs/data/create_aquatic_ambitions/kubejs/recipe_components.json"
 hash = "d46865085406caea7b4f61b3c52b8d9615c4986fcc8c954f5274837f6bb9ef5a"
 
