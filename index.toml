@@ -394,7 +394,7 @@ hash = "ae06756630cfbbc3f2128408ff16367d237f793cbbd3380a05633b61ba83e6ec"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "9ff648adb37e981e3c064df2ea840d7a740d89397cfb7c58f428d6dbd0424b37"
+hash = "7125f91085a99db81b9caf56a52473d94f23b7c142b41e850774c17ae207345b"
 
 [[files]]
 file = "config/stylisheffects-client.toml"
