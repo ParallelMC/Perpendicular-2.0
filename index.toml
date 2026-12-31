@@ -601,6 +601,10 @@ file = "kubejs/data/accents/kubejs/recipe_schema/sewing.json"
 hash = "8d5a27ae39077e68f08e3f613c486b86cae6eba34d0a9bae3b8d5ae58f4d113e"
 
 [[files]]
+file = "kubejs/data/advanced_ae/kubejs/recipe_schema/reaction.json"
+hash = "142138e0d891429d08612952fd905950a0e990d4c83570bc8dff033fef67742b"
+
+[[files]]
 file = "kubejs/data/ae2/kubejs/recipe_components.json"
 hash = "6328bd2f89deb6628ed17ea917390cf5edbf21708953ed826cc504d0c88e7763"
 
