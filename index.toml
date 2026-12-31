@@ -1286,7 +1286,7 @@ hash = "ed20e7950e0639e608a72681127f6558c28af42b313e6783e2d81714426c3641"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/mushroom_fields.json"
-hash = "246033a09e39976744baf3fa8b39fc9d06f8e41811c0864e264022bd0e5e29de"
+hash = "9686bbdfe95e5ba1d75f3a7f1ea5ed51f0503ceadddc93788e8528729171a02c"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/ocean.json"
