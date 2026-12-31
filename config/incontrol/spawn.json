@@ -63,6 +63,14 @@
     "result": "deny"
   },
   {
+    "mob": "tropicraft:seahorse",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:manatee",
+    "result": "deny"
+  },
+  {
     "mob": [
 	  "caverns_and_chasms:copper_golem",
       "caverns_and_chasms:oxidized_copper_golem",
