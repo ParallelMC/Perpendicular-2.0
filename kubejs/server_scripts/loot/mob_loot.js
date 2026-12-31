@@ -8,6 +8,7 @@ LootJS.lootTables(event => {
 
     // Replacements
     mobs.replaceItem('tropicraft:frog_leg', 'nomansland:frog_leg')
+    mobs.replaceItem('friendsandfoes:penguin_feather', 'faunaandorchestra:penguin_feather')
 
     // Extra loot
     // Crab claw from Naturalist crab
@@ -26,9 +27,11 @@ LootJS.lootTables(event => {
     })
 
     // Dragonfly wings from Naturalist dragonfly
+    /* We are keeping the Critters and Companions dragonfly so this is not needed
     event.getLootTable('naturalist:entities/dragonfly').createPool(pool => {
         pool.rolls(1).addEntry(LootEntry.reference('crittersandcompanions:entities/dragonfly'))
     })
+    */
 
     // Fur and dirt from Galosphere mole
     event.getLootTable('galosphere:entities/mole').createPool(pool => {

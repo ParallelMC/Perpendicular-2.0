@@ -3110,7 +3110,7 @@ hash = "e74fe6523a16751109dd2b6c5cc8c23e3e890c4550bd095833d397003f2c2217"
 
 [[files]]
 file = "kubejs/server_scripts/loot/mob_loot.js"
-hash = "890671b3bdf8125fdbe02e0bcbbc362a572ff76f9eb960da6f61e69edcc85f14"
+hash = "b544ab681de2712725a72aca92822b1526c512063b10ce007f8e4b5aefd3f425"
 
 [[files]]
 file = "kubejs/server_scripts/loot/remove_maps_from_nml_pots.js"
