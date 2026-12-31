@@ -249,7 +249,7 @@ ServerEvents.tags("worldgen/biome", (event) => {
   event.add('dimdoors:enclosed_gateway', [
     '#minecraft:is_beach',
     '#minecraft:is_forest',
-    '#minecraft:is_plains',
+    '#c:is_plains',
     '#minecraft:is_taiga'
   ])
   event.add('dimdoors:enclosed_mud_gateway', '#c:is_swamp')
@@ -661,7 +661,7 @@ ServerEvents.tags("worldgen/biome", (event) => {
     '#c:is_plains',
     '#minecraft:is_savanna',
     '#minecraft:is_taiga',
-    '#minecraft:is_windswept'
+    '#c:is_windswept'
   ])
   event.add('spelunkery:has_swamp_noise', '#c:is_swamp')
 
