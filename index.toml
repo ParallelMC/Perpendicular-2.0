@@ -1365,6 +1365,10 @@ file = "kubejs/data/minecraft/worldgen/configured_feature/flower_cherry.json"
 hash = "31a29f495a2ab09e80e18798591f7a0e87a2a66d65e3b401774e5ff1ed911eae"
 
 [[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/flower_cherry.json"
+hash = "db920ce724093d99e145b698e1beb5c0f6d14582a1e5e54995c667d247854351"
+
+[[files]]
 file = "kubejs/data/minecraft/worldgen/placed_feature/lake_lava_underground.json"
 hash = "a7f333bd23f13d4be897bf1ffd273e1b0863bd78fd266f6d5bded0c09541a348"
 
@@ -1510,7 +1514,7 @@ hash = "37acdf5ec7bbc591c7c1d069b244b25842c411047e21b1e06b4127e8a6141d86"
 
 [[files]]
 file = "kubejs/data/nomansland/worldgen/configured_feature/biome_trees/trees_cherry_grove.json"
-hash = "8e272575ffd5dd3b5e91748fb3a555a9ffd944700ee2f872b92faca97e019d29"
+hash = "de65065a61c8523283f6537354c9e2d05a3dfc9b9783ba8f6121f86c5d5f52d4"
 
 [[files]]
 file = "kubejs/data/nomansland/worldgen/configured_feature/biome_trees/trees_snowy_taiga.json"
