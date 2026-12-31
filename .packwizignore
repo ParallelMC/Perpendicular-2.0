@@ -3,6 +3,7 @@
 
 # Exclude README
 /README.md
+/docs/
 /LICENSE
 /CNAME
 packwiz

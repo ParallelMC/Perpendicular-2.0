@@ -1,7 +1,3 @@
 {
-  "primaryColor": "#777398",
-  "secondaryColor": "#333142",
-  "particleColor": "#5C5879",
-  "flowerBlock": "tropicraft:manganese_block",
-  "conditions": [{ "type": "neoforge:mod_loaded", "modid": "tropicraft" }]
+  "conditions": [{ "type": "neoforge:false" }]
 }

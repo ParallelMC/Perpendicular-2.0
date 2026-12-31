@@ -69,6 +69,10 @@
     "cucumber:shaped_tag"
   ],
   "ignored_recipe_ids": [
+    "perpendicular:processing/[^/]+/crushing/.*",
+    "perpendicular:gems/[^/]+/hand_mined",
+    "perpendicular:polishing/.*",
+    "spectrum:mod_integration/spelunkery/liquid_crystal_converting/purify_.*",
     "create:crushing/(deepslate_)?(coal|copper|diamond|emerald|gold|iron|lapis|redstone|zinc)_ore",
     "create:crushing/nether_(gold|quartz)_ore",
     "spectrum:mod_integration/create/crushing/ores/.*_ore"

@@ -22,6 +22,8 @@ RecipeViewerEvents.addEntries('item', event => {
 })
 
 RecipeViewerEvents.removeEntries('item', event => {
+    event.remove('#perpendicular:legacy_clumps')  // Old ore processing materials
+    event.remove('#perpendicular:legacy_processing')
     const kept = []
     event.remove(stack => {
         const id = stack.id

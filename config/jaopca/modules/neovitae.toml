@@ -1,0 +1,3 @@
+[general]
+    # Amber is a direct-output mineral; no fragments or gravels.
+    materialBlacklist = ["amber"]

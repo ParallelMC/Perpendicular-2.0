@@ -32,6 +32,27 @@ ServerEvents.recipes(event => {
         'productivebees:bee_conversion/gems/citrine_bee',
         'productivebees:bee_produce/gems/citrine_bee',
         'productivebees:centrifuge/gems/honeycomb_citrine',
+        'productivebees:bee_conversion/gems/turquoise_bee',
+        'productivebees:bee_produce/gems/turquoise_bee',
+        'productivebees:centrifuge/gems/honeycomb_turquoise',
+
+        // Progression materials that must remain native to their mods.
+        'productivebees:astralsorcery/starmetal_bee',
+        'productivebees:bee_produce/astralsorcery/starmetal_bee',
+        'productivebees:centrifuge/astralsorcery/honeycomb_starmetal',
+        'productivebees:item_conversion/enderio/infinity_bee',
+        'productivebees:bee_produce/enderio/infinity_bee',
+        'productivebees:centrifuge/enderio/honeycomb_infinity',
+
+        // Removed Tropicraft ore bees: prevent built-in integrations from returning.
+        'productivebees:bee_conversion/gems/zircon_bee',
+        'productivebees:bee_produce/gems/zircon_bee',
+        'productivebees:centrifuge/gems/honeycomb_zircon',
+        'productivebees:bee_breeding/chemlib/manganese_bee',
+        'productivebees:bee_produce/chemlib/manganese_bee',
+        'productivebees:bee_produce/modern_industrialization/manganese_bee',
+        'productivebees:centrifuge/modern_industrialization/honeycomb_manganese',
+        'modern_industrialization:materials/centrifuge/manganese_bee',
 
         // Replace the broken/missing production recipes below.
         'productivebees:bee_produce/butcher_bee',
@@ -40,6 +61,21 @@ ServerEvents.recipes(event => {
     ]
 
     disabledBeeRecipes.forEach(id => event.remove({ id: id }))
+
+    // Ribbeet: all four froglights have equal independent chances.
+    if (Item.exists('nomansland:vermilion_froglight')) {
+        event.remove({ id: 'productivebees:bee_produce/ribbeet_bee' })
+        event.custom({
+            type: 'productivebees:advanced_beehive',
+            ingredient: 'productivebees:ribbeet',
+            results: [
+                { item: { item: 'minecraft:ochre_froglight' }, chance: 0.05 },
+                { item: { item: 'minecraft:pearlescent_froglight' }, chance: 0.05 },
+                { item: { item: 'minecraft:verdant_froglight' }, chance: 0.05 },
+                { item: { item: 'nomansland:vermilion_froglight' }, chance: 0.05 }
+            ]
+        }).id('productivebees:bee_produce/ribbeet_bee')
+    }
 
     // Replace Productive Bees honey with Create honey
     // replaceOutput only targets explicitly declared fluids, so this also handles implicit outputs
@@ -82,76 +118,6 @@ ServerEvents.recipes(event => {
             fluid: { fluid: 'create:honey', amount: 100 }
         }).id(`productivebees:centrifuge/raw_materials/honeycomb_${recipeName}`)
     })
-
-    // Add custom Tropicraft and Aether ore bees
-    const replacedOreBeeRecipes = [
-        'productivebees:bee_conversion/gems/zircon_bee',
-        'productivebees:bee_produce/gems/zircon_bee',
-        'productivebees:centrifuge/gems/honeycomb_zircon',
-        'productivebees:bee_breeding/chemlib/manganese_bee',
-        'productivebees:bee_produce/chemlib/manganese_bee',
-        'productivebees:bee_produce/modern_industrialization/manganese_bee',
-        'productivebees:centrifuge/modern_industrialization/honeycomb_manganese'
-    ]
-    replacedOreBeeRecipes.forEach(id => event.remove({ id: id }))
-
-    // Create Tropicraft bees
-    const tropicalOreBees = [
-        ['azurite', 'lapis', 'tropicraft:azurite_block', 'tropicraft:azurite_gem', 0.5],
-        ['eudialyte', 'redstone', 'tropicraft:eudialyte_block', 'tropicraft:eudialyte_gem', 0.5],
-        ['zircon', 'diamond', 'tropicraft:zircon_block', 'tropicraft:zircon_gem', 0.5],
-        ['manganese', 'iron', 'tropicraft:manganese_block', 'tropicraft:manganese_ore', 0.4],
-        ['shaka', 'copper', 'tropicraft:shaka_block', 'tropicraft:shaka_ore', 0.4]
-    ]
-
-    // Create Aether bees using dungeon keys
-    const aetherOreBees = [
-        ['ambrosium', 'coal', 'aether:bronze_dungeon_key', 'aether:ambrosium_shard', 0.5],
-        ['zanite', 'ambrosium', 'aether:silver_dungeon_key', 'aether:zanite_gemstone', 0.5],
-        ['gravitite', 'zanite', 'aether:gold_dungeon_key', 'aether:gravitite_ore', 0.25]
-    ]
-
-    function addOreBees(mod, bees) {
-        if (!Platform.isLoaded(mod)) return
-
-        bees.forEach(([bee, parent, conversionItem, material, chance]) => {
-            const beeType = `productivebees:${bee}`
-            const comb = {
-                type: 'productivebees:component',
-                components: { 'productivebees:bee_type': beeType },
-                items: 'productivebees:configurable_honeycomb'
-            }
-
-            event.custom({
-                type: 'productivebees:bee_conversion',
-                source: `productivebees:${parent}`,
-                result: beeType,
-                item: { item: conversionItem },
-                chance: 1.0
-            }).id(`perpendicular:bees/${mod}/conversion/${bee}`)
-
-            event.custom({
-                type: 'productivebees:advanced_beehive',
-                ingredient: beeType,
-                results: [
-                    { item: comb },
-                    { item: { tag: 'c:pollens' }, chance: 0.05 }
-                ]
-            }).id(`perpendicular:bees/${mod}/production/${bee}`)
-
-            event.custom({
-                type: 'productivebees:centrifuge',
-                ingredient: comb,
-                outputs: [
-                    { item: { item: material }, chance: chance },
-                    { item: { item: 'productivebees:wax' } }
-                ],
-                fluid: { fluid: 'create:honey', amount: 100 }
-            }).id(`perpendicular:bees/${mod}/centrifuge/${bee}`)
-        })
-    }
-    addOreBees('tropicraft', tropicalOreBees)
-    addOreBees('aether', aetherOreBees)
 
     // Animal-pollinating bees.
     function addAnimalBeeProduction(bee, outputs, fluid, amount) {

@@ -8,8 +8,8 @@ ServerEvents.tags("worldgen/biome", (event) => {
   }
 
   // Outer End biomes
-  const outerEndBiomes = event.get('#minecraft:is_end').getObjectIds()
-  outerEndBiomes.remove('minecraft:the_end')
+  const outerEndBiomes = event.get('minecraft:is_end').getObjectIds()
+   .filter(id => String(id) !== 'minecraft:the_end')
 
   // We'll often be removing these biomes from tags because WWOO changes these biomes to be wasteland-esque
   const windsweptBiomesToRemove = [
@@ -412,94 +412,57 @@ ServerEvents.tags("worldgen/biome", (event) => {
   event.add('friendsandfoes:has_desert_mauler', '#c:is_desert')
   event.add('friendsandfoes:has_penguin', '#c:is_stony_shores')
 
-  // Fix Grim Kingdoms NML tags - some of the "nml:biome" tag entries have outdated biomes anyway,
-  // but the converted "nomansland:biome" tag entry won't break the tag (ty LMFT)
-  const grimKingdomsTagToFix = [
-    'grimkingdoms:blackridge_watch',
-    'grimkingdoms:blackridge_watch_taiga',
-    'grimkingdoms:blackwater',
-    'grimkingdoms:bramblepath',
-    'grimkingdoms:camp1',
-    'grimkingdoms:camp2',
-    'grimkingdoms:camp3',
-    'grimkingdoms:chillhall_plains_refuge',
-    'grimkingdoms:chill_hallmanor',
-    'grimkingdoms:decrown_monolith',
-    'grimkingdoms:decrown_monolith_taiga',
-    'grimkingdoms:east_spur_tower',
-    'grimkingdoms:eldermoor',
-    'grimkingdoms:frostbloom_bastion',
-    'grimkingdoms:frozen_onion_fort',
-    'grimkingdoms:frozen_onion_fort_taiga',
-    'grimkingdoms:glacierfall_keep',
-    'grimkingdoms:glacierfall_keep_plains',
-    'grimkingdoms:glimmervault_fortress',
-    'grimkingdoms:glimmervault_fortress_plains',
-    'grimkingdoms:gnome_tall_tower',
-    'grimkingdoms:gnome_tower',
-    'grimkingdoms:gnomish_hut',
-    'grimkingdoms:grain_sack_fort',
-    'grimkingdoms:grain_sack_hold',
-    'grimkingdoms:grain_sack_keep',
-    'grimkingdoms:high_spur_tower',
-    'grimkingdoms:long_pine_cabin',
-    'grimkingdoms:meadow_flower_ruin',
-    'grimkingdoms:meadow_ruin',
-    'grimkingdoms:mill_stone',
-    'grimkingdoms:nordic_cabin1',
-    'grimkingdoms:nordic_cabin2',
-    'grimkingdoms:nordic_cabin3',
-    'grimkingdoms:nordic_cabin4',
-    'grimkingdoms:north_spur_tower',
-    'grimkingdoms:old_timber_watch',
-    'grimkingdoms:pine_cabin',
-    'grimkingdoms:river_bend_watch',
-    'grimkingdoms:sandfell_outpost',
-    'grimkingdoms:secluded_cabin',
-    'grimkingdoms:shardspire_castle',
-    'grimkingdoms:ship2',
-    'grimkingdoms:ship3',
-    'grimkingdoms:ship4',
-    'grimkingdoms:ship5',
-    'grimkingdoms:ship6',
-    'grimkingdoms:ship7',
-    'grimkingdoms:ship8',
-    'grimkingdoms:ship9',
-    'grimkingdoms:ship10',
-    'grimkingdoms:ship11',
-    'grimkingdoms:ship12',    
-    'grimkingdoms:shipwreck1',
-    'grimkingdoms:silentgale_citadel',
-    'grimkingdoms:silentgale_citadel_plains',
-    'grimkingdoms:slate_needle',
-    'grimkingdoms:slate_thin_needle',
-    'grimkingdoms:snowgrave_citadel',
-    'grimkingdoms:south_spur_tower',
-    'grimkingdoms:spruce_needle',
-    'grimkingdoms:spruce_thin_needle',
-    'grimkingdoms:stonyfell_outpost',
-    'grimkingdoms:stonyfell_outpost_plains',
-    'grimkingdoms:thatch_outpost',
-    'grimkingdoms:thatch_roof',
-    'grimkingdoms:tor_tower',
-    'grimkingdoms:travelers_lodge',
-    'grimkingdoms:weathered_colosseum',
-    'grimkingdoms:west_spur_tower',
-    'grimkingdoms:whitewarden_keep',
-    'grimkingdoms:winterhold_citadel',
-    'grimkingdoms:winterhold_citadel_taiga',
-    'grimkingdoms:zweiberg',
-    'grimkingdoms:zweiberg_plains',
-    'grimkingdoms:zweiberg_taiga'
-  ]
-  grimKingdomsTagToFix.forEach(tagId => {
-    event.get(tagId).entries.forEach(e => {
-      // Change all the "nml:biome" tag entries to "nomansland:biome"
-      const match = String(e.entry()).match(/^(#?)nml:([^?]+)/)
-      if (match) 
-        event.add(tagId, `${match[1]}nomansland:${match[2]}`)
-    })
-  })
+  // Fix Grim Kingdoms biome tags using current No Man's Land biome IDs.
+  // The old nml: entries are optional; skip obsolete biomes with no current equivalent.
+  // Explicit additions avoid accessing KubeJS's internal tag entry list.
+  addBiomes([
+    'grim_kingdoms:blackridge_watch_taiga',
+    'grim_kingdoms:bramblepath',
+    'grim_kingdoms:decrown_monolith_taiga',
+    'grim_kingdoms:east_spur_tower',
+    'grim_kingdoms:frozen_onion_fort_taiga',
+    'grim_kingdoms:high_spur_tower',
+    'grim_kingdoms:long_pine_cabin',
+    'grim_kingdoms:north_spur_tower',
+    'grim_kingdoms:old_timber_watch',
+    'grim_kingdoms:pine_cabin',
+    'grim_kingdoms:secluded_cabin',
+    'grim_kingdoms:south_spur_tower',
+    'grim_kingdoms:spruce_needle',
+    'grim_kingdoms:spruce_thin_needle',
+    'grim_kingdoms:west_spur_tower',
+    'grim_kingdoms:winterhold_citadel_taiga',
+    'grim_kingdoms:zweiberg_taiga',
+  ], [
+    'nomansland:dark_taiga',
+  ])
+  addBiomes([
+    'grim_kingdoms:chillhall_plains_refuge',
+    'grim_kingdoms:eldermoor',
+    'grim_kingdoms:glacierfall_keep_plains',
+    'grim_kingdoms:glimmervault_fortress_plains',
+    'grim_kingdoms:gnomish_hut',
+    'grim_kingdoms:grain_sack_fort',
+    'grim_kingdoms:grain_sack_hold',
+    'grim_kingdoms:grain_sack_keep',
+    'grim_kingdoms:meadow_flower_ruin',
+    'grim_kingdoms:meadow_ruin',
+    'grim_kingdoms:mill_stone',
+    'grim_kingdoms:river_bend_watch',
+    'grim_kingdoms:silentgale_citadel_plains',
+    'grim_kingdoms:slate_needle',
+    'grim_kingdoms:slate_thin_needle',
+    'grim_kingdoms:stonyfell_outpost_plains',
+    'grim_kingdoms:thatch_outpost',
+    'grim_kingdoms:thatch_roof',
+    'grim_kingdoms:tor_tower',
+    'grim_kingdoms:weathered_colosseum',
+    'grim_kingdoms:zweiberg_plains',
+  ], [
+    'nomansland:lavender_field',
+    'nomansland:maple_forest',
+    'nomansland:prairie',
+  ])
 
   // Haunted Harvest
   event.add('hauntedharvest:has_abandoned_farm', '#c:is_plains')

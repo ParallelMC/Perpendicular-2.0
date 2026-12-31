@@ -1,0 +1,3 @@
+[general]
+    # Allow registered processing materials. Each form excludes the other family.
+    materialBlacklist = ["*", "iron", "gold", "copper", "zinc", "tin", "silver", "lead", "lithium", "nickel", "platinum", "bismuth", "palladium", "pendorite", "starmetal", "tungsten", "hellforged", "diamond", "emerald", "lapis", "redstone", "coal", "quartz", "ruby", "spinel", "turquoise", "azurite", "eudialyte", "zircon"]

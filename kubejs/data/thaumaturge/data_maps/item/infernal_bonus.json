@@ -1,0 +1,27 @@
+{
+  "values": {
+    "#c:ores/bismuth": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/bismuth"}],
+    "#c:ores/hellforged": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/hellforged"}],
+    "#c:ores/lithium": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/lithium"}],
+    "#c:ores/nickel": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/nickel"}],
+    "#c:ores/palladium": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/palladium"}],
+    "#c:ores/pendorite": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/pendorite"}],
+    "#c:ores/platinum": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/platinum"}],
+    "#c:ores/starmetal": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/starmetal"}],
+    "#c:ores/tungsten": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/tungsten"}],
+    "#c:ores/zinc": [{"chance": 0.33, "count": 2, "items": "#c:nuggets/zinc"}],
+    "#c:raw_materials/bismuth": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/bismuth"}],
+    "#c:raw_materials/hellforged": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/hellforged"}],
+    "#c:raw_materials/lead": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/lead"}],
+    "#c:raw_materials/lithium": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/lithium"}],
+    "#c:raw_materials/nickel": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/nickel"}],
+    "#c:raw_materials/palladium": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/palladium"}],
+    "#c:raw_materials/pendorite": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/pendorite"}],
+    "#c:raw_materials/platinum": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/platinum"}],
+    "#c:raw_materials/silver": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/silver"}],
+    "#c:raw_materials/starmetal": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/starmetal"}],
+    "#c:raw_materials/tin": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/tin"}],
+    "#c:raw_materials/tungsten": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/tungsten"}],
+    "#c:raw_materials/zinc": [{"chance": 0.33, "count": 1, "items": "#c:nuggets/zinc"}]
+  }
+}

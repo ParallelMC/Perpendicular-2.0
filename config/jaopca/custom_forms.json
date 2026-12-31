@@ -1,0 +1,12 @@
+[
+    {
+        "type": "item",
+        "name": "washed_ores",
+        "defaultMaterialBlacklist": ["diamond", "emerald", "lapis", "redstone", "coal", "quartz", "ruby", "spinel", "turquoise", "amber", "azurite", "eudialyte", "zircon"]
+    },
+    {
+        "type": "item",
+        "name": "gem_concentrates",
+        "defaultMaterialBlacklist": ["iron", "gold", "copper", "zinc", "tin", "silver", "lead", "lithium", "nickel", "platinum", "bismuth", "palladium", "pendorite", "starmetal", "tungsten", "hellforged", "amber"]
+    }
+]
