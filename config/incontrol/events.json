@@ -1,0 +1,110 @@
+[
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "vanilla_backport_copper_golem_instead"
+    },
+    "spawn": {
+      "mob": "minecraft:copper_golem",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "buzzier_bees_moobloom_instead"
+    },
+    "spawn": {
+      "mob": "buzzier_bees:moobloom",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "naturalist_piranha_instead"
+    },
+    "spawn": {
+      "mob": "naturalist:piranha",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "naturalist_starfish_instead"
+    },
+    "spawn": {
+      "mob": "naturalist:starfish",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "minecraft_turtle_instead"
+    },
+    "spawn": {
+      "mob": "minecraft:turtle",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "minecraft_dolphin_instead"
+    },
+    "spawn": {
+      "mob": "minecraft:dolphin",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "minecraft_tropical_fish_instead"
+    },
+    "spawn": {
+      "mob": "minecraft:tropical_fish",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "naturalist_seahorse_instead"
+    },
+    "spawn": {
+      "mob": "naturalist:seahorse",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  },
+  {
+    "on": "custom",
+    "parameters": {
+      "name": "naturalist_manatee_instead"
+    },
+    "spawn": {
+      "mob": "naturalist:manatee",
+      "mindistance": 0,
+      "maxdistance": 0,	  
+      "norestrictions": true
+    }
+  }
+]

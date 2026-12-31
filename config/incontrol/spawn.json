@@ -1,93 +1,113 @@
 [
   {
     "mob": [
-	  "friendsandfoes:crab",
-	  "quark:crab"
-	],
-    "result": "deny"
-  },
-  {
-    "mob": "friendsandfoes:glare",
-    "result": "deny"
-  },
-  {
-    "mob": "friendsandfoes:moobloom",
-    "result": "deny"
-  },
-  {
-    "mob": "naturalist:bass",
-    "result": "deny"
-  },
-  {
-    "mob": "nomansland:deer",
-    "result": "deny"
-  },
-  {
-    "mob": "naturalist:tortoise",
-    "result": "deny"
-  },
-  {
-    "mob": "naturalist:rat",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:piranha",
-    "result": "deny"
-  },
-  {
-    "mob": "crittersandcompanions:dragonfly",
-    "result": "deny"
-  },
-  {
-    "mob": "naturalist:snail",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:starfish",
-    "result": "deny"
-  },
-  {
-    "mob": "naturalist:mole",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:turtle",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:dolphin",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:tropical_fish",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:seahorse",
-    "result": "deny"
-  },
-  {
-    "mob": "tropicraft:manatee",
-    "result": "deny"
-  },
-  {
-    "mob": [
 	  "caverns_and_chasms:copper_golem",
       "caverns_and_chasms:oxidized_copper_golem",
       "friendsandfoes:copper_golem"
 	],
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "vanilla_backport_copper_golem_instead"
+  },
+  {
+    "mob": [
+	  "friendsandfoes:crab",
+	  "quark:crab"
+	],
+	"when": "onjoin",
     "result": "deny"
   },
   {
-    "mob": "naturalist:butterfly",
+    "mob": "friendsandfoes:glare",
+	"when": "onjoin",
     "result": "deny"
+  },
+  {
+    "mob": "friendsandfoes:moobloom",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "buzzier_bees_moobloom_instead"
+  },
+  {
+    "mob": "naturalist:bass",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "nomansland:deer",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:tortoise",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:rat",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:piranha",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "naturalist_piranha_instead"
+  },
+  {
+    "mob": "naturalist:dragonfly",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "naturalist:snail",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:starfish",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "naturalist_starfish_instead"
+  },
+  {
+    "mob": "naturalist:mole",
+	"when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "tropicraft:turtle",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "minecraft_turtle_instead"
+  },
+  {
+    "mob": "tropicraft:dolphin",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "minecraft_dolphin_instead"
+  },
+  {
+    "mob": "tropicraft:tropical_fish",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "minecraft_tropical_fish_instead"
+  },
+  {
+    "mob": "tropicraft:seahorse",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "naturalist_seahorse_instead"
+  },
+  {
+    "mob": "tropicraft:manatee",
+	"when": "onjoin",
+    "result": "deny_with_actions",
+    "customevent": "naturalist_manatee_instead"
   },
   {
     "mob": "upgrade_aquatic:nautilus",
-    "result": "deny"
-  },
-  {
-    "mob": "friendsandfoes:penguin",
+	"when": "onjoin",
     "result": "deny"
   }
 ]
