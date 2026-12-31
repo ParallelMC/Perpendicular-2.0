@@ -210,6 +210,7 @@ ServerEvents.tags("worldgen/biome", (event) => {
 
   // Add Neapolitan plants to more biomes
   event.add('neapolitan:has_feature/banana_plant/rare', 'nomansland:tropical_beach')
+  event.add('neapolitan:has_feature/banana_plant/uncommon', 'nomansland:bayou')
   event.add('neapolitan:has_feature/adzuki_sprouts', [
     'minecraft:dappled_forest',
     "nomansland:autumnal_forest",
