@@ -23,9 +23,8 @@ ServerEvents.tags('block', event => {
             if (selector instanceof RegExp) {
                 registered.forEach(id => { if (selector.test(id)) add(id); });
             } else if (selector.startsWith('#')) {
-                const source = selector.slice(1);
-                if (!availableTags.size || availableTags.has(source)) {
-                    event.get(source).getObjectIds().forEach(id => add(String(id)));
+                if (!availableTags.size || availableTags.has(selector.slice(1))) {
+                    event.get(selector.slice(1)).getObjectIds().forEach(id => add(String(id)));
                 }
             } else {
                 add(selector);

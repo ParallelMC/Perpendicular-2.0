@@ -81,7 +81,7 @@ ServerEvents.tags('block', event => {
     ]);
 
     // Stone blocks for the Quarry Bee
-    event.add('productivebees:block/quarry', [
+    event.add('productivebees:flowers/quarry', [
         'architects_palette:craterstone',
         'architects_palette:moonshale',
         'architects_palette:moonstone',
