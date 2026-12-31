@@ -1,13 +1,13 @@
 name = "Rubinated Nether"
-filename = "rubinated_nether-2.0.1b.jar"
+filename = "rubinated_nether-3.0.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3b5935cd65227d51a3c881646299ab25b091ebdc"
+hash = "a622d4b4b2b9c6010b0b1701b179cc14ce10b4ec"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7317449
+file-id = 10119512
 project-id = 1096362

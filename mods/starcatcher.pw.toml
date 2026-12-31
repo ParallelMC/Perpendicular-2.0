@@ -1,13 +1,13 @@
 name = "Starcatcher"
-filename = "starcatcher-4.4-NEOFORGE-1.21.1.jar"
+filename = "starcatcher-6.5-NEOFORGE-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "160a6fd24a4dac04a9185efeb261cd8846895dcc"
+hash = "646573224f4ca073c2281f31972857f360ebe8c1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9977788
+file-id = 10747190
 project-id = 1357603

@@ -1,13 +1,13 @@
 name = "Icy's Better Horses"
-filename = "icys-better-horses-2.1.8-neo-1.21.1.jar"
+filename = "icys-better-horses-2.5.1-neo-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5f99273b490a8e7f1626780819d72fcff5fef60e"
+hash = "59d442792fa0d3768716c783dd30d1ca54138378"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9361624
+file-id = 10690166
 project-id = 1527172

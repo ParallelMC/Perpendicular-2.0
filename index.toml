@@ -3266,7 +3266,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+hash = "84bb1c9bde75416ec6299067c47953e30f2475d717aa9c85af1f9e548d32278e"
 metafile = true
 
 [[files]]
@@ -4271,7 +4271,12 @@ metafile = true
 
 [[files]]
 file = "mods/icys-better-horses.pw.toml"
-hash = "9c5890f136a45378dcee918a23b3e78466ad74323115c2758d4d81c8e4e3d32d"
+hash = "f9b430494083b4cae4c56ed9546ff0b42a0e4784264cabbc8577f37d723fec7f"
+metafile = true
+
+[[files]]
+file = "mods/icys-lib.pw.toml"
+hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
@@ -4616,7 +4621,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "3203dddb4424b7f55a499831dc5517886e0061fc2c9aa7aedb908e32eeb3357b"
+hash = "3fdf6a428a9a85e629d29c057389a4e57f92acf0412953c9f9426a10bff068fe"
 metafile = true
 
 [[files]]
@@ -4671,7 +4676,7 @@ metafile = true
 
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
-hash = "4d4b3476c2f5770aeb002a5f87a9a59f7655fff4d4e300eed4cbbd9e39b755bd"
+hash = "966f66f406b1a504dac09aee9b70398b218bc187821e64bf30341b70cceb29e6"
 metafile = true
 
 [[files]]
@@ -4956,7 +4961,7 @@ metafile = true
 
 [[files]]
 file = "mods/rubinated-nether.pw.toml"
-hash = "1acf6a187d44f229cde95ebc54e124d60708bf92f8721668c4190b7f0ff83ed0"
+hash = "8827e400628fd3cf8b00710767aa3c0a2777ffb30105b4dfed0c82aa50635751"
 metafile = true
 
 [[files]]
@@ -5151,7 +5156,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "fdd9642fadb80adb03c9f47dfe773682c15d60c78b7677dbd9d337017d0ceb93"
+hash = "6629c4a15204274d1e660931e35d93837f75ec7357253afac4d0d8b4df489843"
 metafile = true
 
 [[files]]
