@@ -2262,15 +2262,15 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/aether/ambrosium.json"
-hash = "897fa0a4e2667ef92cdf9847f3488d60c87e1a0051f4eeb1684fe3f981bfc2b4"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/aether/gravitite.json"
-hash = "e4d24bb87d8cd10336ddbd88015654b0d78f3e72b5f9e36025a79d2e189ece4c"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/aether/zanite.json"
-hash = "997cf8a8cb2ac11893fd2187587587c5fb6ae2b35d43e464dfcc7a3d36764a78"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/alloys/brass.json"
@@ -2350,10 +2350,6 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/enderio/vibrant_alloy.json"
-hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
-
-[[files]]
-file = "kubejs/data/productivebees/productivebees/experience.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
@@ -2474,19 +2470,15 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/tropicraft/azurite.json"
-hash = "6e909545edd2337c2ec020eb2102315b6b10f5003da891d94738322501906082"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/tropicraft/eudialyte.json"
-hash = "8f3b937c1503488875bd57824d9dbab9613c6263de1c5cd9ada65fa1b412de39"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/tropicraft/shaka.json"
-hash = "e96d24bcd1b7222e1cd96ce7e18e80bc0abfb26f710d3768cf9bab90a0c229ca"
-
-[[files]]
-file = "kubejs/data/productivebees/productivebees/wanna.json"
-hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/ratatouille/kubejs/recipe_components.json"
