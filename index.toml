@@ -2657,6 +2657,10 @@ file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
 hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
 
 [[files]]
+file = "kubejs/data/spectrum/loot_modifiers/trophy_hunter.json"
+hash = "8c6a179cab6c03913e6f86b42e8bacdbd6632e8d9fe512323ca347263a1bafbd"
+
+[[files]]
 file = "kubejs/data/spectrum/separated_leaves/black.json"
 hash = "3396c80d8688e610b47c5178e3e5ba95ae4797e0cf5478f4873fbecb7b07d784"
 
