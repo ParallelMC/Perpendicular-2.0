@@ -3646,6 +3646,11 @@ hash = "f57e49c9f51ad7cc781f912f27c59a8d8cb165088c67ae832c87b40344d76445"
 metafile = true
 
 [[files]]
+file = "mods/chunky-pregenerator-forge.pw.toml"
+hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
+metafile = true
+
+[[files]]
 file = "mods/cleardespawn-neoforge.pw.toml"
 hash = "64fb336b2e083bd71c3b0a8f146597957e7faa99c51a0f8dff968d307d7fb820"
 metafile = true
