@@ -1,0 +1,86 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_rec_perp2"
+	group: ""
+	id: "49C73F201B67B2BC"
+	images: [
+		{
+			height: 50.0d
+			id: "06B7F6C451D19ED2"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "728B5AD9EE94EA84"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "2DFC9BEA8E0A5968"
+			image: "prep:textures/mvp/rec_perp2.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "599A97B62647DAF9"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "7A99B1B6DC8626C1"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 8.675451d
+			y: -6.360755d
+		}
+		{
+			click_action: "open_quest:6533078A9F310498"
+			height: 0.796069d
+			id: "73E8058ADBA1359A"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.506099d
+			x: -6.286502d
+			y: -5.64998d
+		}
+		{
+			click_action: "open_quest:6533078A9F310498"
+			height: 0.72973d
+			id: "0BE18F769661F701"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [ ]
+}

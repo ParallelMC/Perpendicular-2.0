@@ -6,17 +6,8 @@
 	id: "653D522198C45CD6"
 	images: [
 		{
-			click: "#5C18F67189D50848"
-			height: 1.0d
-			hover: ["GO TO QUEST!"]
-			image: "create:block/andesite_door_bottom"
-			rotation: 0.0d
-			width: 1.0d
-			x: -0.5d
-			y: -0.5d
-		}
-		{
 			height: 27.0d
+			id: "4D7D164D1F3A505F"
 			image: "prep:textures/init.png"
 			rotation: 0.0d
 			width: 27.0d
@@ -24,13 +15,26 @@
 			y: -0.7142857142857082d
 		}
 		{
-			height: 50.0d
-			image: "ae2:textures/patchouli/patchouli_filler.png"
+			height: 55.0d
+			id: "25BC46860472A323"
+			image: "tfmg:block/aluminum_frame"
 			order: -1
 			rotation: 0.0d
-			width: 50.0d
-			x: -2.0d
-			y: -0.5d
+			width: 55.0d
+			x: -2.357143d
+			y: -0.803571d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			dependency: "2EE875409D935832"
+			height: 15.65602d
+			id: "371DD5D1FD585D2E"
+			image: "prep:textures/mvp/linked.apng.png"
+			order: 2
+			rotation: 0.0d
+			width: 19.559055d
+			x: -2.617146d
+			y: -2.647596d
 		}
 	]
 	order_index: 0
@@ -38,6 +42,7 @@
 	quests: [
 		{
 			dependencies: ["4BBACB2DACAC81C6"]
+			disable_toast: true
 			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -46,15 +51,15 @@
 			id: "2EE875409D935832"
 			rewards: [
 				{
-					auto: "enabled"
-					command: "/ftbquests change_progress @p reset 4BBACB2DACAC81C6"
+					auto: "no_toast"
+					command: "/intro leave"
 					id: "6E742BDC9C586BD6"
 					permission_level: 2
 					silent: true
 					type: "command"
 				}
 				{
-					auto: "enabled"
+					auto: "no_toast"
 					command: "/ftbquests change_progress @p complete 50FCA7282E0216CD"
 					id: "4610103A57346151"
 					permission_level: 2
@@ -63,16 +68,11 @@
 				}
 			]
 			shape: "none"
-			tasks: [
-				{
-					id: "47FBAA4BBF5DFAA8"
-					type: "checkmark"
-				}
-				{
-					id: "574C5B0B4DC08DC6"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				disable_toast: true
+				id: "47FBAA4BBF5DFAA8"
+				type: "checkmark"
+			}]
 			x: 4.142857142857153d
 			y: 4.321428571428562d
 		}
@@ -91,42 +91,10 @@
 			}
 			id: "4BBACB2DACAC81C6"
 			invisible: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/spawnpoint @p 104 -58 100"
-					id: "59BF2F5DC3F3A72F"
-					ignore_reward_blocking: true
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/tp @p 104 -58 100"
-					id: "22BD4258D6950FFA"
-					ignore_reward_blocking: true
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
 			tasks: [{
-				dimension: "minecraft:overworld"
 				disable_toast: true
 				id: "3959B297EC8A4175"
-				ignore_dimension: false
-				position: [I;
-					100
-					-58
-					100
-				]
-				size: [I;
-					1
-					1
-					1
-				]
-				type: "location"
+				type: "custom"
 			}]
 			x: 4.142857142857153d
 			y: 2.892857142857146d

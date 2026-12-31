@@ -1,0 +1,339 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_inbox1"
+	group: "4457B817DDF59489"
+	id: "62EA6C4CC80A2B1D"
+	images: [
+		{
+			height: 50.0d
+			id: "28F41A7BC178AA68"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "02FF5589E71AF959"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "5CB105425629AAD7"
+			image: "prep:textures/mvp/inbox1.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "54B1682B4F35E6DB"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "3CFCC40846E0CDAD"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 8.675451d
+			y: -6.360755d
+		}
+		{
+			click_action: "open_quest:62EA6C4CC80A2B1D"
+			height: 0.72973d
+			id: "418FEA62316F70FE"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:4D67E093A092F5AD"
+			dependency: "3CBA9FCC4BC7D4F6"
+			height: 3.58231d
+			id: "4CB24987E162399A"
+			image: "prep:textures/mvp/env_welcome_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: -6.006856d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:4D67E093A092F5AD"
+			dependency: "6821C2F28909970B"
+			height: 3.58231d
+			id: "14EE1CC2C0DF9891"
+			image: "prep:textures/mvp/env_welcome_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: -6.006856d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:717EEE09A234C692"
+			dependency: "3F735068B587F5EC"
+			height: 3.58231d
+			id: "65BE2F543370A9C4"
+			image: "prep:textures/mvp/env_things_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: -3.29948d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:717EEE09A234C692"
+			dependency: "64736CDC53917448"
+			height: 3.58231d
+			id: "2C5370418D7CECD7"
+			image: "prep:textures/mvp/env_things_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: -3.29948d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:6857F9C018F449DF"
+			dependency: "024A9A2FEA702972"
+			height: 3.58231d
+			id: "587B972DAE4BB306"
+			image: "prep:textures/mvp/env_jn_link_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: -0.592105d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:6857F9C018F449DF"
+			dependency: "44DACF482DAEEDA4"
+			height: 3.58231d
+			id: "13E375962E899543"
+			image: "prep:textures/mvp/env_jn_link_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: -0.592105d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:6244E0873BE6F530"
+			dependency: "33DE65C3B3626F17"
+			height: 3.58231d
+			id: "56229DF4B283B18E"
+			image: "prep:textures/mvp/env_jn_silence_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: 2.115271d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:6244E0873BE6F530"
+			dependency: "2DC1D3C0810BDE2B"
+			height: 3.58231d
+			id: "3D6AEB95CFE1DD37"
+			image: "prep:textures/mvp/env_jn_silence_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: 2.115271d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:521082E9B5533411"
+			dependency: "6B8DF944DC73848B"
+			height: 3.58231d
+			id: "7870AB25E3F1E9B7"
+			image: "prep:textures/mvp/env_jn_alive_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: 4.822647d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:521082E9B5533411"
+			dependency: "4F487C8E2729A842"
+			height: 3.58231d
+			id: "13ECEDCEDC6B22D7"
+			image: "prep:textures/mvp/env_jn_alive_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: 4.822647d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:47E120C32612FA4B"
+			dependency: "3B1748B70E88131A"
+			height: 3.58231d
+			id: "184EB0A0BFEB3228"
+			image: "prep:textures/mvp/env_lane_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: 7.530023d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:47E120C32612FA4B"
+			dependency: "38A0FE04FC510E60"
+			height: 3.58231d
+			id: "0C9DF2BFB80CB0E5"
+			image: "prep:textures/mvp/env_lane_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: 7.530023d
+			y: -2.664722d
+		}
+		{
+			click_action: "open_quest:74ADBD1A7E6EBCC1"
+			dependency: "23CE7B242CF97BC1"
+			height: 3.58231d
+			id: "27941717EC54584F"
+			image: "prep:textures/mvp/env_tutorial_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: -6.006856d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:74ADBD1A7E6EBCC1"
+			dependency: "3F629D448FB4EDF7"
+			height: 3.58231d
+			id: "2000CA171DD2C58A"
+			image: "prep:textures/mvp/env_tutorial_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: -6.006856d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:3FC7213A3026B6E4"
+			dependency: "33A3B09CDBF7A905"
+			height: 3.58231d
+			id: "3843C86DF8259AA1"
+			image: "prep:textures/mvp/env_hintinfo_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: -3.29948d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:3FC7213A3026B6E4"
+			dependency: "6EFDC13A49C15EF8"
+			height: 3.58231d
+			id: "04AE8F366B2EB31D"
+			image: "prep:textures/mvp/env_hintinfo_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: -3.29948d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:44A2BD7A1E8BEBAA"
+			dependency: "3F70175A024C1D16"
+			height: 3.58231d
+			id: "52A50D62381DBDE4"
+			image: "prep:textures/mvp/env_supply_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: -0.592105d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:44A2BD7A1E8BEBAA"
+			dependency: "77061D4FBE5B0AD1"
+			height: 3.58231d
+			id: "011E4BB7CE3DF491"
+			image: "prep:textures/mvp/env_supply_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: -0.592105d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:7C22389A0A8A5810"
+			dependency: "118E9083640BDFE1"
+			height: 3.58231d
+			id: "441E9387FA28BB2D"
+			image: "prep:textures/mvp/env_currency_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: 2.115271d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:7C22389A0A8A5810"
+			dependency: "56CD4A11DE9E87EB"
+			height: 3.58231d
+			id: "3C3E0E9464187A5C"
+			image: "prep:textures/mvp/env_currency_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: 2.115271d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:1E83179067848C5E"
+			dependency: "76C9AEEBDE0971E3"
+			height: 3.58231d
+			id: "6EDB550B1A41C39A"
+			image: "prep:textures/mvp/env_feat_backpack_new.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.03712d
+			x: 4.822647d
+			y: 0.491123d
+		}
+		{
+			click_action: "open_quest:1E83179067848C5E"
+			dependency: "328151F0AA3C7B92"
+			height: 3.58231d
+			id: "75DE2932B3824B7A"
+			image: "prep:textures/mvp/env_feat_backpack_read.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.03712d
+			x: 4.822647d
+			y: 0.491123d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

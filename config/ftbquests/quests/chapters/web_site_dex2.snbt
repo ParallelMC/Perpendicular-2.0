@@ -1,0 +1,224 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_dex2"
+	group: "6972C8DBAD1E4CB3"
+	id: "726F45600A760755"
+	images: [
+		{
+			height: 50.0d
+			id: "57120B6EA57A17F6"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "6D2147220421EBA2"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "696DA1D3B14FC9D4"
+			image: "prep:textures/sites/site_dex_2.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "1BB899919BFDC8B4"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "494361C5BFCAF699"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:51761E2972DAF613"
+			height: 0.663391d
+			id: "7B3CC9B9FBD61B68"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 1.061425d
+			id: "4D598BA2D06F41FE"
+			image: "prep:textures/sites/gif/dex_down.apng.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.457818d
+			x: 0.605389d
+			y: 4.101863d
+		}
+		{
+			height: 1.061425d
+			id: "21943E5A4B2521DA"
+			image: "prep:textures/sites/gif/dex_up.apng.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.457818d
+			x: 0.605389d
+			y: -3.858825d
+		}
+		{
+			click_action: "open_quest:149E277A70B7222F"
+			height: 0.995086d
+			id: "712F936DC5689346"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.130484d
+			x: 6.670952d
+			y: 5.011656d
+		}
+		{
+			click_action: "open_quest:3840E829F12C6FEF"
+			height: 1.061425d
+			id: "4F2969B76734F68E"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.457818d
+			x: 0.605389d
+			y: 4.101863d
+		}
+		{
+			click_action: "open_quest:51761E2972DAF613"
+			height: 1.061425d
+			id: "6E02F4EFE76F2E1F"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.457818d
+			x: 0.605389d
+			y: -3.858825d
+		}
+		{
+			click_action: "open_quest:77317E5E39376CDA"
+			height: 0.862408d
+			id: "108A89F5136F191E"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: -3.119618d
+		}
+		{
+			click_action: "open_quest:3A72133A071855AC"
+			height: 0.862408d
+			id: "4653A83A073B619E"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: -2.323549d
+		}
+		{
+			click_action: "open_quest:34C4B430B425AC2A"
+			height: 0.862408d
+			id: "6B09CBAFD861CDFB"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: -1.527480d
+		}
+		{
+			click_action: "open_quest:08657BD35B5BEC5D"
+			height: 0.862408d
+			id: "0C7464BBAAC1CBDC"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: -0.731412d
+		}
+		{
+			click_action: "open_quest:4F7F2F491FCA9238"
+			height: 0.862408d
+			id: "329BCD99C1910038"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: 0.064657d
+		}
+		{
+			click_action: "open_quest:457608EBBEDB2BEE"
+			height: 0.862408d
+			id: "238F386C88BDB43C"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: 0.860726d
+		}
+		{
+			click_action: "open_quest:3A0B4DC6E1E87C44"
+			height: 0.862408d
+			id: "227196483C8D9922"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: 1.656795d
+		}
+		{
+			click_action: "open_quest:4403879A1E561047"
+			height: 0.862408d
+			id: "7FD5F03AE137AA70"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: 2.452864d
+		}
+		{
+			click_action: "open_quest:241E393B3EFFDB7B"
+			height: 0.862408d
+			id: "40402DCB40807217"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 12.148481d
+			x: -1.607371d
+			y: 3.248932d
+		}
+	]
+	order_index: 70
+	quest_links: [ ]
+	quests: [ ]
+}

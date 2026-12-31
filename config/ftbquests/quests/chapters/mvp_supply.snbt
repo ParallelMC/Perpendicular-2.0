@@ -1,0 +1,204 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_supply"
+	group: "4457B817DDF59489"
+	id: "67275D96FA8EB061"
+	images: [
+		{
+			height: 50.0d
+			id: "4EC7190133B6CE34"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "251D69E9084F776D"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "47F15D0C27BBB324"
+			image: "prep:textures/mvp/supply.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "402E208E456E8B37"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "6C3C977F2C2DAE45"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 3.468959d
+			y: -1.356894d
+		}
+		{
+			click_action: "open_quest:67275D96FA8EB061"
+			height: 0.72973d
+			id: "79AB6F0DA097E277"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+		{
+			dependency: "778417260BB5CDD9"
+			height: 1.260442d
+			id: "4738BE9A5A7F6C52"
+			image: "prep:textures/mvp/supply_claimed.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.074241d
+			x: 0.709518d
+			y: -0.219653d
+		}
+		{
+			click_action: "open_quest:4760BEF7542EE4FC"
+			height: 1.0d
+			id: "00FB42728101A29A"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.115646d
+			y: -5.979592d
+		}
+		{
+			click_action: "open_quest:62EA6C4CC80A2B1D"
+			height: 1.0d
+			id: "7F8412C3514288A0"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.108844d
+			y: 0.129252d
+		}
+		{
+			click_action: "open_quest:16DA9488D0A74256"
+			height: 1.0d
+			id: "4700EDC39027A9E2"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.061224d
+			y: 3.176871d
+		}
+		{
+			click_action: "open_quest:46A4CD7AA9796C74"
+			height: 1.0d
+			id: "14909D323136A264"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.29932d
+			y: -5.918367d
+		}
+		{
+			click_action: "open_quest:201F5F590C164C73"
+			height: 1.0d
+			id: "7FF3FF3018E0673D"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.29932d
+			y: -2.918367d
+		}
+		{
+			click_action: "open_quest:6533078A9F310498"
+			height: 2.520885d
+			id: "32340D89A2FED578"
+			image: ""
+			rotation: 0.0d
+			width: 2.125984d
+			x: -3.377578d
+			y: 0.206812d
+		}
+		{
+			dependency: "36BA81F276B71A34"
+			height: 0.563882d
+			id: "366A78782E47A9F5"
+			image: "prep:textures/mvp/unread_dot.png"
+			order: 5
+			rotation: 0.0d
+			width: 0.51631d
+			x: -5.590337d
+			y: -0.532394d
+		}
+		{
+			click_action: "open_quest:67275D96FA8EB061"
+			dependency: "3F70175A024C1D16"
+			height: 2.255528d
+			id: "0669BC9A2BB9E7D6"
+			image: "prep:textures/mvp/supply_icon.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.429696d
+			x: -3.377578d
+			y: 3.391088d
+		}
+	]
+	order_index: 13
+	quest_links: [{
+		id: "6408BDF25C030648"
+		linked_quest: "243CCC4BFAE490EA"
+		x: 7.809524d
+		y: 3.190476d
+	}]
+	quests: [{
+		dependencies: ["3F70175A024C1D16"]
+		disable_toast: true
+		entity_vis_size: 1.0f
+		hide_dependency_lines: true
+		hide_dependent_lines: true
+		icon: {
+			components: {
+				"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+			}
+			id: "ftbquests:custom_icon"
+		}
+		id: "778417260BB5CDD9"
+		rewards: [{
+			auto: "no_toast"
+			count: 8
+			id: "5082701D1916CFCA"
+			item: {
+				count: 1
+				id: "prep:token"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			id: "582F696537103A71"
+			type: "checkmark"
+		}]
+		x: 0.709518d
+		y: -0.219653d
+	}]
+}

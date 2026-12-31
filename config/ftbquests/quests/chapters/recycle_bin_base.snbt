@@ -8,6 +8,7 @@
 	images: [
 		{
 			height: 50.0d
+			id: "129F6E4FE5C74B42"
 			image: "ae2:part/formation_plane_on"
 			order: -1
 			rotation: 0.0d
@@ -17,7 +18,8 @@
 		}
 		{
 			height: 27.0d
-			image: "prep:textures/recyclebin-base.png"
+			id: "3DB6D42F4EFCEC7B"
+			image: "prep:textures/mvp/recyclebin.png"
 			rotation: 0.0d
 			width: 27.0d
 			x: 0.904761904761898d
@@ -25,6 +27,7 @@
 		}
 		{
 			height: 55.0d
+			id: "3CD46D7E876AE550"
 			image: "tfmg:block/aluminum_frame"
 			order: -1
 			rotation: 0.0d
@@ -33,12 +36,9 @@
 			y: 1.738095238095255d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 1.0d
-			hover: [
-				"Start"
-				"(Back to desktop)"
-			]
+			id: "3586ABCF4990117F"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -46,14 +46,58 @@
 			y: 6.462585034013621d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 0.5d
-			hover: ["Close"]
+			id: "4DF2D5570CFF5423"
 			image: ""
 			rotation: 0.0d
 			width: 0.5d
 			x: 7.190476190476176d
 			y: -5.190476190476176d
+		}
+		{
+			click_action: "open_quest:35529240BA335EC6"
+			height: 0.597052d
+			id: "69911FF575A9DA5A"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 3.705287d
+			x: -4.627136d
+			y: -3.375497d
+		}
+		{
+			click_action: "open_quest:45685B3EDCF5B9C8"
+			height: 0.597052d
+			id: "416ED0C9B92EDDE5"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 3.705287d
+			x: -4.627136d
+			y: -2.835308d
+		}
+		{
+			click_action: "open_quest:50A82380C34F234F"
+			height: 0.597052d
+			id: "54B057F8A99D8B91"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 3.705287d
+			x: -4.627136d
+			y: -2.295118d
+		}
+		{
+			click_action: "open_quest:6E447E1B4ABA1A0C"
+			height: 0.597052d
+			id: "2AF6D1764085DC65"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 3.705287d
+			x: -4.627136d
+			y: -1.754929d
 		}
 	]
 	order_index: 0
