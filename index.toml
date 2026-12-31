@@ -1286,7 +1286,7 @@ hash = "80cb259a9316bfbb2d1186d5d54a9f20f84bd7872cc30e9b3036a3c7524378cb"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/grove.json"
-hash = "2bd8d13efc0050c63cce77e712e22c18e0d4cf88d31d7efba47d02952402bc9b"
+hash = "1f6e13148aaa2cfa966f6f6b88bc21b21709e138571473dc9a65ef095c85a909"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/ice_spikes.json"
@@ -1335,6 +1335,10 @@ hash = "86e2de67c6a68394992675d80bcf421cb55bbb1ca64e0e51b2aeb5c053f2f90f"
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/old_growth_spruce_taiga.json"
 hash = "43caf9b799de874efc6a74dda54e9f74076a583fb8322aa7e3f0bdd1be23fdfa"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/pale_garden.json"
+hash = "126a697f6e3263458427597581f8ac1c9edbc20fff4a5daed53a3fd808064052"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/plains.json"
@@ -3083,10 +3087,6 @@ hash = "98f9eb7f8e048d6db194d3db849fbac4e66da82c9c32866e36191b05e33e8d1e"
 [[files]]
 file = "kubejs/data/wwoo/separated_leaves/scrub.json"
 hash = "90d1729d296e5561a46fcaaa9b059fc050314fbc7944d038631b0050a3fed209"
-
-[[files]]
-file = "kubejs/data/wythers/worldgen/configured_feature/vegetation/tree/ancient_dark_oak.json"
-hash = "90c3a5dfbaaf5fd0a2e3730eec2b4593a396f837c9d421606ada63cd8127e1dc"
 
 [[files]]
 file = "kubejs/package.json"
