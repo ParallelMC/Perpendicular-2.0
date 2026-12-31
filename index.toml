@@ -570,7 +570,7 @@ hash = "320c59fc81befb2c2841b7e6e12854ec6ee2290eed187744eadb3e78036e06f1"
 
 [[files]]
 file = "kubejs/assets/perpendicular/lang/en_us.json"
-hash = "aeb1bd2837f88664764286676d8eec4de4e9e983d8d31ab9b94b99e21c5e4ab2"
+hash = "9c77aeacd754cf64354cb05e81c21f7638c2b012179216fa06bc6f87e6b20f8c"
 
 [[files]]
 file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
@@ -3250,12 +3250,28 @@ file = "kubejs/server_scripts/tags/tooltip_assignments.js"
 hash = "6bda6ef086375743c30403f73df7f4fad70f1922515df527cbc6b3265d21be7d"
 
 [[files]]
-file = "kubejs/startup_scripts/aether_concentrates.js"
+file = "kubejs/startup_scripts/eccentric_tome.js"
+hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
+
+[[files]]
+file = "kubejs/startup_scripts/items/aether_concentrates.js"
 hash = "940190e34bb5195f5c4ef6f0c34ca56c48878b367ec6caa5a99ae068d596f90a"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
 hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
+
+[[files]]
+file = "kubejs/startup_scripts/items/gliding_potion.js"
+hash = "ce86ba747f3248aab5a6013a1a940cae6cc975528d71c36462cc9c30e3c6c181"
+
+[[files]]
+file = "kubejs/startup_scripts/items/gravity_potions.js"
+hash = "9cbc065d843cd0b81cb61364436a3ded95eff7aeb7090009d12040b6dd094058"
+
+[[files]]
+file = "kubejs/startup_scripts/items/rewind_potion.js"
+hash = "6fe5d58ca431a11969fbec5f03771af42d36364de9be5c38714f97d6d9995739"
 
 [[files]]
 file = "kubejs/startup_scripts/villager_trades.js"
