@@ -78,7 +78,7 @@ hash = "7173b7767a7936bafc649168a17abac22a89061331471aebdbfa9ad77af21e3b"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "14deff04e2067a4a36af2780dfa8661ebfdfd46798df0ef02232de78b33b8f2a"
+hash = "7aa9f35046149767eaadc24209ffe743b96a8c41165c2790eacf1fc9fbf42f9b"
 
 [[files]]
 file = "config/bcc-common.toml"
