@@ -137,6 +137,10 @@ file = "config/eccentrictome-common.toml"
 hash = "b1a0c3d3ff0b47cf2dfd75d14726eedcb9ce4ff51b35999f6f6a1952e187b2eb"
 
 [[files]]
+file = "config/elytra-trims.json"
+hash = "351f4e4bf99a8b16d6ac9ffe99db066e18744bd3579a7fd855afe086d3eef1ee"
+
+[[files]]
 file = "config/elytra-tuning.json"
 hash = "a2884238eb8afbfcc48dc939cda2398c62ff323462f13dccd66a712b3045c8d0"
 
