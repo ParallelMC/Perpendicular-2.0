@@ -1778,6 +1778,54 @@ file = "kubejs/data/nomansland/worldgen/structure/small_dungeon.json"
 hash = "12507e3d8ef7b07de389f198356d7d59234f3f8903f0bc51ebdb0c482ee7a25e"
 
 [[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_lesser_meat.json"
+hash = "ecd75dc5124bb40c72fed78043afadc063f8e4e809cedc3617b0efb4ab5218b5"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_raw_trash.json"
+hash = "f73d2805d4a37cee5ed0f5211437a95c5fe3aa996ac28b4fea99d123110163b9"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_raw_vegitarian.json"
+hash = "65f6370bee0c8518ebef5143cc8d2e190dd07fcaf68fcbe2b5b8e0de2eb02c40"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_raw_weaponry.json"
+hash = "4981864091e465a249956cbac9780469646740ddac31373b052d84155b968a7e"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_1.json"
+hash = "b0d7403bf275feb8c8566329d3dc3995c994c52dddbfeff8e53155d1488f9eff"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_2.json"
+hash = "86ef7594720c1ad527f81f8b7aa7e828505cf9a05f6cd284b62f482dcac4eeed"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_3.json"
+hash = "b9ff9b09680d69e38502ff81a5e2ae7e12d122d4ef0c6a441b01173670b8e4fb"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_4.json"
+hash = "6b890abec0238b56b64026ab81bce9c12f613781dd0134398b79597b0e888c3e"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_5.json"
+hash = "5ceb1893cf829f16b06d5858f51ad01c3a07a3b7c0af11ea5453a96b1fb228ca"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_6.json"
+hash = "f7748f49c613c3b61534bf16c791aea9e552252b9f3a3a61e49bb372b97614a4"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/chests/ruin_loot_7.json"
+hash = "e572b935537e827137e6acf1eaec442cb975f1bbda7a8d0e78879f00fe4fa81e"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/pots/pot_piglins.json"
+hash = "b2e3a5022030f48fb0cb3d260518de3400e7faa156567095d5a799d758788664"
+
+[[files]]
 file = "kubejs/data/nova_structures/worldgen/structure/firewatch_tower_jungle.json"
 hash = "78de203cc1a99c0c0d6ab4d6bb37e434b4e77fbbe0bc88f0e3193f1d9954ec77"
 
