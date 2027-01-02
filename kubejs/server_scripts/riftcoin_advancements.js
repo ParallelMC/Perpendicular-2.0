@@ -1,8 +1,8 @@
 // Amounts in copper at the pack's 10:1 exchange rates. An override replaces
 // the default (including large rewards). Set an ID to 0 to exclude it.
-const riftAdvRates = { task: 3, goal: 50, challenge: 100 }
+const riftAdvRates = { task: 5, goal: 50, challenge: 100 }
 const riftAdvOverrides = {
-    'aether:aether_sleep': 3,
+    'aether:aether_sleep': 5,
     'aether:bronze_dungeon': 100,
     'aether:gold_dungeon': 200,
     'aether:gravitite_armor': 20,
@@ -53,10 +53,10 @@ const riftAdvOverrides = {
     'createbb:p2/obtain_blue_meth': 5,
     'crossroads:progress/alignment/all_colors': 200,
     'crossroads:progress/path/alchemy': 10,
-    'crossroads:progress/path/alchemy_complete': 5,
-    'crossroads:progress/path/can_unlock_path': 3,
+    'crossroads:progress/path/alchemy_complete': 250,
+    'crossroads:progress/path/can_unlock_path': 5,
     'crossroads:progress/path/technomancy': 10,
-    'crossroads:progress/path/technomancy_complete': 3,
+    'crossroads:progress/path/technomancy_complete': 250,
     'crossroads:progress/path/witchcraft': 10,
     'crossroads:progress/path/witchcraft_complete': 250,
     'dawnoftimebuilder:general_kenoblocki': 5,
@@ -79,12 +79,13 @@ const riftAdvOverrides = {
     'faunaandorchestra:kill_composer': 150,
     'faunaandorchestra:macaw_feather': 5,
     'faunaandorchestra:petals_of_death': 5,
+    'faunaandorchestra:root': 0,
     'faunaandorchestra:resurrection_song': 5,
     'faunaandorchestra:wear_costume': 5,
     'friendsandfoes:adventure/the_magicians': 200,
     'friendsandfoes:nether/obtain_wildfire_crown': 5,
     'icys-better-horses:gotta_tame_em_all': 300,
-    'lightmanscurrency:currency/ancient_coin': 5,
+    'lightmanscurrency:currency/ancient_coin': 0,
     'lightmanscurrency:currency/banker_trade': 5,
     'lightmanscurrency:currency/cashier_trade': 5,
     'lightmanscurrency:currency/events/chocolate_coins': 5,
@@ -96,10 +97,10 @@ const riftAdvOverrides = {
     'lilis_pottery:main/get_everything': 20,
     'lilis_pottery:main/place_kiln': 5,
     'lilis_pottery:main/place_pottery_table': 5,
-    'lootr:100loot': 3,
+    'lootr:100loot': 5,
     'lootr:archaeologist': 5,
-    'lootr:emergency_escape_hatch': 3,
-    'lootr:social': 3,
+    'lootr:emergency_escape_hatch': 5,
+    'lootr:social': 5,
     'minecraft:adventure/adventuring_time': 300,
     'minecraft:adventure/arbalistic': 200,
     'minecraft:adventure/grates': 5,
@@ -113,9 +114,9 @@ const riftAdvOverrides = {
     'minecraft:husbandry/froglights': 5,
     'minecraft:husbandry/obtain_netherite_hoe': 5,
     'minecraft:husbandry/redstone_froglights': 5,
-    'minecraft:nether/all_effects': 500,
+    'minecraft:nether/all_effects': 300,
     'minecraft:nether/all_potions': 200,
-    'minecraft:nether/fast_travel': 3,
+    'minecraft:nether/fast_travel': 5,
     'minecraft:nether/netherite_armor': 5,
     'minecraft:nether/obtain_cut_netherite': 5,
     'minecraft:nether/uneasy_alliance': 200,
@@ -150,9 +151,11 @@ const riftAdvOverrides = {
     'neovitae:neovitae/tabula_spiritus': 5,
     'neovitae:neovitae/transcendent_blood_orb': 5,
     'neovitae:neovitae/vas_maleficum': 5,
+    'netherdescent:embur_bog/boat_ride_on_embur_gel': 5,
+    'netherdescent:embur_bog/place_flower_near_hornet': 5,
     'netherdescent:wailing_garth/float_cow_from_wailing_gills': 10,
-    'netherdescent:wailing_garth/float_from_wailing_gills': 3,
-    'netherdescent:wailing_garth/step_on_wailing_bulb_blossom': 3,
+    'netherdescent:wailing_garth/float_from_wailing_gills': 5,
+    'netherdescent:wailing_garth/step_on_wailing_bulb_blossom': 5,
     'netherexp:nether/overkill': 10,
     'netherexp:nether/soul_sand_valley/froghorn': 5,
     'netherexp:nether/soul_sand_valley/lorekeeper': 5,
@@ -173,13 +176,13 @@ const riftAdvOverrides = {
     'pneumaticcraft:jackhammer': 5,
     'pneumaticcraft:plastic': 5,
     'pneumaticcraft:printed_circuit_board': 5,
-    'pneumaticcraft:program_drone': 10,
+    'pneumaticcraft:program_drone': 20,
     'pneumaticcraft:refinery': 5,
     'postit:custom/inventory_of_notes': 5,
     'quark:content/get_all_blossom_saplings': 20,
     'quark:content/get_all_corundum': 20,
     'quark:content/get_forgotten_hat': 5,
-    'quark:content/tatami_gaeshi': 3,
+    'quark:content/tatami_gaeshi': 5,
     'quark:content/wear_full_rainbow': 10,
     'rusticdelight:main/all_bell_peppers': 20,
     'rusticdelight:main/bell_pepper_medley': 5,
@@ -229,7 +232,7 @@ function riftAdvReward(holder) {
     const advancement = holder.value()
     if (!advancement.parent().isPresent() || !advancement.display().isPresent()) return null
     const display = advancement.display().get()
-    if (!display.shouldShowToast()) return null
+    // A displayed advancement can opt out of the vanilla toast and still pay.
     const frame = String(display.getType().name()).toLowerCase()
     const override = riftAdvOverrides[id]
     const copper = override === undefined ? riftAdvRates[frame] : override
@@ -250,7 +253,7 @@ function riftAdvToast(player, reward) {
     player.notify(reward.title, Text.gold('+' + parts.join(' + ') + label + ' deposited'))
 }
 
-function riftAdvPay(player, reward) {
+function riftAdvPay(player, reward, quiet) {
     const data = player.server.persistentData
     const key = 'perpendicular_advancements_' + player.getStringUuid()
     const paid = data.getCompound(key)
@@ -265,7 +268,8 @@ function riftAdvPay(player, reward) {
     }
     paid.putInt(reward.id, reward.copper)
     data.put(key, paid)
-    riftAdvToast(player, reward)
+    if (!quiet) riftAdvToast(player, reward)
+    return true
 }
 
 PlayerEvents.advancement(event => {
@@ -273,6 +277,30 @@ PlayerEvents.advancement(event => {
     const reward = riftAdvReward(event.advancement.holder())
     if (reward) riftAdvPay(event.player, reward)
 })
+
+/*
+// Recover only previously excluded silent advancements for the invoking player.
+ServerEvents.commandRegistry(event => {
+    event.register(event.commands.literal('riftclaimmissed').requires(source => source.hasPermission(2)).executes(ctx => {
+        const source = ctx.getSource()
+        const player = source.getPlayerOrException()
+        const progress = player.getAdvancements()
+        let count = 0
+        let copper = 0
+        source.getServer().getAdvancements().getAllAdvancements().forEach(holder => {
+            const reward = riftAdvReward(holder)
+            if (!reward || holder.value().display().get().shouldShowToast()) return
+            if (!progress.getOrStartProgress(holder).isDone()) return
+            if (riftAdvPay(player, reward, true)) {
+                count++
+                copper += reward.copper
+            }
+        })
+        player.tell(Text.gold('Previously missed advancements paid: ' + count + ' | ' + copper + ' Copper Riftcoins'))
+        return count
+    }))
+})
+*/
 
 // Read-only audit of loaded advancements, including datapack changes.
 ServerEvents.commandRegistry(event => {

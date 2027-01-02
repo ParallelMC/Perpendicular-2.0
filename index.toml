@@ -3321,7 +3321,8 @@ hash = "70c3a99b79272b40acaa230882e699d6a010fd6d8fa896a36b5054ea4f1fbab5"
 
 [[files]]
 file = "kubejs/server_scripts/riftcoin_advancements.js"
-hash = "3232991cdfd9295d3a854c9f7b30d374fbf2774f86987b3b825f4bd004ca6d3b"
+hash = "20fb689935ad9c1bcc645ff66e67b8d058c853d6ce98d02cc30d7554e3dd22de"
+
 
 [[files]]
 file = "kubejs/server_scripts/riftcoin_daily.js"

@@ -8,11 +8,11 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Buff | `aether:gold_dungeon` | Defeat the gold boss | goal | 50 | 200 |
 | Buff | `aether:silver_dungeon` | Defeat the silver boss | goal | 50 | 150 |
 | Buff | `bosses_of_mass_destruction:adventure/night_lich_defeat` | Defeat the Night Lich Boss | challenge | 100 | 150 |
-| Buff | `bosses_of_mass_destruction:adventure/void_blossom_defeat` | Defeat the Void Blossom Boss | task | 3 | 100 |
-| Buff | `bosses_of_mass_destruction:end/obsidilith_defeat` | Defeat the Obsidilith Boss | task | 3 | 150 |
-| Buff | `bosses_of_mass_destruction:nether/gauntlet_defeat` | Defeat the Nether Gauntlet Boss | task | 3 | 100 |
+| Buff | `bosses_of_mass_destruction:adventure/void_blossom_defeat` | Defeat the Void Blossom Boss | task | 5 | 100 |
+| Buff | `bosses_of_mass_destruction:end/obsidilith_defeat` | Defeat the Obsidilith Boss | task | 5 | 150 |
+| Buff | `bosses_of_mass_destruction:nether/gauntlet_defeat` | Defeat the Nether Gauntlet Boss | task | 5 | 100 |
 | Buff | `cataclysm:kill_all_bosses` | Defeat all eight required Cataclysm bosses | challenge | 100 | 500 |
-| Buff | `cataclysm:kill_ender_golem` | Kill an Ender Golem | task | 3 | 100 |
+| Buff | `cataclysm:kill_ender_golem` | Kill an Ender Golem | task | 5 | 100 |
 | Buff | `cataclysm:kill_ender_guardian` | Defeat the Ender Guardian | challenge | 100 | 200 |
 | Buff | `cataclysm:kill_harbinger` | Wake and Defeat the Harbinger | challenge | 100 | 200 |
 | Buff | `cataclysm:kill_ignis` | Summon and Defeat the Ignis | challenge | 100 | 250 |
@@ -20,12 +20,14 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Buff | `cataclysm:kill_maledictus` | Summon and Defeat Maledictus | challenge | 100 | 250 |
 | Buff | `cataclysm:kill_monstrosity` | Kill the Netherite Monstrosity | challenge | 100 | 150 |
 | Buff | `cataclysm:kill_remnant` | Defeat the Ancient Remnant | challenge | 100 | 200 |
-| Buff | `cataclysm:kill_revenant` | Kill an Ignited Revenant | task | 3 | 100 |
-| Buff | `cataclysm:kill_scylla` | Defeat Scylla | task | 3 | 200 |
+| Buff | `cataclysm:kill_revenant` | Kill an Ignited Revenant | task | 5 | 100 |
+| Buff | `cataclysm:kill_scylla` | Defeat Scylla | task | 5 | 200 |
 | Buff | `caverns_and_chasms:adventure/ricochet_bullseye` | Hit the bullseye of a Bouncer or Target block with a triple-ricocheted projectile | challenge | 100 | 200 |
 | Buff | `caverns_and_chasms:husbandry/kill_guardian_with_rat` | Have a rat kill a guardian | challenge | 100 | 200 |
 | Buff | `create:steam_engine_maxed` | Max out a Create steam engine | goal | 50 | 150 |
 | Buff | `crossroads:progress/alignment/all_colors` | Discover all 11 beam alignments | challenge | 100 | 200 |
+| Buff | `crossroads:progress/path/alchemy_complete` | Inventory check — Complete 'Lab-Grown Diamonds' or 'Lightning in a Bottle' | challenge | 100 | 250 |
+| Buff | `crossroads:progress/path/technomancy_complete` | Travel through a Crossroads gateway | challenge | 100 | 250 |
 | Buff | `crossroads:progress/path/witchcraft_complete` | Spawn a viable clone with quality 100 or higher | challenge | 100 | 250 |
 | Buff | `dungeonsdelight:main/all_dungeonsdelight_foods` | Consume all 70 specified foods and drinks | challenge | 100 | 300 |
 | Buff | `exposure:adventure/wildlife_archivist` | Photograph all 19 required species | challenge | 100 | 300 |
@@ -36,18 +38,18 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Buff | `minecraft:adventure/adventuring_time` | Visit all 53 listed Overworld biomes | challenge | 100 | 300 |
 | Buff | `minecraft:adventure/arbalistic` | Kill five species with one crossbow shot | challenge | 100 | 200 |
 | Buff | `minecraft:adventure/kill_all_mobs` | Kill all 36 required hostile mob types | challenge | 100 | 300 |
-| Buff | `minecraft:end/kill_dragon` | Good luck | task | 3 | 100 |
+| Buff | `minecraft:end/kill_dragon` | Good luck | task | 5 | 100 |
 | Buff | `minecraft:husbandry/balanced_diet` | Eat all 40 required foods | challenge | 100 | 200 |
 | Buff | `minecraft:husbandry/bred_all_animals` | Breed all 25 required animal types | challenge | 100 | 400 |
-| Buff | `minecraft:nether/all_effects` | Maintain all 33 required status effects simultaneously | challenge | 100 | 500 |
+| Buff | `minecraft:nether/all_effects` | Maintain all 33 required status effects simultaneously | challenge | 100 | 300 |
 | Buff | `minecraft:nether/all_potions` | Maintain all required potion effects simultaneously | challenge | 100 | 200 |
 | Buff | `minecraft:nether/uneasy_alliance` | Kill a ghast in the Overworld | challenge | 100 | 200 |
 | Buff | `neovitae:neovitae/master_of_ceremonies` | Activate all five required rituals | challenge | 100 | 300 |
 | Buff | `nova_structures:adventure/kill_all_minibosses` | Defeat all four Dungeons and Taverns minibosses | challenge | 100 | 250 |
-| Buff | `nova_structures:adventure/kill_breeze_boss` | Extinguish the Freeze | task | 3 | 50 |
-| Buff | `nova_structures:adventure/kill_cave_spider_boss` | Pest control the Spider Queen | task | 3 | 50 |
-| Buff | `nova_structures:adventure/kill_guardian_boss` | Defeat the Ancient Guardian | task | 3 | 50 |
-| Buff | `nova_structures:end/kill_phantom_boss` | Slay the End Castle's Haunting | task | 3 | 50 |
+| Buff | `nova_structures:adventure/kill_breeze_boss` | Extinguish the Freeze | task | 5 | 50 |
+| Buff | `nova_structures:adventure/kill_cave_spider_boss` | Pest control the Spider Queen | task | 5 | 50 |
+| Buff | `nova_structures:adventure/kill_guardian_boss` | Defeat the Ancient Guardian | task | 5 | 50 |
+| Buff | `nova_structures:end/kill_phantom_boss` | Slay the End Castle's Haunting | task | 5 | 50 |
 | Buff | `spectrum:endgame/finish_progression` | Reach the Forsaken Cathedral after the Mysterious Compass milestone | challenge | 100 | 500 |
 | Buff | `spectrum:lategame/survive_fatal_slumber` | Survive fatal slumber | challenge | 100 | 300 |
 | Buff | `spectrum:midgame/have_half_a_heart_with_divinity` | Reach half a heart while alive with Divinity active | challenge | 100 | 500 |
@@ -85,10 +87,8 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Nerf | `create:long_travel` | Leave a Train Seat over 5000 blocks away from where you started travelling | goal | 50 | 10 |
 | Nerf | `create_enchantment_industry:lightning_catalysis` | Possess super experience block | goal | 50 | 5 |
 | Nerf | `createbb:p2/obtain_blue_meth` | Obtain blue meth (inventory check) | challenge | 100 | 5 |
-| Nerf | `crossroads:progress/path/alchemy_complete` | Inventory check — Complete 'Lab-Grown Diamonds' or 'Lightning in a Bottle' | challenge | 100 | 5 |
 | Nerf | `crossroads:progress/path/alchemy` | Unlock the alchemy path | challenge | 100 | 10 |
 | Nerf | `crossroads:progress/path/can_unlock_path` | Meet the same 11 beam requirements as All Colors | challenge | 100 | 2 |
-| Nerf | `crossroads:progress/path/technomancy_complete` | Travel through a Crossroads gateway | challenge | 100 | 2 |
 | Nerf | `crossroads:progress/path/technomancy` | Unlock the technomancy path | challenge | 100 | 10 |
 | Nerf | `crossroads:progress/path/witchcraft` | Unlock the witchcraft path | challenge | 100 | 10 |
 | Nerf | `dawnoftimebuilder:general_kenoblocki` | Inventory check — Hello there. | challenge | 100 | 5 |
@@ -108,6 +108,7 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Nerf | `faunaandorchestra:macaw_feather` | Possess macaw feather | goal | 50 | 5 |
 | Nerf | `faunaandorchestra:petals_of_death` | Possess petals of death | goal | 50 | 5 |
 | Nerf | `faunaandorchestra:resurrection_song` | Possess resurrection song | goal | 50 | 5 |
+| Nerf | `faunaandorchestra:root` | Awarded automatically | task | 50 | 0 |
 | Nerf | `faunaandorchestra:wear_costume` | Inventory check — Give a little variety to your orchestra by dressing them up in some costumes! | goal | 50 | 5 |
 | Nerf | `friendsandfoes:nether/obtain_wildfire_crown` | Possess wildfire crown | challenge | 100 | 5 |
 | Nerf | `lightmanscurrency:currency/ancient_coin` | Possess coin ancient | goal | 50 | 5 |
@@ -166,6 +167,8 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Nerf | `neovitae:neovitae/tabula_spiritus` | Possess tabula spiritus | goal | 50 | 5 |
 | Nerf | `neovitae:neovitae/transcendent_blood_orb` | Possess blood orb transcendent | challenge | 100 | 5 |
 | Nerf | `neovitae:neovitae/vas_maleficum` | Possess vas maleficum | goal | 50 | 5 |
+| Nerf | `netherdescent:embur_bog/boat_ride_on_embur_gel` | Ride a boat on Embur Gel | challenge | 100 | 5 |
+| Nerf | `netherdescent:embur_bog/place_flower_near_hornet` | Place a flower near a hornet | challenge | 100 | 5 |
 | Nerf | `netherdescent:wailing_garth/float_cow_from_wailing_gills` | Lead a Cow underneath a Powered Wailing Gill Block | challenge | 100 | 10 |
 | Nerf | `netherdescent:wailing_garth/float_from_wailing_gills` | Be pulled off the ground by a Wailing Gill Block | challenge | 100 | 2 |
 | Nerf | `netherdescent:wailing_garth/step_on_wailing_bulb_blossom` | Step on a Wailing Bulb Blossom | challenge | 100 | 2 |
@@ -184,7 +187,7 @@ All amounts are in copper (10 copper per iron, 100 per gold). Each award replace
 | Nerf | `pneumaticcraft:jackhammer` | Possess jackhammer | goal | 50 | 5 |
 | Nerf | `pneumaticcraft:plastic` | Possess plastic | goal | 50 | 5 |
 | Nerf | `pneumaticcraft:printed_circuit_board` | Possess printed circuit board | goal | 50 | 5 |
-| Nerf | `pneumaticcraft:program_drone` | Program your first Drone. Doesn't matter what you make it do. | challenge | 100 | 10 |
+| Nerf | `pneumaticcraft:program_drone` | Program your first Drone. Doesn't matter what you make it do. | challenge | 100 | 20 |
 | Nerf | `pneumaticcraft:refinery` | Inventory check — Make a Refinery Controller and 2-4 Refinery Outputs. | goal | 50 | 5 |
 | Nerf | `postit:custom/inventory_of_notes` | Hold the required stacks of Post-it notes | challenge | 100 | 5 |
 | Nerf | `quark:content/get_all_blossom_saplings` | Inventory check — Get every Trumpet Sapling | challenge | 100 | 20 |
