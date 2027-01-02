@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:story/root",
+  "rewards": {
+    "loot": ["perpendicular:advancements/illager_codex"],
+    "recipes": [
+      "immersive_pillagers:crude_totem_of_undying"
+    ]
+  },
+  "display": {
+    "icon": {
+      "id": "immersive_pillagers:research_note"
+    },
+    "title": {
+      "translate": "advancement.immersive_pillagers.illager_literacy"
+    },
+    "description": {
+      "translate": "advancement.immersive_pillagers.illager_literacy.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "military": {"trigger": "minecraft:impossible"},
+    "death": {"trigger": "minecraft:impossible"},
+    "experimentation": {"trigger": "minecraft:impossible"},
+    "undeath": {"trigger": "minecraft:impossible"},
+    "totem": {"trigger": "minecraft:impossible"}
+  }
+}

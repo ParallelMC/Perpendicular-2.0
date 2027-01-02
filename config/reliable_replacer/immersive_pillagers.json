@@ -1,0 +1,10 @@
+[
+  {
+    "input": "immersive_pillagers:reinforced_chest",
+    "output": "lootr:lootr_chest",
+    "keep_states": true,
+    "keep_nbt": true,
+    "retrogen": false,
+    "player_blocks": false
+  }
+]

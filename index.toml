@@ -393,6 +393,10 @@ file = "config/reliable_replacer/fungus_colonies.json.disabled"
 hash = "281dd8a063473957912a8b75abbba8956a22879a4164c2533b95c37af34c6097"
 
 [[files]]
+file = "config/reliable_replacer/immersive_pillagers.json"
+hash = "ce28f24906cbaa0fd865729358434e456085f7d4919c311c9427ca077fa5ba5f"
+
+[[files]]
 file = "config/reliable_replacer/swapper.json"
 hash = "287239cc114a3f29f75be3c09b713355cca2acd87f3e102884e51e4ea5d84939"
 
@@ -1295,6 +1299,11 @@ hash = "aadbee4658a7dd186c4aa9cfd3822baacaf8d6adaa23cb8ee280c23e0ddc5161"
 [[files]]
 file = "kubejs/data/ghosts/separated_leaves/haunted.json"
 hash = "f82fdd03b03a0fcb5cc131809f6608c4d5baab28777e8230273c04e0a0f503ea"
+
+[[files]]
+file = "kubejs/data/immersive_pillagers/advancement/research/illager_literacy.json"
+hash = "57fff7968eef04f592f9415731ca9d6577dff0a73f507ce96bbd08e7b5989be1"
+
 
 [[files]]
 file = "kubejs/data/lightmanscurrency/enchantment/coin_magnet.json"
@@ -3235,6 +3244,11 @@ hash = "d9d2815ed203f416c67b7a23d7b82fb8f56eab017bbcfdec5e1b87f621ff6260"
 [[files]]
 file = "kubejs/server_scripts/loot/reward_loot.js"
 hash = "03e0cbf1ad43fa780c11e964cfecb468b37d8841927efd7e0d9a9ddd86156476"
+
+[[files]]
+file = "kubejs/server_scripts/loot/sealed_documents.js"
+hash = "0d7445f4c7150502d4673b96e744e06206516c4535aae89cba3a34545e3a19f7"
+
 [[files]]
 file = "kubejs/server_scripts/no_recipe_advancements.js"
 hash = "a3ff27530b29babd734b418614b13763001d716f6eca05c5fcabf064dbca2114"
@@ -3417,8 +3431,16 @@ file = "kubejs/startup_scripts/items/gravity_potions.js"
 hash = "9cbc065d843cd0b81cb61364436a3ded95eff7aeb7090009d12040b6dd094058"
 
 [[files]]
+file = "kubejs/startup_scripts/items/illager_codex.js"
+hash = "664b74236c2a443e07f00a6cf965b8fb6c403a9e0d2e7e03aee4ab87d0e296eb"
+
+[[files]]
 file = "kubejs/startup_scripts/items/rewind_potion.js"
 hash = "6fe5d58ca431a11969fbec5f03771af42d36364de9be5c38714f97d6d9995739"
+
+[[files]]
+file = "kubejs/startup_scripts/items/sealed_documents.js"
+hash = "e0d245c3e0ce5c0511964207e682a934276a706198b6ed28cab18b5ba63371ba"
 
 [[files]]
 file = "kubejs/startup_scripts/items/stabilized_rift.js"
