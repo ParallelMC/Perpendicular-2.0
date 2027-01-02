@@ -1910,6 +1910,11 @@ file = "kubejs/data/perpendicular/lithostitched/biome_injector/sandy_catacombs.j
 hash = "4d187643f0275ae2b13d2c650ea861e9c6cc4d6b7257265e5b2e3a2670c2838b"
 
 [[files]]
+file = "kubejs/data/perpendicular/loot_table/advancements/illager_codex.json"
+hash = "7d42e557f2c7655f889378a6b52c47c207c3d7fbcd5d088877ac885897aba5c5"
+
+
+[[files]]
 file = "kubejs/data/perpendicular/loot_table/chests/betterarcheology/vase.json"
 hash = "73d5c76905ba506298ac77182e97c9dc63e403fec8a08afaedff9a000d3711a4"
 
