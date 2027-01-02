@@ -378,7 +378,13 @@ hash = "24b5820843186acba632612e597a8a6be4fc14e5fa2303a9ad81af5a40df1118"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "dbe1fc81ca2ab6d1d93e9d3cae631605c0f7369c0934772a2dccb93649bd3681"
+[[files]]
+file = "config/reliable_replacer/betterarcheology_loot_vases.json"
+hash = "7c47969b85eabdef1277041c881e0cb91ea80e8312b5fa972dcf982aa12c396e"
+
+[[files]]
+file = "config/reliable_replacer/beyond_amphoras.json"
+hash = "2c52799991c882036890cd081f770ad27050612625ca5f424ad235a2ee54b245"
 
 [[files]]
 file = "config/reliable_replacer/fungus_colonies.json.disabled"
