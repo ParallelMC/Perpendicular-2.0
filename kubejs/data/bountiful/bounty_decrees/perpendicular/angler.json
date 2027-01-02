@@ -1,0 +1,14 @@
+{
+  "objectives": [
+    "angler_objs",
+    "angler_skill_objs"
+  ],
+  "rewards": [
+    "angler_coin_rews",
+    "angler_heads_rews",
+    "angler_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

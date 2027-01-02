@@ -1,0 +1,506 @@
+{
+  "content": {
+    "pot_swiftness": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Swiftness",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 175,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:swiftness"
+        }
+      }
+    },
+    "pot_night_vision": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Night Vision",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 175,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:night_vision"
+        }
+      }
+    },
+    "pot_healing": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Healing",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 185,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:healing"
+        }
+      }
+    },
+    "pot_fire_res": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Fire Resistance",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 180,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:fire_resistance"
+        }
+      }
+    },
+    "pot_water_breathing": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Water Breathing",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 180,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:water_breathing"
+        }
+      }
+    },
+    "pot_leaping": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Leaping",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 190,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:leaping"
+        }
+      }
+    },
+    "pot_weakness": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Weakness",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 165,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:weakness"
+        }
+      }
+    },
+    "pot_poison": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Poison",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 170,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:poison"
+        }
+      }
+    },
+    "pot_strength": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Strength",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 185,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strength"
+        }
+      }
+    },
+    "fermented_spider_eye": {
+      "type": "item",
+      "content": "minecraft:fermented_spider_eye",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON"
+    },
+    "crossroads_salt": {
+      "type": "item",
+      "content": "crossroads:dust_salt",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON"
+    },
+    "pot_long_fire_res": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Fire Resistance",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_fire_resistance"
+        }
+      }
+    },
+    "pot_long_night_vision": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Night Vision",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_night_vision"
+        }
+      }
+    },
+    "pot_long_swiftness": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Swiftness",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_swiftness"
+        }
+      }
+    },
+    "pot_long_water_breathing": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Water Breathing",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_water_breathing"
+        }
+      }
+    },
+    "pot_invisibility": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Invisibility",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 265,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:invisibility"
+        }
+      }
+    },
+    "pot_regeneration": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Regeneration",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 280,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:regeneration"
+        }
+      }
+    },
+    "pot_slow_falling": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of Slow Falling",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 275,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:slow_falling"
+        }
+      }
+    },
+    "splash_weakness": {
+      "type": "item",
+      "content": "minecraft:splash_potion",
+      "name": "Splash Potion of Weakness",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 255,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:weakness"
+        }
+      }
+    },
+    "splash_harming": {
+      "type": "item",
+      "content": "minecraft:splash_potion",
+      "name": "Splash Potion of Harming",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 265,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:harming"
+        }
+      }
+    },
+    "splash_slowness": {
+      "type": "item",
+      "content": "minecraft:splash_potion",
+      "name": "Splash Potion of Slowness",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 255,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:slowness"
+        }
+      }
+    },
+    "salis_mundus": {
+      "type": "item",
+      "content": "thaumaturge:salis_mundus",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 175,
+      "rarity": "UNCOMMON"
+    },
+    "createbb_brine": {
+      "type": "item",
+      "content": "createbb:brine",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 95,
+      "rarity": "UNCOMMON"
+    },
+    "pot_long_invisibility": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Invisibility",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 370,
+      "rarity": "RARE",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_invisibility"
+        }
+      }
+    },
+    "pot_long_regeneration": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Regeneration",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 390,
+      "rarity": "RARE",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_regeneration"
+        }
+      }
+    },
+    "pot_long_slow_falling": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of Slow Falling",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 380,
+      "rarity": "RARE",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_slow_falling"
+        }
+      }
+    },
+    "splash_healing": {
+      "type": "item",
+      "content": "minecraft:splash_potion",
+      "name": "Splash Potion of Healing",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 375,
+      "rarity": "RARE",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:healing"
+        }
+      }
+    },
+    "splash_poison": {
+      "type": "item",
+      "content": "minecraft:splash_potion",
+      "name": "Splash Potion of Poison",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 370,
+      "rarity": "RARE",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:poison"
+        }
+      }
+    },
+    "pot_turtle_master": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Potion of the Turtle Master",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 540,
+      "rarity": "RARE",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:turtle_master"
+        }
+      }
+    },
+    "createbb_iodine": {
+      "type": "item",
+      "content": "createbb:iodine",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 260,
+      "rarity": "RARE"
+    },
+    "createbb_red_phosphorus": {
+      "type": "item",
+      "content": "createbb:red_phosphorus",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 260,
+      "rarity": "RARE"
+    },
+    "pot_long_turtle_master": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Extended Potion of the Turtle Master",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 780,
+      "rarity": "EPIC",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_turtle_master"
+        }
+      }
+    },
+    "splash_regeneration": {
+      "type": "item",
+      "content": "minecraft:splash_potion",
+      "name": "Splash Potion of Regeneration",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 580,
+      "rarity": "EPIC",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:regeneration"
+        }
+      }
+    },
+    "blue_stuff_tray": {
+      "type": "item",
+      "content": "createbb:blue_meth_tray",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3600,
+      "rarity": "LEGENDARY"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "minecraft:allay"
+          }
+        ],
+        "location_in_frame": {
+          "block": {
+            "blocks": "minecraft:jukebox",
+            "state": {
+              "has_record": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

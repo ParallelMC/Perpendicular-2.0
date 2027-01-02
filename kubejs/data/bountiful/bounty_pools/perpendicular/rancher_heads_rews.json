@@ -1,0 +1,114 @@
+{
+  "content": {
+    "cow": {
+      "type": "item",
+      "content": "spectrum:cow_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "pig": {
+      "type": "item",
+      "content": "spectrum:pig_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "sheep": {
+      "type": "item",
+      "content": "spectrum:sheep_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "chicken": {
+      "type": "item",
+      "content": "spectrum:chicken_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "horse": {
+      "type": "item",
+      "content": "spectrum:horse_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "donkey": {
+      "type": "item",
+      "content": "spectrum:donkey_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "mule": {
+      "type": "item",
+      "content": "spectrum:mule_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "llama": {
+      "type": "item",
+      "content": "spectrum:llama_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "rabbit": {
+      "type": "item",
+      "content": "spectrum:rabbit_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    },
+    "armadillo": {
+      "type": "item",
+      "content": "spectrum:armadillo_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.1286
+    }
+  }
+}

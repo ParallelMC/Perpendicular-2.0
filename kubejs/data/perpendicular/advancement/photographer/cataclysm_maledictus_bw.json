@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "cataclysm:maledictus"
+          }
+        ],
+        "location_in_frame": {
+          "structures": "cataclysm:frosted_prison"
+        },
+        "frame": {
+          "type": "black_and_white"
+        }
+      }
+    }
+  }
+}

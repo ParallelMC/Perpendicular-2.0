@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "location_in_frame": {
+          "block": {
+            "blocks": [
+              "spectrum:fusion_shrine",
+              "spectrum:fusion_shrine_basalt",
+              "spectrum:fusion_shrine_calcite"
+            ]
+          }
+        },
+        "frame": {
+          "type": "color"
+        }
+      }
+    }
+  }
+}

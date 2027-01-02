@@ -1,0 +1,354 @@
+{
+  "content": {
+    "cookie": {
+      "type": "item",
+      "content": "minecraft:cookie",
+      "amount": {
+        "min": 12,
+        "max": 24
+      },
+      "unitWorth": 38,
+      "rarity": "COMMON"
+    },
+    "pumpkin_pie": {
+      "type": "item",
+      "content": "minecraft:pumpkin_pie",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON"
+    },
+    "beetroot_soup": {
+      "type": "item",
+      "content": "minecraft:beetroot_soup",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 160,
+      "rarity": "COMMON"
+    },
+    "mushroom_stew": {
+      "type": "item",
+      "content": "minecraft:mushroom_stew",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 160,
+      "rarity": "COMMON"
+    },
+    "honey_cookie": {
+      "type": "item",
+      "content": "farmersdelight:honey_cookie",
+      "amount": {
+        "min": 10,
+        "max": 18
+      },
+      "unitWorth": 52,
+      "rarity": "COMMON"
+    },
+    "sweet_berry_cookie": {
+      "type": "item",
+      "content": "farmersdelight:sweet_berry_cookie",
+      "amount": {
+        "min": 10,
+        "max": 18
+      },
+      "unitWorth": 52,
+      "rarity": "COMMON"
+    },
+    "melon_popsicle": {
+      "type": "item",
+      "content": "farmersdelight:melon_popsicle",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 125,
+      "rarity": "COMMON"
+    },
+    "cabbage_rolls": {
+      "type": "item",
+      "content": "farmersdelight:cabbage_rolls",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 125,
+      "rarity": "COMMON"
+    },
+    "salmon_roll": {
+      "type": "item",
+      "content": "farmersdelight:salmon_roll",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 125,
+      "rarity": "COMMON"
+    },
+    "cod_roll": {
+      "type": "item",
+      "content": "farmersdelight:cod_roll",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 125,
+      "rarity": "COMMON"
+    },
+    "cooked_rice": {
+      "type": "item",
+      "content": "farmersdelight:cooked_rice",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 85,
+      "rarity": "COMMON"
+    },
+    "apple_pie_slice": {
+      "type": "item",
+      "content": "farmersdelight:apple_pie_slice",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 85,
+      "rarity": "COMMON"
+    },
+    "kimchi": {
+      "type": "item",
+      "content": "brewinandchewin:kimchi",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 185,
+      "rarity": "UNCOMMON"
+    },
+    "pickled_pickles": {
+      "type": "item",
+      "content": "brewinandchewin:pickled_pickles",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 185,
+      "rarity": "UNCOMMON"
+    },
+    "kippers": {
+      "type": "item",
+      "content": "brewinandchewin:kippers",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 185,
+      "rarity": "UNCOMMON"
+    },
+    "jerky": {
+      "type": "item",
+      "content": "brewinandchewin:jerky",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 125,
+      "rarity": "UNCOMMON"
+    },
+    "cocoa_fudge": {
+      "type": "item",
+      "content": "brewinandchewin:cocoa_fudge",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 190,
+      "rarity": "UNCOMMON"
+    },
+    "sweet_berry_jam": {
+      "type": "item",
+      "content": "brewinandchewin:sweet_berry_jam",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON"
+    },
+    "apple_jelly": {
+      "type": "item",
+      "content": "brewinandchewin:apple_jelly",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON"
+    },
+    "fruit_salad": {
+      "type": "item",
+      "content": "farmersdelight:fruit_salad",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 240,
+      "rarity": "UNCOMMON"
+    },
+    "mixed_salad": {
+      "type": "item",
+      "content": "farmersdelight:mixed_salad",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 240,
+      "rarity": "UNCOMMON"
+    },
+    "kelp_roll_slice": {
+      "type": "item",
+      "content": "farmersdelight:kelp_roll_slice",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 125,
+      "rarity": "UNCOMMON"
+    },
+    "glow_berry_marmalade": {
+      "type": "item",
+      "content": "brewinandchewin:glow_berry_marmalade",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 370,
+      "rarity": "RARE"
+    },
+    "flaxen_cheese_wedge": {
+      "type": "item",
+      "content": "brewinandchewin:flaxen_cheese_wedge",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 210,
+      "rarity": "RARE"
+    },
+    "scarlet_cheese_wedge": {
+      "type": "item",
+      "content": "brewinandchewin:scarlet_cheese_wedge",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 280,
+      "rarity": "RARE"
+    },
+    "nether_salad": {
+      "type": "item",
+      "content": "farmersdelight:nether_salad",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 270,
+      "rarity": "RARE"
+    },
+    "glow_berry_custard": {
+      "type": "item",
+      "content": "farmersdelight:glow_berry_custard",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 270,
+      "rarity": "RARE"
+    },
+    "green_tea_cookie": {
+      "type": "item",
+      "content": "farmersrespite:green_tea_cookie",
+      "amount": {
+        "min": 10,
+        "max": 18
+      },
+      "unitWorth": 120,
+      "rarity": "RARE"
+    },
+    "strawberry_scones": {
+      "type": "item",
+      "content": "neapolitan:strawberry_scones",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 185,
+      "rarity": "RARE"
+    },
+    "quiche_slice": {
+      "type": "item",
+      "content": "brewinandchewin:quiche_slice",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 240,
+      "rarity": "EPIC"
+    },
+    "pizza_slice": {
+      "type": "item",
+      "content": "brewinandchewin:pizza_slice",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 240,
+      "rarity": "EPIC"
+    },
+    "nether_wart_sourdough": {
+      "type": "item",
+      "content": "farmersrespite:nether_wart_sourdough",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 300,
+      "rarity": "EPIC"
+    },
+    "escargot": {
+      "type": "item",
+      "content": "abnormals_delight:escargot",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 390,
+      "rarity": "EPIC"
+    },
+    "scarlet_pierogi": {
+      "type": "item",
+      "content": "brewinandchewin:scarlet_pierogi",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 340,
+      "rarity": "LEGENDARY"
+    },
+    "rose_hip_pie_slice": {
+      "type": "item",
+      "content": "farmersrespite:rose_hip_pie_slice",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 260,
+      "rarity": "LEGENDARY"
+    }
+  }
+}

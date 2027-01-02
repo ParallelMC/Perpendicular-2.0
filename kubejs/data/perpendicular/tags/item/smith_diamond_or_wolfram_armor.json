@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_boots",
+    "subterrous:wolfram_helmet",
+    "subterrous:wolfram_chestplate",
+    "subterrous:wolfram_leggings",
+    "subterrous:wolfram_boots"
+  ]
+}

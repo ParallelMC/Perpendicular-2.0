@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "tropicraft:koa"
+          }
+        ],
+        "location_in_frame": {
+          "structures": "tropicraft:koa_village"
+        },
+        "frame": {
+          "type": "color"
+        }
+      }
+    }
+  }
+}

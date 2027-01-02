@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "minecraft:wolf",
+            "type_specific": {
+              "type": "exposure:tamed",
+              "is_tamed": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "content": {
+    "axolotl": {
+      "type": "item",
+      "content": "minecraft:axolotl_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "tadpole": {
+      "type": "item",
+      "content": "minecraft:tadpole_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 650,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "pufferfish": {
+      "type": "item",
+      "content": "minecraft:pufferfish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 650,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "tropical_fish": {
+      "type": "item",
+      "content": "minecraft:tropical_fish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 650,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "koi_fish": {
+      "type": "item",
+      "content": "crittersandcompanions:koi_fish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1050,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "sea_bunny": {
+      "type": "item",
+      "content": "crittersandcompanions:sea_bunny_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "duck": {
+      "type": "item",
+      "content": "naturalist:duck_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1050,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "crab": {
+      "type": "item",
+      "content": "quark:crab_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "cavefish": {
+      "type": "item",
+      "content": "caverns_and_chasms:cavefish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "dumbo_octopus": {
+      "type": "item",
+      "content": "crittersandcompanions:dumbo_octopus_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "slime": {
+      "type": "item",
+      "content": "quark:slime_in_a_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "nautilus": {
+      "type": "item",
+      "content": "upgrade_aquatic:nautilus_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1700,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "lionfish": {
+      "type": "item",
+      "content": "upgrade_aquatic:lionfish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "seahorse": {
+      "type": "item",
+      "content": "naturalist:seahorse_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "anglerfish": {
+      "type": "item",
+      "content": "naturalist:anglerfish_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2300,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "giant_isopod": {
+      "type": "item",
+      "content": "naturalist:giant_isopod_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "manatee": {
+      "type": "item",
+      "content": "naturalist:manatee_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "trinket": {
+      "type": "item",
+      "content": "the_beyond:trinket_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    }
+  }
+}

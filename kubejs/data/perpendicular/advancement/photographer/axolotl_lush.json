@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "minecraft:axolotl"
+          }
+        ],
+        "location_in_frame": {
+          "biomes": "minecraft:lush_caves"
+        },
+        "frame": {
+          "type": "color"
+        }
+      }
+    }
+  }
+}

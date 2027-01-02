@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "caught": {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "rarity": "epic",
+        "max_time": 200,
+        "require_perfect_catch": true
+      }
+    }
+  }
+}

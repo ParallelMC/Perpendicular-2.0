@@ -1,0 +1,202 @@
+{
+  "content": {
+    "jasper_bricks": {
+      "type": "item",
+      "content": "quark:jasper_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "limestone_bricks": {
+      "type": "item",
+      "content": "quark:limestone_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "aridrock_bricks": {
+      "type": "item",
+      "content": "darkerdepths:aridrock_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "grimestone_bricks": {
+      "type": "item",
+      "content": "darkerdepths:grimestone_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 20,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "chiseled_pink_salt": {
+      "type": "item",
+      "content": "galosphere:chiseled_pink_salt",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 22,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "basal_marble_bricks": {
+      "type": "item",
+      "content": "spectrum:basal_marble_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 22,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "sanguine_tiles": {
+      "type": "item",
+      "content": "caverns_and_chasms:sanguine_tiles",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 22,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "rubinated_shrine_bricks": {
+      "type": "item",
+      "content": "rubinated_nether:rubinated_shrine_stone_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 32,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "rubinated_blackstone": {
+      "type": "item",
+      "content": "rubinated_nether:rubinated_blackstone",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 32,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "polished_blackslag": {
+      "type": "item",
+      "content": "spectrum:polished_blackslag",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 32,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "gilded_blackstone": {
+      "type": "item",
+      "content": "minecraft:gilded_blackstone",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 48,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "angelic_stone": {
+      "type": "item",
+      "content": "aether:angelic_stone",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 45,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "hellfire_stone": {
+      "type": "item",
+      "content": "aether:hellfire_stone",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 45,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "holystone_bricks": {
+      "type": "item",
+      "content": "aether:holystone_bricks",
+      "amount": {
+        "min": 32,
+        "max": 64
+      },
+      "unitWorth": 34,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "duskbound_block": {
+      "type": "item",
+      "content": "quark:duskbound_block",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 45,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "engraved_end_stone": {
+      "type": "item",
+      "content": "the_beyond:engraved_end_stone",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 48,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "auroracite": {
+      "type": "item",
+      "content": "the_beyond:auroracite",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 68,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "chiseled_myalite_bricks": {
+      "type": "item",
+      "content": "quark:chiseled_myalite_bricks",
+      "amount": {
+        "min": 24,
+        "max": 48
+      },
+      "unitWorth": 45,
+      "rarity": "RARE",
+      "weightMult": 1
+    }
+  }
+}

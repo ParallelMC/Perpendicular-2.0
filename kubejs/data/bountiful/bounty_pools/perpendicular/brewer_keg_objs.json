@@ -1,0 +1,169 @@
+{
+  "content": {
+    "beer": {
+      "type": "item",
+      "content": "brewinandchewin:beer",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 275,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "rice_wine": {
+      "type": "item",
+      "content": "brewinandchewin:rice_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 300,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "mead": {
+      "type": "item",
+      "content": "brewinandchewin:mead",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 375,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "vodka": {
+      "type": "item",
+      "content": "brewinandchewin:vodka",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 350,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "egg_grog": {
+      "type": "item",
+      "content": "brewinandchewin:egg_grog",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 375,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "glittering_grenadine": {
+      "type": "item",
+      "content": "brewinandchewin:glittering_grenadine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "strongroot_ale": {
+      "type": "item",
+      "content": "brewinandchewin:strongroot_ale",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 475,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "bloody_mary": {
+      "type": "item",
+      "content": "brewinandchewin:bloody_mary",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "saccharine_rum": {
+      "type": "item",
+      "content": "brewinandchewin:saccharine_rum",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "salty_folly": {
+      "type": "item",
+      "content": "brewinandchewin:salty_folly",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 550,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "pale_jane": {
+      "type": "item",
+      "content": "brewinandchewin:pale_jane",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 625,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "red_rum": {
+      "type": "item",
+      "content": "brewinandchewin:red_rum",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 675,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "steel_toe_stout": {
+      "type": "item",
+      "content": "brewinandchewin:steel_toe_stout",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 700,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "dread_nog": {
+      "type": "item",
+      "content": "brewinandchewin:dread_nog",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "withering_dross": {
+      "type": "item",
+      "content": "brewinandchewin:withering_dross",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "EPIC",
+      "weightMult": 1
+    }
+  }
+}

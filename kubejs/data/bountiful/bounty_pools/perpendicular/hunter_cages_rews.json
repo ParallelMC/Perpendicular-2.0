@@ -1,0 +1,212 @@
+{
+  "content": {
+    "rabbit": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Rabbit\",EntityData:{id:\"minecraft:rabbit\"},Scale:0.75f,UUID:[I;1001,1002,1003,1004]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Rabbit",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 750,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "fox": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Fox\",EntityData:{id:\"minecraft:fox\"},Scale:0.65f,UUID:[I;1002,1003,1004,1005]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Fox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "parrot": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Parrot\",EntityData:{id:\"minecraft:parrot\"},Scale:0.75f,UUID:[I;1003,1004,1005,1006]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Parrot",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "frog": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:hunter/cages/frog",
+      "icon": "supplementaries:cage",
+      "name": "Caged Frog (Random Variant)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 850,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "hamster": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Hamster\",EntityData:{id:\"adorablehamsterpets:hamster\"},Scale:0.85f,UUID:[I;1005,1006,1007,1008]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Hamster",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "ferret": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Ferret\",EntityData:{id:\"crittersandcompanions:ferret\"},Scale:0.7f,UUID:[I;1006,1007,1008,1009]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Ferret",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "otter": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Otter\",EntityData:{id:\"crittersandcompanions:otter\"},Scale:0.65f,UUID:[I;1007,1008,1009,1010]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Otter",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1250,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "shiba": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Shiba\",EntityData:{id:\"quark:shiba\"},Scale:0.65f,UUID:[I;1008,1009,1010,1011]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Shiba",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "degu": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Degu\",EntityData:{id:\"vanilla_degus:degu\"},Scale:0.8f,UUID:[I;1009,1010,1011,1012]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Degu",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "allay": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Allay\",EntityData:{id:\"minecraft:allay\"},Scale:0.75f,UUID:[I;1010,1011,1012,1013]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Allay",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "red_panda": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Red Panda\",EntityData:{id:\"crittersandcompanions:red_panda\"},Scale:0.65f,UUID:[I;1011,1012,1013,1014]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Red Panda",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "snuffle": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Snuffle\",EntityData:{id:\"snuffles:snuffle\"},Scale:0.6f,UUID:[I;1012,1013,1014,1015]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Snuffle",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "aerbunny": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Aerbunny\",EntityData:{id:\"aether:aerbunny\"},Scale:0.75f,UUID:[I;1013,1014,1015,1016]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Aerbunny",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "ribbit": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Ribbit\",EntityData:{id:\"ribbits:ribbit\"},Scale:0.7f,UUID:[I;1014,1015,1016,1017]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Ribbit",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "stoneling": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Stoneling\",EntityData:{id:\"quark:stoneling\"},Scale:0.75f,UUID:[I;1015,1016,1017,1018]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Stoneling",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    },
+    "vex": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s supplementaries:cage[supplementaries:mob_holder_content={BucketHolder:{Name:\"Vex\",EntityData:{id:\"minecraft:vex\"},Scale:0.75f,UUID:[I;1016,1017,1018,1019]},width:0.625f,height:0.75f,aquarium:0b}] 1",
+      "icon": "supplementaries:cage",
+      "name": "Caged Vex",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    }
+  }
+}

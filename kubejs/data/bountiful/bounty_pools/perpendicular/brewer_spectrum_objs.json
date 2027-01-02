@@ -1,0 +1,782 @@
+{
+  "weightMult": 2.5,
+  "content": {
+    "beer": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Beer",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "beer"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1300,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 14.18,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "ale": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Pale Ale",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "ale"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 13.65,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "lager": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Lager",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "lager"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 13.65,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "porter": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Porter",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "porter"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 13.65,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "malt_beer": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Malt Beer",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "malt_beer"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 13.65,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "apple_cider": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Apple Cider",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "apple_cider"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 12.71,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "berry_cider": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Berry Cider",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "berry_cider"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "timeMult": 12.71,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "glow_berry_cider": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Glow Berry Cider",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "glow_berry_cider"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1550,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 15.21,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "apple_liquor": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Apple Liquor",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "apple_liquor"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 14.29,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "berry_liquor": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Berry Liquor",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "berry_liquor"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 14.29,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "glow_berry_liquor": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Glow Berry Liquor",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "glow_berry_liquor"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.47,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "vodka": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Vodka",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "vodka"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.47,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "rum": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Rum",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "rum"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.47,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "tequila": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Tequila",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "tequila"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.47,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "mead": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Mead",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "mead"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.47,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "artemisa": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Artemisa",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "artemisa"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.47,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "advocaat": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Advocaat",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "advocaat"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1900,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 12.41,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "damassine": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Damassine",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "damassine"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1900,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 12.41,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "hare_bane_creme": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of Hare Bane Creme",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "hare_bane_creme"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "timeMult": 13.1,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "poisonous_vodka": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Open a Titration Barrel of (Poisonous) Vodka",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "poisonous_vodka"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.75,
+      "timeMult": 13.1,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    },
+    "golden_apple_cider": {
+      "type": "criteria",
+      "content": "spectrum:titration_barrel_tapping",
+      "name": "Tap a bottle of Golden Apple Cider",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:infused_beverage"
+            ],
+            "predicates": {
+              "spectrum:infused_beverage": {
+                "variant": "golden_apple_cider"
+              }
+            }
+          }
+        ]
+      },
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.7,
+      "timeMult": 13.05,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:loot_bag_common"
+        },
+        {
+          "type": "item",
+          "content": "minecraft:emerald_block"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "content": {
+    "perfect": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Make 3 perfect catches",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 383.3333,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "quick": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a fish within 4 seconds",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "streak_5": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Reach a perfect streak of 5",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "rare_perfect": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Perfectly catch a rare fish",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "epic_perfect": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Perfectly catch an epic fish",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "streak_10": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Reach a perfect streak of 10",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "legendary_perfect": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Perfectly catch a legendary fish",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "quick_perfect_epic": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Perfectly catch an epic fish within 10 seconds",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "trophy": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a top 5% fish (non-golden)",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "record": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a top 1% fish (non-golden)",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "trophy_rare": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a top 5% rare fish (non-golden)",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "trophy_epic": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a top 5% epic fish (non-golden)",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "trophy_legendary": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a top 10% legendary fish (non-golden)",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "golden": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch a golden fish",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "golden_perfect": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Perfectly catch a golden fish",
+      "icon": "minecraft:fishing_rod",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sea_bass": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Sea Bass in the ocean by day",
+      "icon": "starcatcher:sea_bass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "blossomfish": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Blossomfish in a clear cherry grove",
+      "icon": "starcatcher:blossomfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "frostjaw_trout": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Frostjaw Trout in a cold lake",
+      "icon": "starcatcher:frostjaw_trout",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.25,
+      "timeMult": 24.97,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "embergill": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Embergill in Nether lava",
+      "icon": "starcatcher:embergill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "chorus_minnow": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Chorus Minnow in the End sky",
+      "icon": "starcatcher:chorus_minnow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.18,
+      "timeMult": 21.16,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mothfish": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Mothfish in a cold river at night",
+      "icon": "starcatcher:mothfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.57,
+      "timeMult": 19.5,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "glowing_dark": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Glowing Dark in the Deep Dark",
+      "icon": "starcatcher:glowing_dark",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.57,
+      "timeMult": 19.5,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "aurora": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "conditions": {},
+      "name": "Catch Aurora in Ice Spikes at night",
+      "icon": "starcatcher:aurora",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.57,
+      "timeMult": 19.5,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    }
+  }
+}

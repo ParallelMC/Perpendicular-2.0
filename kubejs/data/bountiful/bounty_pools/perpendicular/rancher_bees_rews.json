@@ -1,0 +1,239 @@
+{
+  "content": {
+    "ashy_mining_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Ashy Mining Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:ashy_mining_bee",
+          "name": "Ashy Mining Bee"
+        }
+      }
+    },
+    "blue_banded_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Blue Banded Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:blue_banded_bee",
+          "name": "Blue Banded Bee"
+        }
+      }
+    },
+    "bumble_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Bumble Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:bumble_bee",
+          "name": "Bumble Bee"
+        }
+      }
+    },
+    "chocolate_mining_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Chocolate Mining Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:chocolate_mining_bee",
+          "name": "Chocolate Mining Bee"
+        }
+      }
+    },
+    "digger_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Digger Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:digger_bee",
+          "name": "Digger Bee"
+        }
+      }
+    },
+    "green_carpenter_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Green Carpenter Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:green_carpenter_bee",
+          "name": "Green Carpenter Bee"
+        }
+      }
+    },
+    "leafcutter_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Leafcutter Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:leafcutter_bee",
+          "name": "Leafcutter Bee"
+        }
+      }
+    },
+    "mason_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Mason Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:mason_bee",
+          "name": "Mason Bee"
+        }
+      }
+    },
+    "reed_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Reed Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:reed_bee",
+          "name": "Reed Bee"
+        }
+      }
+    },
+    "resin_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Resin Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:resin_bee",
+          "name": "Resin Bee"
+        }
+      }
+    },
+    "sweat_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Sweat Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:sweat_bee",
+          "name": "Sweat Bee"
+        }
+      }
+    },
+    "yellow_black_carpenter_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Yellow-Black Carpenter Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 0.7,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:yellow_black_carpenter_bee",
+          "name": "Yellow-Black Carpenter Bee"
+        }
+      }
+    },
+    "slimy_bee": {
+      "type": "item",
+      "content": "productivebees:bee_cage",
+      "name": "Caged Slimy Bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3400,
+      "rarity": "LEGENDARY",
+      "weightMult": 4,
+      "components": {
+        "minecraft:custom_data": {
+          "entity": "productivebees:configurable_bee",
+          "type": "productivebees:slimy",
+          "name": "Slimy Bee"
+        }
+      }
+    }
+  }
+}

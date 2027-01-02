@@ -1,0 +1,543 @@
+{
+  "content": {
+    "arts_and_crafts_finale_pottery_sherd": {
+      "type": "item",
+      "content": "arts_and_crafts:finale_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "arts_and_crafts_gateway_pottery_sherd": {
+      "type": "item",
+      "content": "arts_and_crafts:gateway_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "arts_and_crafts_pottery_sherd": {
+      "type": "item",
+      "content": "arts_and_crafts:pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "arts_and_crafts_roll_pottery_sherd": {
+      "type": "item",
+      "content": "arts_and_crafts:roll_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "arts_and_crafts_ruined_pottery_sherd": {
+      "type": "item",
+      "content": "arts_and_crafts:ruined_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "arts_and_crafts_sus_pottery_sherd": {
+      "type": "item",
+      "content": "arts_and_crafts:sus_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "caverns_and_chasms_boom_pottery_sherd": {
+      "type": "item",
+      "content": "caverns_and_chasms:boom_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "caverns_and_chasms_cast_pottery_sherd": {
+      "type": "item",
+      "content": "caverns_and_chasms:cast_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "caverns_and_chasms_ride_pottery_sherd": {
+      "type": "item",
+      "content": "caverns_and_chasms:ride_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "caverns_and_chasms_stalker_pottery_sherd": {
+      "type": "item",
+      "content": "caverns_and_chasms:stalker_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "galosphere_thirst_pottery_sherd": {
+      "type": "item",
+      "content": "galosphere:thirst_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "galosphere_wave_pottery_sherd": {
+      "type": "item",
+      "content": "galosphere:wave_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_sealed_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:sealed_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_spectre_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:spectre_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_marionette_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:marionette_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_eldritch_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:eldritch_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_deception_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:deception_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_firearm_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:firearm_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_botanical_pottery_sherd": {
+      "type": "item",
+      "content": "netherexp:botanical_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "neapolitan_reflection_pottery_sherd": {
+      "type": "item",
+      "content": "neapolitan:reflection_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "neapolitan_scream_pottery_sherd": {
+      "type": "item",
+      "content": "neapolitan:scream_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "neapolitan_snack_pottery_sherd": {
+      "type": "item",
+      "content": "neapolitan:snack_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "neapolitan_spider_pottery_sherd": {
+      "type": "item",
+      "content": "neapolitan:spider_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "dungeonsdelight_gluttony_pottery_sherd": {
+      "type": "item",
+      "content": "dungeonsdelight:gluttony_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "upgrade_aquatic_predator_pottery_sherd": {
+      "type": "item",
+      "content": "upgrade_aquatic:predator_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.7
+    },
+    "netherexp_ossified_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:ossified_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_trample_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:trample_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_phase_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:phase_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_ghoul_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:ghoul_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_wretched_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:wretched_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_treacherous_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:treacherous_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_cirripedia_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:cirripedia_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_occult_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:occult_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_sealed_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:sealed_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "netherexp_obfuscated_gargoyle_statue": {
+      "type": "item",
+      "content": "netherexp:obfuscated_gargoyle_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "nomansland_ancestral_carving": {
+      "type": "item",
+      "content": "nomansland:ancestral_carving",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1400,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "nomansland_ancestral_effigy": {
+      "type": "item",
+      "content": "nomansland:ancestral_effigy",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "supplementaries_antique_ink": {
+      "type": "item",
+      "content": "supplementaries:antique_ink",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "mozaik_bone_template": {
+      "type": "item",
+      "content": "mozaik:bone_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_bubble_template": {
+      "type": "item",
+      "content": "mozaik:bubble_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_button_template": {
+      "type": "item",
+      "content": "mozaik:button_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_cane_template": {
+      "type": "item",
+      "content": "mozaik:cane_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_fork_template": {
+      "type": "item",
+      "content": "mozaik:fork_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_horn_template": {
+      "type": "item",
+      "content": "mozaik:horn_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_point_template": {
+      "type": "item",
+      "content": "mozaik:point_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_tree_template": {
+      "type": "item",
+      "content": "mozaik:tree_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "mozaik_worm_template": {
+      "type": "item",
+      "content": "mozaik:worm_template",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "cataclysm_goddess_statue": {
+      "type": "item",
+      "content": "cataclysm:goddess_statue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1900,
+      "rarity": "RARE",
+      "weightMult": 0.45
+    },
+    "immersive_pillagers_rusty_key": {
+      "type": "item",
+      "content": "immersive_pillagers:rusty_key",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC",
+      "weightMult": 0.35
+    }
+  }
+}

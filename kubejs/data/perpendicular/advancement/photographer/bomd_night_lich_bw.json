@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bosses_of_mass_destruction:lich"
+          }
+        ],
+        "frame": {
+          "type": "black_and_white"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "content": {
+    "storage_cell_4k": {
+      "type": "item",
+      "content": "ae2:item_storage_cell_4k",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1700,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "me_chest": {
+      "type": "item",
+      "content": "ae2:chest",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "soul_vial": {
+      "type": "item",
+      "content": "enderio:soul_vial",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "charged_minigun": {
+      "type": "item",
+      "content": "pneumaticcraft:minigun",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1950,
+      "rarity": "RARE",
+      "weightMult": 0.9,
+      "name": "Loaded Pneumatic Minigun",
+      "components": {
+        "pneumaticcraft:air": 30000,
+        "pneumaticcraft:minigun_magazine": [
+          {
+            "slot": 0,
+            "item": {
+              "id": "pneumaticcraft:gun_ammo",
+              "count": 1
+            }
+          }
+        ]
+      }
+    },
+    "extendo_grip": {
+      "type": "item",
+      "content": "create:extendo_grip",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "wand_of_symmetry": {
+      "type": "item",
+      "content": "create:wand_of_symmetry",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2450,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "me_drive": {
+      "type": "item",
+      "content": "ae2:drive",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "me_controller": {
+      "type": "item",
+      "content": "ae2:controller",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2600,
+      "rarity": "EPIC",
+      "weightMult": 1
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "objectives": [
+        "brewer_vinery_objs",
+        "brewer_keg_objs",
+        "brewer_spectrum_objs"
+    ],
+    "rewards": [
+        "brewer_beverage_rews",
+        "brewer_supplies_rews",
+        "generic_rews",
+        "brewer_heads_rews",
+        "brewer_plushies_rews"
+    ],
+    "canSpawn": true,
+    "canReveal": true,
+    "canWanderBuy": true
+}

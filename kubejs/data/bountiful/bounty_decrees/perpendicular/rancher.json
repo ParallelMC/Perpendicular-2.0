@@ -1,0 +1,16 @@
+{
+  "objectives": [
+    "rancher_objs"
+  ],
+  "rewards": [
+    "rancher_supplies_rews",
+    "rancher_gear_rews",
+    "rancher_bees_rews",
+    "generic_rews",
+    "rancher_heads_rews",
+    "rancher_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

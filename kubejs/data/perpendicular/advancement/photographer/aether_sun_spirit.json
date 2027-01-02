@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "aether:sun_spirit"
+          }
+        ],
+        "location_in_frame": {
+          "structures": "aether:gold_dungeon"
+        }
+      }
+    }
+  }
+}

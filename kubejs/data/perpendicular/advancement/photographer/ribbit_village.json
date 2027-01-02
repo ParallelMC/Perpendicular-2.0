@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "ribbits:ribbit"
+          }
+        ],
+        "location_in_frame": {
+          "structures": "ribbits:ribbit_village"
+        }
+      }
+    }
+  }
+}

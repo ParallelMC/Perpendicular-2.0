@@ -1,0 +1,69 @@
+{
+  "content": {
+    "common": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9",
+      "icon": "lightmanscurrency:coin_copper",
+      "name": "9 Copper Riftcoins",
+      "amount": {
+        "min": 9,
+        "max": 9
+      },
+      "unitWorth": 83.3333,
+      "rarity": "COMMON",
+      "weightMult": 4
+    },
+    "uncommon": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12",
+      "icon": "lightmanscurrency:coin_copper",
+      "name": "12 Copper Riftcoins",
+      "amount": {
+        "min": 12,
+        "max": 12
+      },
+      "unitWorth": 75,
+      "rarity": "UNCOMMON",
+      "weightMult": 5
+    },
+    "rare": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15",
+      "icon": "lightmanscurrency:coin_copper",
+      "name": "15 Copper Riftcoins",
+      "amount": {
+        "min": 15,
+        "max": 15
+      },
+      "unitWorth": 76.6667,
+      "rarity": "RARE",
+      "weightMult": 10
+    },
+    "epic": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3",
+      "icon": "lightmanscurrency:coin_iron",
+      "name": "3 Iron Riftcoins",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 533.3333,
+      "rarity": "EPIC",
+      "weightMult": 16
+    },
+    "legendary": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5",
+      "icon": "lightmanscurrency:coin_iron",
+      "name": "5 Iron Riftcoins",
+      "amount": {
+        "min": 5,
+        "max": 5
+      },
+      "unitWorth": 400,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    }
+  }
+}

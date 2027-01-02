@@ -1,0 +1,15 @@
+{
+  "objectives": [
+    "hunter_objs"
+  ],
+  "rewards": [
+    "hunter_cages_rews",
+    "hunter_buckets_rews",
+    "hunter_eggs_rews",
+    "hunter_heads_rews",
+    "hunter_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

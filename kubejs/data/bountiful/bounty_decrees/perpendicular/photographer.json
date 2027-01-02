@@ -1,0 +1,13 @@
+{
+  "objectives": [
+    "photographer_objs"
+  ],
+  "rewards": [
+    "photographer_coin_rews",
+    "photographer_heads_rews",
+    "photographer_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

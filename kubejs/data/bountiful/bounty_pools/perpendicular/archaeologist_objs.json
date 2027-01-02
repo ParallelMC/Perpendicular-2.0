@@ -1,0 +1,708 @@
+{
+  "content": {
+    "lilis_pottery_black_brick": {
+      "type": "item",
+      "content": "lilis_pottery:black_brick",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_black_clay_ball": {
+      "type": "item",
+      "content": "lilis_pottery:black_clay_ball",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_blue_brick": {
+      "type": "item",
+      "content": "lilis_pottery:blue_brick",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_blue_clay_ball": {
+      "type": "item",
+      "content": "lilis_pottery:blue_clay_ball",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_red_brick": {
+      "type": "item",
+      "content": "lilis_pottery:red_brick",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_red_clay_ball": {
+      "type": "item",
+      "content": "lilis_pottery:red_clay_ball",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_white_brick": {
+      "type": "item",
+      "content": "lilis_pottery:white_brick",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_white_clay_ball": {
+      "type": "item",
+      "content": "lilis_pottery:white_clay_ball",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_yellow_brick": {
+      "type": "item",
+      "content": "lilis_pottery:yellow_brick",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lilis_pottery_yellow_clay_ball": {
+      "type": "item",
+      "content": "lilis_pottery:yellow_clay_ball",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 25,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "minecraft_music_disc_13": {
+      "type": "item",
+      "content": "minecraft:music_disc_13",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_cat": {
+      "type": "item",
+      "content": "minecraft:music_disc_cat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_blocks": {
+      "type": "item",
+      "content": "minecraft:music_disc_blocks",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_chirp": {
+      "type": "item",
+      "content": "minecraft:music_disc_chirp",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_far": {
+      "type": "item",
+      "content": "minecraft:music_disc_far",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_mall": {
+      "type": "item",
+      "content": "minecraft:music_disc_mall",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_mellohi": {
+      "type": "item",
+      "content": "minecraft:music_disc_mellohi",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_stal": {
+      "type": "item",
+      "content": "minecraft:music_disc_stal",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_strad": {
+      "type": "item",
+      "content": "minecraft:music_disc_strad",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_ward": {
+      "type": "item",
+      "content": "minecraft:music_disc_ward",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_11": {
+      "type": "item",
+      "content": "minecraft:music_disc_11",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "minecraft_music_disc_wait": {
+      "type": "item",
+      "content": "minecraft:music_disc_wait",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.65,
+      "timeMult": 10.18
+    },
+    "lightmanscurrency_coinjar_blue": {
+      "type": "item",
+      "content": "lightmanscurrency:coinjar_blue",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 550,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "etcetera_terracotta_vase": {
+      "type": "item",
+      "content": "etcetera:terracotta_vase",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 300,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "minecraft_nautilus_shell": {
+      "type": "item",
+      "content": "minecraft:nautilus_shell",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "netherexp_fossil_ore": {
+      "type": "item",
+      "content": "netherexp:fossil_ore",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "upgrade_aquatic_embedded_ammonite": {
+      "type": "item",
+      "content": "upgrade_aquatic:embedded_ammonite",
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "unitWorth": 650,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "minecraft_angler_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:angler_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_archer_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:archer_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_arms_up_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:arms_up_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_blade_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:blade_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_brewer_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:brewer_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_burn_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:burn_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_danger_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:danger_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_explorer_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:explorer_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_friend_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:friend_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_heart_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:heart_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_heartbreak_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:heartbreak_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_howl_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:howl_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_miner_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:miner_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_mourner_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:mourner_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_plenty_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:plenty_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_prize_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:prize_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_sheaf_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:sheaf_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_shelter_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:shelter_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_skull_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:skull_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_snort_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:snort_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_flow_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:flow_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_guster_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:guster_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "minecraft_scrape_pottery_sherd": {
+      "type": "item",
+      "content": "minecraft:scrape_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6,
+      "timeMult": 12.08
+    },
+    "quark_music_disc_drips": {
+      "type": "item",
+      "content": "quark:music_disc_drips",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_ocean": {
+      "type": "item",
+      "content": "quark:music_disc_ocean",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_rain": {
+      "type": "item",
+      "content": "quark:music_disc_rain",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_wind": {
+      "type": "item",
+      "content": "quark:music_disc_wind",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_fire": {
+      "type": "item",
+      "content": "quark:music_disc_fire",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_clock": {
+      "type": "item",
+      "content": "quark:music_disc_clock",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_crickets": {
+      "type": "item",
+      "content": "quark:music_disc_crickets",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "quark_music_disc_chatter": {
+      "type": "item",
+      "content": "quark:music_disc_chatter",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65,
+      "timeMult": 9.16
+    },
+    "minecraft_heart_of_the_sea": {
+      "type": "item",
+      "content": "minecraft:heart_of_the_sea",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "timeMult": 6.14
+    },
+    "rubinated_nether_bronze_vase": {
+      "type": "item",
+      "content": "rubinated_nether:bronze_vase",
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "weightMult": 1
+    }
+  }
+}

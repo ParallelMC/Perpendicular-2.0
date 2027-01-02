@@ -1,0 +1,81 @@
+{
+  "content": {
+    "panda": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_panda",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    },
+    "wolf": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_wolf",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    },
+    "cat": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_cat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    },
+    "rabbit": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_rabbit",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    },
+    "llama": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_llama",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    },
+    "trader_lama": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_trader_lama",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    },
+    "armadillo": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_armadillo",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0415
+    }
+  }
+}

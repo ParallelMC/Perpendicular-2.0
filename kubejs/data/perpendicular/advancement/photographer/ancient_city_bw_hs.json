@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "location_in_frame": {
+          "structures": "minecraft:ancient_city"
+        },
+        "camera": {
+          "film": {
+            "items": "exposure:high_sensitivity_black_and_white_film"
+          }
+        }
+      }
+    }
+  }
+}

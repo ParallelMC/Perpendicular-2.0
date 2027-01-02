@@ -1,0 +1,16 @@
+{
+  "objectives": [
+    "chef_objs"
+  ],
+  "rewards": [
+    "chef_gear_rews",
+    "chef_foods_rews",
+    "chef_sandwiches_rews",
+    "generic_rews",
+    "chef_heads_rews",
+    "chef_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

@@ -1,0 +1,15 @@
+{
+  "objectives": [
+    "archaeologist_objs"
+  ],
+  "rewards": [
+    "archaeologist_artifact_rews",
+    "archaeologist_maps_rews",
+    "generic_rews",
+    "archaeologist_heads_rews",
+    "archaeologist_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "caught": {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "max_percentile": 10,
+        "exclude_golden": true,
+        "rarity": "legendary"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "minecraft:frog"
+          }
+        ],
+        "location_in_frame": {
+          "block": {
+            "blocks": "minecraft:lily_pad"
+          }
+        }
+      }
+    }
+  }
+}

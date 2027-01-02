@@ -1,0 +1,92 @@
+{
+  "content": {
+    "supp_bomb": {
+      "type": "item",
+      "content": "supplementaries:bomb",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 125,
+      "rarity": "COMMON",
+      "weightMult": 1.2
+    },
+    "tnt": {
+      "type": "item",
+      "content": "minecraft:tnt",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 125,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "tiny_tnt": {
+      "type": "item",
+      "content": "ae2:tiny_tnt",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 65,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "tmt": {
+      "type": "item",
+      "content": "caverns_and_chasms:tmt",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 185,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1
+    },
+    "alumentum": {
+      "type": "item",
+      "content": "thaumaturge:alumentum",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 190,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1
+    },
+    "palladium_bomb": {
+      "type": "item",
+      "content": "galosphere:palladium_bomb",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1
+    },
+    "blue_bomb": {
+      "type": "item",
+      "content": "supplementaries:bomb_blue",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 360,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "wither_cannon": {
+      "type": "item",
+      "content": "essentials:wither_cannon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "EPIC",
+      "weightMult": 1
+    }
+  }
+}
