@@ -3339,7 +3339,8 @@ hash = "444a4a3e7f08964eed44576846b989bbc603d01d232c1a8cff190a2ec0f73461"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/functionalstorage.js"
-hash = "d7325ce652da604618938d0a75ceacc0e345b373d2ad96caa42f66e9912fa888"
+hash = "3cf3ebb0a7f44e9b4fa3cd5a5f95396dfd2dc6182b71a7bca7fc6173731ee765"
+
 
 [[files]]
 file = "kubejs/server_scripts/recipes/oritech.js"
