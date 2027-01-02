@@ -33,6 +33,14 @@ file = "config/advancementframes-client.toml"
 hash = "38227f1ad6c8a0c8819b672e7435c2057c62622a5df0fe98111bc19e31f31fda"
 
 [[files]]
+file = "config/ae2-client.toml"
+hash = "db948af15ea95e619fbf40fe8d0a34c25c6fe6e4091eed9e6a7e4adbb328e69a"
+
+[[files]]
+file = "config/ae2-common.toml"
+hash = "62bedee68a814e420bd66907985883a3860afe7ef5ffbcc3a859fc516cc00b23"
+
+[[files]]
 file = "config/aeroclaims-server.toml"
 hash = "011681c7ac9ef381fa2f9a9283c96d2324956ec373a82671a6505da903f83537"
 
@@ -78,7 +86,7 @@ hash = "7173b7767a7936bafc649168a17abac22a89061331471aebdbfa9ad77af21e3b"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "14deff04e2067a4a36af2780dfa8661ebfdfd46798df0ef02232de78b33b8f2a"
+hash = "7aa9f35046149767eaadc24209ffe743b96a8c41165c2790eacf1fc9fbf42f9b"
 
 [[files]]
 file = "config/bcc-common.toml"
@@ -118,7 +126,7 @@ hash = "801f639e552c1acbb2444fb19ff8501237b64af859cda89376f6712e8d8390b7"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "c133ff594ff2b8512803d389bf39af8da9a734bec32a16c3b3734b4bd6b7afc6"
+hash = "15f235ee618866741a94a15fe10444b79ccbae0cd5b9f178a25671abb42461e5"
 
 [[files]]
 file = "config/darkerdepths-common.toml"
@@ -134,7 +142,15 @@ hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
-hash = "b1a0c3d3ff0b47cf2dfd75d14726eedcb9ce4ff51b35999f6f6a1952e187b2eb"
+hash = "998863321d65f6ab53ec60a58b3e354f228fd789c29db43f00f4e0c6144ee71d"
+
+[[files]]
+file = "config/elytra-trims.json"
+hash = "351f4e4bf99a8b16d6ac9ffe99db066e18744bd3579a7fd855afe086d3eef1ee"
+
+[[files]]
+file = "config/elytra-tuning.json"
+hash = "a2884238eb8afbfcc48dc939cda2398c62ff323462f13dccd66a712b3045c8d0"
 
 [[files]]
 file = "config/emi.css"
@@ -1817,8 +1833,20 @@ file = "kubejs/assets/prep/textures/sites/list_exploration.png"
 hash = "fcad6ddf6dfa67b67d6200776aec21ce9b854a15c1e85280d9072f083b0d0499"
 
 [[files]]
-file = "kubejs/assets/prep/textures/sites/list_magic.png"
-hash = "988242a983ed0d55753cde1e5466853de0c3af69efdc54918f4412d142f7faac"
+file = "config/lightmanscurrency-common.txt"
+hash = "1b01bd1b4a2bd1063baaa45842671e74947b4449ee8062cb890c6f4b259b896b"
+
+[[files]]
+file = "config/lightmanscurrency-server.txt"
+hash = "40b8b622b41345cc54396e334e4f5b9aebeaa72a6a4872ca34806a96d1db6c85"
+
+[[files]]
+file = "config/lightmanscurrency/SeasonalEvents.json"
+hash = "2e7e38eda411b2471241917e4db6a48dd10383e5916bba37659bbf07df086d06"
+
+[[files]]
+file = "config/lmft.json"
+hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
 
 [[files]]
 file = "kubejs/assets/prep/textures/sites/list_misc.png"
@@ -2093,8 +2121,28 @@ file = "kubejs/assets/prep/textures/sites/site_neovitae_2.png"
 hash = "d20be1aab40e5511a8d78a4a3908f2515655da5a32b55f4c12311087aeb8b097"
 
 [[files]]
-file = "kubejs/assets/prep/textures/sites/site_oritech.png"
-hash = "3e9d3df89e511a1b49c2ab5bbdd05d4a1e80d88c42206366d796d3df4b54a456"
+file = "kubejs/assets/advanced_ae/lang/en_us.json"
+hash = "2c1270569a103ebfc2dfb038e27b75cee21fb91d18faca475b134af17237ccae"
+
+[[files]]
+file = "kubejs/assets/ae2/lang/en_us.json"
+hash = "69d5af9b9dcfece16360f55a6e1093e49ff4d63614444025e21c6340dff79641"
+
+[[files]]
+file = "kubejs/assets/enderio/lang/en_us.json"
+hash = "8f8fa6efab99dc14ce192d24e8b11d672aef8268149d5e7e8775ebbe180b2041"
+
+[[files]]
+file = "kubejs/assets/extendedae/lang/en_us.json"
+hash = "ff1553424aa319176f4fb146be55c2947159096d61b7f93fe51f672b93f20df8"
+
+[[files]]
+file = "kubejs/assets/ftbquests/lang/en_us.json"
+hash = "1f5fef08c58aaf54be12135a135fbc4339a7fbca5d2c9c9b3069e04adf813be8"
+
+[[files]]
+file = "kubejs/assets/jaopca/lang/en_us.json"
+hash = "9353149159b52e915e931a069e04a8033d6b20ba0e6155a69f90aa2ccc28dc86"
 
 [[files]]
 file = "kubejs/assets/prep/textures/sites/site_oritech_2.png"
@@ -2109,12 +2157,20 @@ file = "kubejs/assets/prep/textures/sites/site_oritech_4.png"
 hash = "8ed7c065572a0498bdac20aeeb7a26b5a3ff07a43e6f4949d08b6f9b6763ff96"
 
 [[files]]
-file = "kubejs/assets/prep/textures/sites/site_pastel.png"
-hash = "2f4e3d3d495acea3b352befa0cfce591c31343c880b6f94f43825973c7b07dcb"
+file = "kubejs/assets/minecraft/atlases/blocks.json"
+hash = "29fa97525f49e8150f95be46d7adcc15577696ac9ee30e026deab112e2ff2fb1"
 
 [[files]]
-file = "kubejs/assets/prep/textures/sites/site_pneumaticcraft.png"
-hash = "1b38fd221d1fa5369b8ec814a338f28ab436693976400c7625a8baf856026757"
+file = "kubejs/assets/moresnifferflowers/lang/en_us.json"
+hash = "320c59fc81befb2c2841b7e6e12854ec6ee2290eed187744eadb3e78036e06f1"
+
+[[files]]
+file = "kubejs/assets/oritech/lang/en_us.json"
+hash = "993a27c2da157a414b7b7f07b7fcdfd92dfa9e1ef3721911c2992233f35c3ed7"
+
+[[files]]
+file = "kubejs/assets/perpendicular/lang/en_us.json"
+hash = "9c77aeacd754cf64354cb05e81c21f7638c2b012179216fa06bc6f87e6b20f8c"
 
 [[files]]
 file = "kubejs/assets/prep/textures/sites/site_pneumaticcraft_2.png"
@@ -2217,12 +2273,20 @@ file = "kubejs/assets/prep/textures/sites/site_vehicles.png"
 hash = "8e04c35487ed37a8f189486aee4f9064896e96c16df70205d16cd3385469cabc"
 
 [[files]]
+file = "kubejs/assets/pneumaticcraft/lang/en_us.json"
+hash = "f519e2f05b561b774569f0e5aed882120237cec115d25195c8c363e59d8747b3"
+
+[[files]]
 file = "kubejs/assets/productivebees/lang/en_us.json"
 hash = "fdec607a305f4bde8d9823aa3c7ececc15836c614bcab7dfb48dc15317665040"
 
 [[files]]
 file = "kubejs/client_scripts/emi_cleanup.js"
-hash = "048b5745000511bc1047aa23b4a2965a378ed15e58ae9ba2459413605f471dcb"
+hash = "5ec6c892d082b00e1bba6b9b9ebb142306a746638476881405d91718e972b87a"
+
+[[files]]
+file = "kubejs/client_scripts/emi_flight_potions.js"
+hash = "288878484b5df1dec9bf9c5cc5369c0a3ce9cc10695316b8e6ef1c1a57516eb6"
 
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
@@ -2243,6 +2307,10 @@ hash = "787d2751f0512e7bb1d64520ce1576d63e6845554a61698b4a6b685b2b2d2e5a"
 [[files]]
 file = "kubejs/data/accents/kubejs/recipe_schema/sewing.json"
 hash = "8d5a27ae39077e68f08e3f613c486b86cae6eba34d0a9bae3b8d5ae58f4d113e"
+
+[[files]]
+file = "kubejs/data/advanced_ae/kubejs/recipe_schema/reaction.json"
+hash = "142138e0d891429d08612952fd905950a0e990d4c83570bc8dff033fef67742b"
 
 [[files]]
 file = "kubejs/data/ae2/kubejs/recipe_components.json"
@@ -2369,6 +2437,10 @@ file = "kubejs/data/architects_palette/separated_leaves/twisted.json"
 hash = "ab03a904f0edda23b265616b21b1c427cd31ae4377313223b694111bdd7c13a9"
 
 [[files]]
+file = "kubejs/data/astralsorcery/enchantment/scorching_heat.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "kubejs/data/astralsorcery/kubejs/recipe_components.json"
 hash = "954d5a049dddb0f625662177ed7a36f1212d6010e964bcacda18eb693a65c062"
 
@@ -2407,6 +2479,10 @@ hash = "3b5c9416d9969dd8d616cb9d2e465423e55a765e9880fcef28fe620a5d6010c0"
 [[files]]
 file = "kubejs/data/astralsorcery/kubejs/recipe_schema/lumen_generation.json"
 hash = "ed215b56aff008dfb8fc7a891e99e6d78086337c6b3d6d79af81025cdc7113ad"
+
+[[files]]
+file = "kubejs/data/astralsorcery/loot_modifiers/smelt_loot.json"
+hash = "1d47e4f1b6ea8cc272925f661a466342de313363ee9912635b3c24c0df160ed7"
 
 [[files]]
 file = "kubejs/data/betterarcheology/kubejs/recipe_schema/identifying.json"
@@ -2841,6 +2917,18 @@ file = "kubejs/data/ghosts/separated_leaves/haunted.json"
 hash = "f82fdd03b03a0fcb5cc131809f6608c4d5baab28777e8230273c04e0a0f503ea"
 
 [[files]]
+file = "kubejs/data/lightmanscurrency/enchantment/coin_magnet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/enchantment/money_mending.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/enchantment/money_mending_chocolate.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "kubejs/data/lilis_pottery/kubejs/recipe_schema/firing.json"
 hash = "1afd51edcdb1cb91065431dc85a6ed2760b72dae952ff19bd0905841c5396be8"
 
@@ -3062,7 +3150,7 @@ hash = "a2f445524e4eac9b9bbc961eae7dca483f02de9c4548d7f48088195f156f08a1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/wooded_badlands.json"
-hash = "e4fd6c3dfa68fcd5f1ad193d284c22439a7669c503e03a83a1dca1688f8f7334"
+hash = "ae03b1695aaa8a7125f58b1a8e9b12ccaeb0efbc02cfa7164feddf5511703a08"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/configured_feature/flower_cherry.json"
@@ -3167,6 +3255,10 @@ hash = "7843ce92d2e476cb3f539f77efacd9cd940e797974eacc116ad8cd865c81604a"
 [[files]]
 file = "kubejs/data/neovitae/kubejs/recipe_schema/sentient_downgrade.json"
 hash = "542fbfca99fe736c8c04faab66c4a0d34326a3bc190110e54fd69f7a6677c1db"
+
+[[files]]
+file = "kubejs/data/neovitae/modonomicon/books/guide/entries/tabula_vitae/flask_flight.json"
+hash = "d5eb24f327051645319a1b07c047bb28f0d79dbd56f1c8addab44b668dd58561"
 
 [[files]]
 file = "kubejs/data/netherdescent/separated_leaves/arisian.json"
@@ -3902,15 +3994,15 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/aether/ambrosium.json"
-hash = "897fa0a4e2667ef92cdf9847f3488d60c87e1a0051f4eeb1684fe3f981bfc2b4"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/aether/gravitite.json"
-hash = "e4d24bb87d8cd10336ddbd88015654b0d78f3e72b5f9e36025a79d2e189ece4c"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/aether/zanite.json"
-hash = "997cf8a8cb2ac11893fd2187587587c5fb6ae2b35d43e464dfcc7a3d36764a78"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/alloys/brass.json"
@@ -3990,10 +4082,6 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/enderio/vibrant_alloy.json"
-hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
-
-[[files]]
-file = "kubejs/data/productivebees/productivebees/experience.json"
 hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
@@ -4114,19 +4202,15 @@ hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/tropicraft/azurite.json"
-hash = "6e909545edd2337c2ec020eb2102315b6b10f5003da891d94738322501906082"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/tropicraft/eudialyte.json"
-hash = "8f3b937c1503488875bd57824d9dbab9613c6263de1c5cd9ada65fa1b412de39"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/productivebees/productivebees/tropicraft/shaka.json"
-hash = "e96d24bcd1b7222e1cd96ce7e18e80bc0abfb26f710d3768cf9bab90a0c229ca"
-
-[[files]]
-file = "kubejs/data/productivebees/productivebees/wanna.json"
-hash = "40125484ca26de5a2445c1a4652b706ccbc7b4e535677a5077d111e0e506e118"
+hash = "4987e0f67444d0c4760beb3fa9eb4765c8087e1745da764d98cec2853cda6897"
 
 [[files]]
 file = "kubejs/data/ratatouille/kubejs/recipe_components.json"
@@ -4303,6 +4387,10 @@ hash = "5bcf307a94751f0a6d4831aea2757df8a8dcb5b17ec01b6fc3eb89cfa6ec297d"
 [[files]]
 file = "kubejs/data/spectrum/kubejs/recipe_schema/titration_barrel.json"
 hash = "da3c8757d3113b6ace2144d9ca0ac42c423ee922f258b07d9aea71be053cc1f1"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_modifiers/trophy_hunter.json"
+hash = "8c6a179cab6c03913e6f86b42e8bacdbd6632e8d9fe512323ca347263a1bafbd"
 
 [[files]]
 file = "kubejs/data/spectrum/separated_leaves/black.json"
@@ -4762,7 +4850,7 @@ hash = "e74fe6523a16751109dd2b6c5cc8c23e3e890c4550bd095833d397003f2c2217"
 
 [[files]]
 file = "kubejs/server_scripts/loot/mob_loot.js"
-hash = "890671b3bdf8125fdbe02e0bcbbc362a572ff76f9eb960da6f61e69edcc85f14"
+hash = "b544ab681de2712725a72aca92822b1526c512063b10ce007f8e4b5aefd3f425"
 
 [[files]]
 file = "kubejs/server_scripts/loot/remove_maps_from_nml_pots.js"
@@ -4786,7 +4874,7 @@ hash = "68119d6320998aa0c65c2fb206781f615a2101ffbb3ac955e45329a03d8c5d22"
 
 [[files]]
 file = "kubejs/server_scripts/ore_processing/gems.js"
-hash = "4bd635e04b78a05030b1a471a51ff26bc7693a99ef27999242d44d1c26a515d3"
+hash = "1d3c9d1debea65c0eea41751c8417849394b551363fe54ce3e02ae3e73c53da3"
 
 [[files]]
 file = "kubejs/server_scripts/ore_processing/metals.js"
@@ -4810,11 +4898,15 @@ hash = "c31ab508474ba68a39dee716fb136ea201af2f92a44884af177c2f33efdd0878"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/cross_mod.js"
-hash = "f8207b639d6feb4da43a24d9bb4263511d9ab879eb0f64b5060e7c96ad06b029"
+hash = "66b4241b7e16a6de1a545e67b3ce7da90b6d3b6adf938b41153f8be97475ed4e"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/custom_items.js"
+hash = "7e1baa72c83f252eb23da32e5a674c1555b878ddc7dd1f4316b060afd1349655"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
-hash = "02db4a1be4cab0a99c444d9c799b74ffa51bcd036811ad003a1a2a45ebc9c50a"
+hash = "c571875a8ea09e5d0db027e7d42c3d39aa63cdb0080bb5c0165cdd985cefa884"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/disk_coloring.js"
@@ -4854,7 +4946,15 @@ hash = "d357a434c1a636931e7e8267fb09569dab9677dcabbd728360176f00f0952d39"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/unify_items.js"
-hash = "b9733b1e1eac8b29aad61e2feae8ad3c931d446489b36c0afbed2c4a4dd1c49d"
+hash = "70c3a99b79272b40acaa230882e699d6a010fd6d8fa896a36b5054ea4f1fbab5"
+
+[[files]]
+file = "kubejs/server_scripts/riftcoin_advancements.js"
+hash = "3232991cdfd9295d3a854c9f7b30d374fbf2774f86987b3b825f4bd004ca6d3b"
+
+[[files]]
+file = "kubejs/server_scripts/riftcoin_daily.js"
+hash = "1b790897c34932b876cc8408fa677b8f42722a0c1280ec7f09deba2268d27d18"
 
 [[files]]
 file = "kubejs/server_scripts/starter_items.js"
@@ -4874,11 +4974,11 @@ hash = "69a2bb87f85733e8c73a239bca079b8a1d02131285d3ecbaeeb36e3639e751d8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
-hash = "9da6a121b68f7fa23c38ad9443cf774523af06b16623cb0269385175ed9b1c53"
+hash = "62aa95ab64e37c7902c92ac914d7702328e63e003033047d02294867df499016"
 
 [[files]]
 file = "kubejs/server_scripts/tags/curios.js"
-hash = "24336dacc668595a62ebcfe39eb617e349914b4b1a1f25c1fcd93ddce5d69388"
+hash = "49b5f2d57e6773891f6566e4f11fc13079d86562ea939fffedada2b08f14a247"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"
@@ -4890,11 +4990,15 @@ hash = "8a830efda7e4e87f8581fee4be362715c060c21e5a08cc92f2b8854e1d422ef6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "809a09f90a718d74f986da130950c879b62532c2012280df9792d9b5b9f5ec74"
+hash = "bdf0b3636188134db9436e771b5258d42389596d9d987abe81d5f74b358b4fb0"
 
 [[files]]
 file = "kubejs/server_scripts/tags/magnetic_blocks.js"
-hash = "859af12a1037f4402e40703fbfad68a162677b5e0d40f4134aec130550daf2ef"
+hash = "556f2387e806a03273c1c4cede8e8c7a55509b040ad0e5a99045a9db9805271c"
+
+[[files]]
+file = "kubejs/server_scripts/tags/pipe_connector.js"
+hash = "8810c9e138500c1ff29082daf57acbff44a983c1e6c519b51fc38d0098e300ba"
 
 [[files]]
 file = "kubejs/server_scripts/tags/sable_physics.js"
@@ -4910,15 +5014,11 @@ hash = "314ba32c128268e05722d5e0dd7d5a6b71b1fe55fb6eeb23730126222e891565"
 
 [[files]]
 file = "kubejs/server_scripts/tags/tooltip_assignments.js"
-hash = "6bda6ef086375743c30403f73df7f4fad70f1922515df527cbc6b3265d21be7d"
+hash = "2a61f98609eaa670d881da51130d20b54b2755ca6d2753564cb966f63ff1f954"
 
 [[files]]
-file = "kubejs/server_scripts/unread_dot.js"
-hash = "5930d6c8c2bbfa5e57bcb777eaf6cb22846ef3639196a90b817673efd188cceb"
-
-[[files]]
-file = "kubejs/startup_scripts/aether_concentrates.js"
-hash = "940190e34bb5195f5c4ef6f0c34ca56c48878b367ec6caa5a99ae068d596f90a"
+file = "kubejs/startup_scripts/dragon_egg.js"
+hash = "e83eec0cc026fcc83a28ddbfbd36fd8768e8e4119f2904b7612e0d6b8dfc98d3"
 
 [[files]]
 file = "kubejs/startup_scripts/currency_item.js"
@@ -4926,7 +5026,43 @@ hash = "43a27d3db0f53fd81ca53d84141e6370a9b4fafa137c2712380b0f43667bc390"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
-hash = "445f7bd4e154386931865461c8837ade854830fd5761004b09d46c58705124ed"
+hash = "896c30158d15f43d3f4708ed63c2ca9634ab460b863eeed46b68f6651be4402e"
+
+[[files]]
+file = "kubejs/startup_scripts/items/aether_concentrates.js"
+hash = "940190e34bb5195f5c4ef6f0c34ca56c48878b367ec6caa5a99ae068d596f90a"
+
+[[files]]
+file = "kubejs/startup_scripts/items/aetherium_alloy.js"
+hash = "2b553358c775ed0ff121c48b68b289beb608ebce8cd835f5288381c975ca9a04"
+
+[[files]]
+file = "kubejs/startup_scripts/items/flight_flask.js"
+hash = "3af9de0734433b286b43b9d5937b80ca8e02f6082ae616322fe2460354c88bcd"
+
+[[files]]
+file = "kubejs/startup_scripts/items/for_all_essence.js"
+hash = "83e6b466402ea0001802d7feb607c87f5095b3d5aa00cedab53341db2f5c0260"
+
+[[files]]
+file = "kubejs/startup_scripts/items/gliding_potion.js"
+hash = "ce86ba747f3248aab5a6013a1a940cae6cc975528d71c36462cc9c30e3c6c181"
+
+[[files]]
+file = "kubejs/startup_scripts/items/gravity_potions.js"
+hash = "9cbc065d843cd0b81cb61364436a3ded95eff7aeb7090009d12040b6dd094058"
+
+[[files]]
+file = "kubejs/startup_scripts/items/rewind_potion.js"
+hash = "6fe5d58ca431a11969fbec5f03771af42d36364de9be5c38714f97d6d9995739"
+
+[[files]]
+file = "kubejs/startup_scripts/items/stabilized_rift.js"
+hash = "d6652b7457c767016a9a3c63412ef3457c8c93dc8c11c3e542b0bd7785c104fc"
+
+[[files]]
+file = "kubejs/startup_scripts/perpendicular.js"
+hash = "32a4b01f3ed2c59c690d827fb4a9068ff2878fa8aba306f6aac2898749ca3aae"
 
 [[files]]
 file = "kubejs/startup_scripts/forall_key.js"
@@ -4953,6 +5089,11 @@ metafile = true
 [[files]]
 file = "mods/accessories.pw.toml"
 hash = "ee096237cb56c7923b21340657cf9e041230875c837ff5ce02bf8e747dcccd7c"
+metafile = true
+
+[[files]]
+file = "mods/adorable-hamster-pets.pw.toml"
+hash = "445d7262924f19c6d30f04aa4188e5156837825b4061a0d8565d3104b3596050"
 metafile = true
 
 [[files]]
@@ -5701,6 +5842,11 @@ hash = "ed8567d87cbc834adced5c0087dcd7596b133ece6f0f764ab8c4b23a7d37c228"
 metafile = true
 
 [[files]]
+file = "mods/elytra-tuning.pw.toml"
+hash = "87710eee5d949743997f1d801889ce70576b3feee67f6d97bb916924b5578a81"
+metafile = true
+
+[[files]]
 file = "mods/emi-enchanting.pw.toml"
 hash = "d9f6a9f2b4c64f771e3a066c8b62c58432737e7f4796d511fe0032611e64843f"
 metafile = true
@@ -6206,6 +6352,11 @@ hash = "e235d461621514323d7bac5db8b30dec1188581ee570f378bdc699f424471289"
 metafile = true
 
 [[files]]
+file = "mods/lc-tech.pw.toml"
+hash = "29d5b049a27240bfbd1b98dd4436aeecd60e832f845de2b3e3a98113d720501a"
+metafile = true
+
+[[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "76806236c79f5437953100c618c15aaba2c4e349e29d83113286bb808c687683"
 metafile = true
@@ -6223,6 +6374,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "f7925cdfd85ec09fc2bd47d8329950cc571ee038c6a68238305f161dc36cff90"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "97291195318f55fa24d48f5a4a64b52f7ca55efab09cb6fa240b7a9b29259042"
 metafile = true
 
 [[files]]
@@ -6571,11 +6727,6 @@ hash = "a4a670f4b467518d39b9d1bc340d4c0592d1319f43adb821c0ebe96bd5f1ade7"
 metafile = true
 
 [[files]]
-file = "mods/playeranimator.pw.toml"
-hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
-metafile = true
-
-[[files]]
 file = "mods/plushie-buddies.pw.toml"
 hash = "3e565bd0d88160ee3ae25abe8e4139c0b18ad009b70a8563d317ec247e93b1f5"
 metafile = true
@@ -6901,11 +7052,6 @@ hash = "746a0e1ae29d1109c27f80308e696118837541502b3b58bee8dc8697d01c916e"
 metafile = true
 
 [[files]]
-file = "mods/spuds-shops.pw.toml"
-hash = "5da381322f532c6454a5efcb36834aa1ac6cd1c79a2096cabf27843becbb1c4e"
-metafile = true
-
-[[files]]
 file = "mods/starcatcher.pw.toml"
 hash = "6629c4a15204274d1e660931e35d93837f75ec7357253afac4d0d8b4df489843"
 metafile = true
@@ -7152,6 +7298,10 @@ hash = "76786877a3ebb95e7d7da4acf449a1d16b16a14b2a30e1aa9ddc37b1b319755a"
 [[files]]
 file = "resourcepacks/Perpendicular Language Overrides/assets/curios/lang/en_us.json"
 hash = "f6a6a81cb84caf7419e0924e5effa0be5959770a56e081d6851d5a1fcc252353"
+
+[[files]]
+file = "resourcepacks/Perpendicular Language Overrides/assets/lightmanscurrency/lang/en_us.json"
+hash = "6cef4973d3aff8228b8dbef4d1ddf5d914a6823e86d9a3e58d5b283b5944a12b"
 
 [[files]]
 file = "resourcepacks/Perpendicular Language Overrides/assets/productivebees/lang/en_us.json"

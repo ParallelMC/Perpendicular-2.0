@@ -1,0 +1,79 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": {
+        "type": "custom_object",
+        "keys": [
+          {
+            "name": "#t",
+            "component": "id"
+          },
+          {
+            "name": "id",
+            "component": "id"
+          },
+          {
+            "name": "#",
+            "component": "long"
+          },
+          {
+            "name": "components",
+            "component": "ignore",
+            "optional": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "input_items",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": {
+          "type": "custom_object",
+          "keys": [
+            {
+              "name": "ingredient",
+              "component": "ingredient"
+            },
+            {
+              "name": "amount",
+              "component": "positive_int",
+              "optional": true
+            }
+          ]
+        },
+        "min": 0,
+        "max": 9
+      }
+    },
+    {
+      "name": "input_fluid",
+      "role": "input",
+      "type": {
+        "type": "custom_object",
+        "keys": [
+          {
+            "name": "ingredient",
+            "component": "fluid_ingredient"
+          },
+          {
+            "name": "amount",
+            "component": "positive_int",
+            "optional": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "input_energy",
+      "type": "int",
+      "function_names": [
+        "input_energy",
+        "energy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "astralsorcery:smelt_loot",
+  "conditions": [
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0
+    }
+  ]
+}

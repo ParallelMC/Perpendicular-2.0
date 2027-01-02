@@ -12,7 +12,7 @@
     "animationTickMode": false,
     "particleAsyncMode": "SEQUENTIAL",
     "gpuOnlyAsyncParticleTick": true,
-    "tickWeatherAsync": true,
+    "tickWeatherAsync": false,
     "deferredTextureTick": true,
     "failPerSecLimit": 5,
     "failBehavior": "RAISE_CRASH",

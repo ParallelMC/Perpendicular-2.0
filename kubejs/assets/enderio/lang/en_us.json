@@ -1,0 +1,7 @@
+{
+  "energy.enderio.micro_infinity": "%s FE",
+  "gui.enderio.machine.generator.generating": "Generating %s FE/t",
+  "gui.enderio.machine.obelisk.upkeep_cost": "Upkeep %s FE/t",
+  "tooltip.enderio.conduit.energy.rate": "Max Output %s FE/t",
+  "tooltip.enderio.energy_equivalence": "Forge Energy (FE)"
+}

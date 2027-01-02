@@ -1,0 +1,6 @@
+{
+  "sources": [
+    { "type": "minecraft:single", "resource": "runiclib:mob_effect/traversal" },
+    { "type": "minecraft:single", "resource": "thaumaturge:mob_effect/warp_ward" }
+  ]
+}

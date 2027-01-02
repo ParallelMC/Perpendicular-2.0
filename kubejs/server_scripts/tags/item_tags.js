@@ -97,7 +97,13 @@ ServerEvents.tags('item', event => {
         event.add(`c:raw_materials/${type}`, id)
     });
 
-
+    // Ores
+    const oreBlocks = [
+        ['netherexp:fossil_fuel_ore', 'fossil_fuel'],
+        ['netherexp:fossil_ore', 'fossil'],
+        ['netherexp:silt_flint_ore', 'flint'],
+        ['netherexp:soul_ruby_ore', 'ruby']
+    ]
 
     // Dusts
     const dusts = [
@@ -184,6 +190,9 @@ ServerEvents.tags('item', event => {
 
     // Salt
     event.add('c:salts', 'crossroads:dust_salt')
+
+    // Wax
+    event.add('c:wax', 'productivebees:wax')
 
     // Stone blocks for the Quarry Bee
     event.add('productivebees:flowers/quarry', [

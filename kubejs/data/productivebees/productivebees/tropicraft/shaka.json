@@ -1,7 +1,3 @@
 {
-  "primaryColor": "#35B3D6",
-  "secondaryColor": "#134F60",
-  "particleColor": "#60C3DF",
-  "flowerBlock": "tropicraft:shaka_block",
-  "conditions": [{ "type": "neoforge:mod_loaded", "modid": "tropicraft" }]
+  "conditions": [{ "type": "neoforge:false" }]
 }

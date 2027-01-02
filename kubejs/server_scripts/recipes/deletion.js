@@ -30,6 +30,9 @@ const itemsToRemove = [
     // The Ender (doesn't work with other mods' mob heads)
     'enderio:dark_steel_sword',
 
+    // PNC seismic sensor (using Oritech's oil instead)
+    'pneumaticcraft:seismic_sensor',
+
     // -----------------
     // Balancing
     // -----------------
@@ -47,20 +50,6 @@ const itemsToRemove = [
     'enderio:powered_spawner',
     'enderio:broken_spawner', // Broken spawner drops disabled in the config
 
-    // Teleportation items
-    'astralsorcery:celestial_gateway',
-    'dimdoors:rift_signature',
-    'dimdoors:stabilized_rift_signature',
-    'dimdoors:fuzzy_fireball',
-
-    /* Turns out removing the teleposer recipe breaks the guidebook.
-    'neovitae:teleposer',
-    'neovitae:teleposer_focus',
-    'neovitae:sigil_teleposition',
-    'neovitae:enhanced_teleposer_focus',
-    'neovitae:reinforced_teleposer_focus',
-    */
-
     // Backpack upgrades (incentivize using drawers for storage instead)
     'sophisticatedbackpacks:stack_upgrade_omega_tier',
     'sophisticatedbackpacks:inception_upgrade',
@@ -70,10 +59,22 @@ const itemsToRemove = [
 
     // Top-tier Productive Bees upgrades
     'productivelib:upgrade_productivity_4',
-    'productivelib:upgrade_block'
+    'productivelib:upgrade_block',
+
+    // Cap wallets at Netherite
+    'lightmanscurrency:wallet_nether_star',
+    'lightmanscurrency:wallet_ender_dragon',
+
+    // Plushies are reserved for Bountiful rewards
+    'plushie_buddies:fabric',
+    'plushie_buddies:sewing_needle',
+    'plushie_buddies:stuffing',
+    'plushie_buddies:thread'
 ]
 
 ServerEvents.recipes((event) => {
+    // Include custom wallet upgrades whose result is resolved at craft time.
+    event.remove({ id: /^lightmanscurrency:wallet\/.*wallet_nether_star$/ })
     event.remove({ input: itemsToRemove });
     event.remove({ output: itemsToRemove });
 });
@@ -81,6 +82,21 @@ ServerEvents.recipes((event) => {
 // Disable SFM recipe categories (so enchanting methods from other mods aren't redundant)
 ServerEvents.recipes(event => {
     event.remove({ type: 'sfm:printing_press' })
+});
+
+// Disable all sewing machine recipes; plushies are bounty rewards only.
+ServerEvents.recipes(event => {
+    event.remove({ type: 'plushie_buddies:workbench' })
+});
+
+// Winemaker clothing is available from Brewer bounties and the wandering winemaker.
+ServerEvents.recipes(event => {
+    event.remove({ output: [
+        'vinery:straw_hat',
+        'vinery:winemaker_apron',
+        'vinery:winemaker_leggings',
+        'vinery:winemaker_boots'
+    ] });
 });
 
 ServerEvents.tags('block', event => {
@@ -97,9 +113,12 @@ ServerEvents.tags('item', event => {
     //event.add("c:hidden_from_recipe_viewers", itemsToRemove);
 })
 
-
 // Remove items from loot tables
 if (Platform.isLoaded("lootjs")) {
+    LootJS.modifiers(event => {
+        event.removeGlobalModifiers('lightmanscurrency:additions/ender_dragon_wallet_in_end_cities')
+        event.removeGlobalModifiers('lightmanscurrency:additions/netherite_wallet_in_bastions')
+    })
     LootJS.lootTables(event => {
         const tables = event.modifyLootTables(/.*/)
         itemsToRemove.forEach(id => tables.removeItem(id))
