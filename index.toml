@@ -3236,7 +3236,7 @@ hash = "f7d3204bf868f9263a07b9cbb16e603220ffc988cac4f2df523ba9d80999e930"
 
 [[files]]
 file = "kubejs/server_scripts/loot/block_loot.js"
-hash = "6f757629bb9336a1f6ca96bdef40cc2042aa8ce67b937710438ced09a7e0d931"
+hash = "fa3e07d3010de26009add93322488af0d38bfd2685138f66dba6af47afcda36a"
 
 [[files]]
 file = "kubejs/server_scripts/loot/chest_loot.js"
