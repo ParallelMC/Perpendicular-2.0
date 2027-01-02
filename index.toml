@@ -5581,6 +5581,14 @@ file = "kubejs/data/thaumaturge/kubejs/recipe_schema/salis_mundus.json"
 hash = "3b9222c61a5aa2fc4b25a068d826009a4121d6b284237edc3d8602c6c96e0f6b"
 
 [[files]]
+file = "kubejs/data/thaumaturge/lithostitched/region/magical_forest.json"
+hash = "b5349e8937057eb25364c89d3d8dd452d4ad638d8dd9e095bde6dbcfd85d542c"
+
+[[files]]
+file = "kubejs/data/thaumaturge/lithostitched/region/tainted_lands.json"
+hash = "100a9e05483d096d68892a3b1a93d8459d013af81a82e0099b119e503e64a38b"
+
+[[files]]
 file = "kubejs/data/thaumaturge/separated_leaves/greatwood.json"
 hash = "b99aad1c798f6f2aad1d5f3f9bccecce2bd1b26529a3d52c1886be42964cf05e"
 
