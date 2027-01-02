@@ -1,0 +1,1369 @@
+{
+  "content": {
+    "cow_pasture": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Cow in a Grassy Biome",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pet_wolf": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Tamed Wolf",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pet_cat_bed": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Tamed Cat near a Bed",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pet_hamster": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Hamster",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pet_shiba": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Shiba",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pet_parrot_color": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Parrot (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "bee_full_hive": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Bee by a Full Beehive",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "villager_bell": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Villager by a Bell in Daytime",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "iron_golem_village": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Iron Golem in a Village",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "frog_lilypad": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Frog near a Lily Pad",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "baby_animal_color": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Baby Farm Animal (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "selfie_spawn": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie within 100 Blocks of (0, 0)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "selfie_rain_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie in the Rain (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "create_steam_engine": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Create Steam Engine",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "brewin_keg": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Brewin' & Chewin' Keg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "ae2_controller": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an AE2 ME Controller",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "spectrum_pedestal": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Spectrum Pigment Pedestal",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "flux_controller": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Flux Controller",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "copper_golem": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Copper Golem",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pipe_organ": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Pipe Organ Keyboard Relay",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "firework_night_color": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Firework Rocket at Night (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 600,
+      "rarity": "COMMON",
+      "timeMult": 30.7
+    },
+    "pet_ferret": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Ferret",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "pet_red_panda": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Red Panda",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "pet_otter": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Otter",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "pet_snuffle": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Snuffle",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "allay_jukebox": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Allay by a Playing Jukebox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "sniffer_flower": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Sniffer with a Torchflower or Pitcher Plant",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "axolotl_lush": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Axolotl in a Lush Cave (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "selfie_chocolate": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie Dipped in Create Chocolate",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "selfie_cursed_pumpkin": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie Wearing a Cursed Carved Pumpkin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "selfie_tipsy_keg": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Tipsy Selfie with a Keg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "other_player_sleeping": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player Sleeping in a Bed",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "other_player_fishing": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player Holding a Fishing Rod by Water",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "primed_tnt": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Primed TNT Mid-Fuse",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "thrown_ender_pearl": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Thrown Ender Pearl in Flight",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "falling_anvil": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Falling Anvil Mid-Air",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "pneumatic_drone": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a PneumaticCraft Drone",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "cc_turtle": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a CC: Tweaked Turtle",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "enderio_powered_spawner": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Ender IO Powered Spawner",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "railways_conductor": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Create Railways Conductor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "ribbit_village": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Ribbit in a Ribbit Village",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "haunted_farm_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Haunted Abandoned Farm (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "timeMult": 24.5
+    },
+    "creeper_closeup": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Close-Up Photo of a Creeper (Within 5 Blocks)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "ignited_creeper": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Creeper Swelling to Explode",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "ghost_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Ghost (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "strider_lava": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Strider in Lava in the Nether",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "blaze_spawner": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Blaze by a Spawner in a Nether Fortress",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "cave_spider_flash": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Flash Photo of a Cave Spider Underground",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "other_player_chocolate": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player Dipped in Chocolate",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "other_player_levitation": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player Floating with Levitation",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "other_player_golden_fish": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player Holding a Golden Starcatcher Fish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "other_player_aircraft": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player Flying an Immersive Aircraft",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "group_ice_boat_race": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph 2+ Players in Boats on Ice",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "group_tavern_toast": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph 2+ Tipsy Players Together",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "selfie_world_height": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie Above Y=250 in the Overworld",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "selfie_bedrock_depth": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Flash Selfie Below Y=-50 in the Overworld",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "oritech_reactor": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Oritech Nuclear Reactor Controller",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "oritech_accelerator": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Oritech Particle Accelerator",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "astral_iridescent_altar": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Astral Sorcery Iridescent Altar",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "spectrum_fusion_shrine": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Spectrum Fusion Shrine (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "neovitae_master_ritual": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Blood Magic Master Ritual Stone",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "thaumaturge_infusion": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Thaumaturge Runic Matrix",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "crossroads_temporal": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Crossroads Temporal Accelerator",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "timeMult": 19.8
+    },
+    "aether_aerwhale_color": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Aether Aerwhale (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "aether_valkyrie_silver": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Valkyrie in a Silver Dungeon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "tropicraft_koa_color": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Koa in a Koa Village (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "tropicraft_volcano": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Tropicraft Volcano",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "beyond_abyssal_nomad": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Abyssal Nomad in The Beyond",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "aquamirae_maw_closeup": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Close-Up Photo of an Aquamirae Maw (Within 7 Blocks)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "netherexp_sanctum_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Nether Expansion Sanctum (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "rubinated_shrine": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Rubination Shrine (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "galosphere_pink_salt": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Galosphere Pink Salt Shrine (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "spectrum_cathedral_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Spectrum Forsaken Cathedral (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "dnt_end_castle": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an End Castle",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "dnt_nether_keep": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Nether Keep",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "ravager_closeup": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Close-Up Photo of a Ravager (Within 6 Blocks)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "ghast_fireball_timing": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Ghast Fireball Mid-Flight",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "lightning_bolt_timing": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Lightning Bolt During a Thunderstorm",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "selfie_elytra_glide": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie While Gliding with an Elytra",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "selfie_end_origin": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Selfie within 100 Blocks of (0, 0) in the End",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "other_player_on_fire": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Another Player On Fire in the Overworld",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "group_squad_three": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Group Photo of 3+ Players",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "group_mounted_pair": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph 2+ Mounted Players Together",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "trafficking_snow_golem_nether": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Snow Golem in the Nether",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "EPIC",
+      "timeMult": 15.1
+    },
+    "warden_closeup_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Close-Up Photo of a Warden (Within 10 Blocks, B&W)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "ancient_city_bw_hs": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph an Ancient City (High-Sensitivity B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "wither_closeup": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Close-Up Photo of a Wither (Within 12 Blocks)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "ender_dragon_end": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Ender Dragon in the End",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_ignis": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Ignis in the Burning Arena",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_harbinger": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph The Harbinger in the Ancient Factory",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_leviathan": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph The Leviathan in the Sunken City",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_monstrosity": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Netherite Monstrosity in the Soul Blacksmith",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_ender_guardian": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Ender Guardian in the Ruined Citadel",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_maledictus_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Maledictus in the Frosted Prison (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_ancient_remnant": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Ancient Remnant in the Cursed Pyramid",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "cataclysm_scylla": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph Scylla in the Acropolis",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "bomd_night_lich_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Night Lich (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "bomd_nether_gauntlet": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Nether Gauntlet",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "bomd_obsidilith": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Obsidilith",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "bomd_void_blossom": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Void Blossom (Color Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "aquamirae_cornelia_bw": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Ghost of Captain Cornelia (B&W Film)",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "aether_sun_spirit": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph the Sun Spirit in a Gold Dungeon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "selfie_levitation_high": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Take a Levitating Selfie Above Y=120",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "trafficking_polar_bear_desert": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Polar Bear in a Desert",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    },
+    "trafficking_strider_overworld": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "exposure:photograph",
+      "name": "Photograph a Strider in the Overworld",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "timeMult": 11.1
+    }
+  }
+}

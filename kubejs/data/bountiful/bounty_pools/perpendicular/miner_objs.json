@@ -1,0 +1,184 @@
+{
+  "content": {
+    "crushed_iron": {
+      "type": "item",
+      "content": "create:crushed_raw_iron",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 48,
+      "rarity": "COMMON"
+    },
+    "crushed_copper": {
+      "type": "item",
+      "content": "create:crushed_raw_copper",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 44,
+      "rarity": "COMMON"
+    },
+    "crushed_zinc": {
+      "type": "item",
+      "content": "create:crushed_raw_zinc",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 50,
+      "rarity": "COMMON"
+    },
+    "crushed_gold": {
+      "type": "item",
+      "content": "create:crushed_raw_gold",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 78,
+      "rarity": "UNCOMMON"
+    },
+    "crushed_silver": {
+      "type": "item",
+      "content": "create:crushed_raw_silver",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 78,
+      "rarity": "UNCOMMON"
+    },
+    "oritech_iron_clump": {
+      "type": "item",
+      "content": "oritech:iron_clump",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 80,
+      "rarity": "UNCOMMON"
+    },
+    "oritech_copper_clump": {
+      "type": "item",
+      "content": "oritech:copper_clump",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 75,
+      "rarity": "UNCOMMON"
+    },
+    "crushed_tin": {
+      "type": "item",
+      "content": "create:crushed_raw_tin",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 110,
+      "rarity": "RARE"
+    },
+    "crushed_lead": {
+      "type": "item",
+      "content": "create:crushed_raw_lead",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 110,
+      "rarity": "RARE"
+    },
+    "crushed_nickel": {
+      "type": "item",
+      "content": "create:crushed_raw_nickel",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 115,
+      "rarity": "RARE"
+    },
+    "oritech_gold_clump": {
+      "type": "item",
+      "content": "oritech:gold_clump",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 120,
+      "rarity": "RARE"
+    },
+    "oritech_nickel_clump": {
+      "type": "item",
+      "content": "oritech:nickel_clump",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 120,
+      "rarity": "RARE"
+    },
+    "oritech_iron_dust": {
+      "type": "item",
+      "content": "oritech:iron_dust",
+      "amount": {
+        "min": 10,
+        "max": 20
+      },
+      "unitWorth": 115,
+      "rarity": "RARE"
+    },
+    "crushed_platinum": {
+      "type": "item",
+      "content": "create:crushed_raw_platinum",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 190,
+      "rarity": "EPIC"
+    },
+    "crushed_uranium": {
+      "type": "item",
+      "content": "create:crushed_raw_uranium",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 190,
+      "rarity": "EPIC"
+    },
+    "oritech_platinum_clump": {
+      "type": "item",
+      "content": "oritech:platinum_clump",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 200,
+      "rarity": "EPIC"
+    },
+    "oritech_uranium_dust": {
+      "type": "item",
+      "content": "oritech:uranium_dust",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 200,
+      "rarity": "EPIC"
+    },
+    "oritech_platinum_gem": {
+      "type": "item",
+      "content": "oritech:platinum_gem",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 260,
+      "rarity": "LEGENDARY"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "objectives": [
+    "alchemist_objs"
+  ],
+  "rewards": [
+    "alchemist_potions_rews",
+    "alchemist_neovitae_rews",
+    "alchemist_supplies_rews",
+    "generic_rews",
+    "alchemist_heads_rews",
+    "alchemist_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

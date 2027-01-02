@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "cataclysm:the_leviathan"
+          }
+        ],
+        "location_in_frame": {
+          "structures": "cataclysm:sunken_city"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "content": {
+    "salis_mundus": {
+      "type": "item",
+      "content": "thaumaturge:salis_mundus",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "quicksilver": {
+      "type": "item",
+      "content": "thaumaturge:quicksilver",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 80,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "xp_bottles": {
+      "type": "item",
+      "content": "minecraft:experience_bottle",
+      "amount": {
+        "min": 12,
+        "max": 24
+      },
+      "unitWorth": 55,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "power_catalyst": {
+      "type": "item",
+      "content": "neovitae:mundane_power_catalyst",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 260,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "lengthening_catalyst": {
+      "type": "item",
+      "content": "neovitae:mundane_lengthening_catalyst",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 260,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "bath_salts": {
+      "type": "item",
+      "content": "thaumaturge:bath_salts",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 550,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "goggles_revealing": {
+      "type": "item",
+      "content": "thaumaturge:goggles_revealing",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.8
+    },
+    "skyroot_remedy": {
+      "type": "item",
+      "content": "aether:skyroot_remedy_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "dragon_breath": {
+      "type": "item",
+      "content": "minecraft:dragon_breath",
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "unitWorth": 700,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "tome_of_peritia": {
+      "type": "item",
+      "content": "neovitae:experience_tome",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1900,
+      "rarity": "RARE",
+      "weightMult": 0.8
+    },
+    "vacuum_cleaner": {
+      "type": "item",
+      "content": "crossroads:vacuum",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1850,
+      "rarity": "RARE",
+      "weightMult": 0.8
+    },
+    "combinational_catalyst": {
+      "type": "item",
+      "content": "neovitae:combinational_catalyst",
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "unitWorth": 1050,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "vis_stone": {
+      "type": "item",
+      "content": "thaumaturge:amulet_vis",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    },
+    "sulfuric_acid_bucket": {
+      "type": "item",
+      "content": "oritech:still_sulfuric_acid_bucket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "jar_of_acid": {
+      "type": "item",
+      "content": "moresnifferflowers:jar_of_acid",
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "unitWorth": 700,
+      "rarity": "RARE",
+      "weightMult": 1
+    }
+  }
+}

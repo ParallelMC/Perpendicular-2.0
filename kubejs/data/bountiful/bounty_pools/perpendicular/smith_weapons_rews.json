@@ -1,0 +1,147 @@
+{
+  "content": {
+    "tropicraft_dagger": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/tropicraft_dagger",
+      "icon": "tropicraft:dagger",
+      "name": "Enchanted Tropicraft Dagger",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "bamboo_spear": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/bamboo_spear",
+      "icon": "tropicraft:bamboo_spear",
+      "name": "Enchanted Bamboo Spear",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "griefer_shield": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/griefer_shield",
+      "icon": "shieldexp:griefer_shield",
+      "name": "Enchanted Griefer Shield",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "stiletto": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/stiletto",
+      "icon": "darkerdepths:stiletto",
+      "name": "Enchanted Stiletto",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "thaumium_shield": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/thaumium_shield",
+      "icon": "thaumaturge:thaumium_shield",
+      "name": "Enchanted Thaumium Shield",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "pig_slayer": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/pig_slayer",
+      "icon": "aether:pig_slayer",
+      "name": "Enchanted Pig Slayer",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1850,
+      "rarity": "RARE",
+      "weightMult": 0.45
+    },
+    "trident": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/trident",
+      "icon": "minecraft:trident",
+      "name": "Enchanted Trident",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1900,
+      "rarity": "RARE",
+      "weightMult": 0.45
+    },
+    "neptune_helmet": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/neptune_helmet",
+      "icon": "aether:neptune_helmet",
+      "name": "Enchanted Neptune Helmet",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "neptune_chestplate": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/neptune_chestplate",
+      "icon": "aether:neptune_chestplate",
+      "name": "Enchanted Neptune Chestplate",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "neptune_leggings": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/neptune_leggings",
+      "icon": "aether:neptune_leggings",
+      "name": "Enchanted Neptune Leggings",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2450,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "neptune_boots": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:smith/neptune_boots",
+      "icon": "aether:neptune_boots",
+      "name": "Enchanted Neptune Boots",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    }
+  }
+}

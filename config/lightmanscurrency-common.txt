@@ -273,7 +273,7 @@ debugLevel=0
 	villageHouses=false
 	#Whether new structures will have a chance to spawn in ancient cities
 	#Default: true
-	ancientCity=true
+	ancientCity=false
 #Mixin Options
 [mixins]
 	#Whether coins given to a player with the /give command should be intercepted by the players wallet if one is equipped

@@ -1,0 +1,401 @@
+{
+  "content": {
+    "plant_oil": {
+      "type": "item",
+      "content": "neovitae:plant_oil",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "honing_oil": {
+      "type": "item",
+      "content": "neovitae:melee_anointment",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "holy_water": {
+      "type": "item",
+      "content": "neovitae:holy_water_anointment",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "iron_tip": {
+      "type": "item",
+      "content": "neovitae:bow_power_anointment",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 520,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "fortuna_extract": {
+      "type": "item",
+      "content": "neovitae:fortune_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "plunderers_glint": {
+      "type": "item",
+      "content": "neovitae:looting_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "dexterity_alkahest": {
+      "type": "item",
+      "content": "neovitae:quick_draw_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "slow_burning_oil": {
+      "type": "item",
+      "content": "neovitae:smelting_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "miners_secrets": {
+      "type": "item",
+      "content": "neovitae:hidden_knowledge_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "soft_grip": {
+      "type": "item",
+      "content": "neovitae:silk_touch_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "mending_balm": {
+      "type": "item",
+      "content": "neovitae:weapon_repair_anointment",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "fortuna_extract_2": {
+      "type": "item",
+      "content": "neovitae:fortune_anointment_2",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1850,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "plunderers_glint_2": {
+      "type": "item",
+      "content": "neovitae:looting_anointment_2",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1850,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "honing_oil_2": {
+      "type": "item",
+      "content": "neovitae:melee_anointment_2",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "fortuna_extract_3": {
+      "type": "item",
+      "content": "neovitae:fortune_anointment_3",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2600,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "plunderers_glint_3": {
+      "type": "item",
+      "content": "neovitae:looting_anointment_3",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2600,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "mending_balm_2": {
+      "type": "item",
+      "content": "neovitae:weapon_repair_anointment_2",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "flask_bounce": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask",
+      "name": "Flask of Bouncing",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 750,
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Flask of Bouncing\",\"italic\":false,\"color\":\"green\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 6543114,
+          "custom_effects": [
+            {
+              "id": "neovitae:bounce",
+              "amplifier": 0,
+              "duration": 3600
+            },
+            {
+              "id": "neovitae:soft_fall",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "flask_spectral_sight": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask",
+      "name": "Flask of Spectral Sight",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Flask of Spectral Sight\",\"italic\":false,\"color\":\"aqua\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 65535,
+          "custom_effects": [
+            {
+              "id": "neovitae:spectral_sight",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "flask_hard_cloak": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask",
+      "name": "Flask of Hard Cloak",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Flask of Hard Cloak\",\"italic\":false,\"color\":\"gray\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 8421504,
+          "custom_effects": [
+            {
+              "id": "neovitae:hard_cloak",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "flask_throwable_gravity": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask_throwable",
+      "name": "Throwable Flask of Gravity",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Throwable Flask of Gravity\",\"italic\":false,\"color\":\"dark_purple\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 5570688,
+          "custom_effects": [
+            {
+              "id": "neovitae:gravity",
+              "amplifier": 0,
+              "duration": 900
+            }
+          ]
+        }
+      }
+    },
+    "flask_obsidian_cloak": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask",
+      "name": "Flask of Obsidian Cloak",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Flask of Obsidian Cloak\",\"italic\":false,\"color\":\"dark_purple\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 3211340,
+          "custom_effects": [
+            {
+              "id": "neovitae:obsidian_cloak",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "flask_throwable_firefuse": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask_throwable",
+      "name": "Throwable Flask of Fire Fuse",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Throwable Flask of Fire Fuse\",\"italic\":false,\"color\":\"red\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 16724736,
+          "custom_effects": [
+            {
+              "id": "neovitae:firefuse",
+              "amplifier": 0,
+              "duration": 400
+            }
+          ]
+        }
+      }
+    },
+    "flask_lingering_mending": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask_lingering",
+      "name": "Lingering Flask of Vigor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Lingering Flask of Vigor\",\"italic\":false,\"color\":\"light_purple\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 16738047,
+          "custom_effects": [
+            {
+              "id": "minecraft:regeneration",
+              "amplifier": 1,
+              "duration": 1800
+            },
+            {
+              "id": "neovitae:hard_cloak",
+              "amplifier": 0,
+              "duration": 1800
+            }
+          ]
+        }
+      }
+    },
+    "flask_flight": {
+      "type": "item",
+      "content": "neovitae:alchemy_flask",
+      "name": "Flask of Flight",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2600,
+      "rarity": "EPIC",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Flask of Flight\",\"italic\":false,\"color\":\"gold\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 16772608,
+          "custom_effects": [
+            {
+              "id": "neovitae:flight",
+              "amplifier": 0,
+              "duration": 2400
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "content": {
+    "underwater_0": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/underwater_0",
+      "name": "Underwater Ruins I Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 850,
+      "rarity": "COMMON",
+      "weightMult": 0.6
+    },
+    "underwater_1": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/underwater_1",
+      "name": "Underwater Ruins II Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 850,
+      "rarity": "COMMON",
+      "weightMult": 0.6
+    },
+    "underwater_2": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/underwater_2",
+      "name": "Underwater Ruins III Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 850,
+      "rarity": "COMMON",
+      "weightMult": 0.6
+    },
+    "underwater_3": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/underwater_3",
+      "name": "Underwater Ruins IV Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 850,
+      "rarity": "COMMON",
+      "weightMult": 0.6
+    },
+    "betterarcheology_catacombs": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/betterarcheology_catacombs",
+      "name": "Better Archeology Catacombs Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC",
+      "weightMult": 0.5
+    },
+    "light_temple": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/light_temple",
+      "name": "Light Temple Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC",
+      "weightMult": 0.5
+    },
+    "forgotten_ruins": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/forgotten_ruins",
+      "name": "Forgotten Ruins Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC",
+      "weightMult": 0.5
+    },
+    "darker_depths_catacombs": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/darker_depths_catacombs",
+      "name": "Sandy Catacombs Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC",
+      "weightMult": 0.5
+    },
+    "alchemist_ruins": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" at @s in minecraft:overworld run loot give @s loot perpendicular:archaeologist/maps/alchemist_ruins",
+      "name": "Tropical Alchemist Ruins Map",
+      "icon": "supplementaries:cartographers_quill",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC",
+      "weightMult": 0.5
+    }
+  }
+}

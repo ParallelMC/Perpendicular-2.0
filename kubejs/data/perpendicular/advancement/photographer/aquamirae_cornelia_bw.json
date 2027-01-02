@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "aquamirae:captain_cornelia"
+          }
+        ],
+        "frame": {
+          "type": "black_and_white"
+        }
+      }
+    }
+  }
+}

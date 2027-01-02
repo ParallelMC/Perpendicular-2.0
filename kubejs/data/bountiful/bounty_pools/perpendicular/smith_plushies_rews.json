@@ -1,0 +1,81 @@
+{
+  "content": {
+    "wither": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_wither",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    },
+    "creeper": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_creeper",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    },
+    "skeleton": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_skeleton",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    },
+    "zombie": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_zombie",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    },
+    "piglin": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_piglin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    },
+    "dark_father": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_dark_father",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    },
+    "storm_soldier": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_storm_soldier",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0896
+    }
+  }
+}

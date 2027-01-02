@@ -1,0 +1,136 @@
+{
+  "content": {
+    "turtle_egg": {
+      "type": "item",
+      "content": "minecraft:turtle_egg",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 550,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "frogspawn": {
+      "type": "item",
+      "content": "minecraft:frogspawn",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "duck_egg": {
+      "type": "item",
+      "content": "naturalist:duck_egg",
+      "amount": {
+        "min": 7,
+        "max": 10
+      },
+      "unitWorth": 130,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "tortoise_egg": {
+      "type": "item",
+      "content": "naturalist:tortoise_egg",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 650,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "alligator_egg": {
+      "type": "item",
+      "content": "naturalist:alligator_egg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "ostrich_egg": {
+      "type": "item",
+      "content": "naturalist:ostrich_egg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1700,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "parrot_blue": {
+      "type": "item",
+      "content": "quark:egg_parrot_blue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "parrot_green": {
+      "type": "item",
+      "content": "quark:egg_parrot_green",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "parrot_red": {
+      "type": "item",
+      "content": "quark:egg_parrot_red_blue",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "blue_moa_egg": {
+      "type": "item",
+      "content": "aether:blue_moa_egg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "white_moa_egg": {
+      "type": "item",
+      "content": "aether:white_moa_egg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2600,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "black_moa_egg": {
+      "type": "item",
+      "content": "aether:black_moa_egg",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3600,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    }
+  }
+}

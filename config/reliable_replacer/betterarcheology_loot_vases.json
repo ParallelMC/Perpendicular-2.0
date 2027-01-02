@@ -1,0 +1,29 @@
+[
+  {
+    "input": "betterarcheology:loot_vase",
+    "output": "lootr:decorated_pot",
+    "output_nbt": "{LootTable:\"perpendicular:chests/betterarcheology/vase\"}",
+    "keep_states": false,
+    "keep_nbt": false,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "input": "betterarcheology:loot_vase_creeper",
+    "output": "lootr:decorated_pot",
+    "output_nbt": "{LootTable:\"perpendicular:chests/betterarcheology/vase\"}",
+    "keep_states": false,
+    "keep_nbt": false,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "input": "betterarcheology:loot_vase_green",
+    "output": "lootr:decorated_pot",
+    "output_nbt": "{LootTable:\"perpendicular:chests/betterarcheology/vase_green\"}",
+    "keep_states": false,
+    "keep_nbt": false,
+    "retrogen": false,
+    "player_blocks": false
+  }
+]

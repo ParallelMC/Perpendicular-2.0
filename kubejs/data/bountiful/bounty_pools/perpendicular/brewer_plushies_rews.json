@@ -1,0 +1,81 @@
+{
+  "content": {
+    "bee": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_bee",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    },
+    "bat": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_bat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    },
+    "goat": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_goat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    },
+    "mooshroom": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_mooshroom",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    },
+    "villager": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_villager",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    },
+    "wandering_trader": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_wandering_trader",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    },
+    "fox": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_fox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0368
+    }
+  }
+}

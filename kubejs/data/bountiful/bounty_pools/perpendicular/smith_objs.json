@@ -1,0 +1,223 @@
+{
+  "content": {
+    "smith_iron_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_iron_armor",
+      "name": "Undamaged Iron Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 380,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "smith_golden_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_golden_armor",
+      "name": "Undamaged Golden Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 420,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "smith_chainmail_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_chainmail_armor",
+      "name": "Undamaged Chainmail Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 420,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "smith_copper_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_copper_armor",
+      "name": "Undamaged Copper Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 360,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "smith_sterling_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_sterling_armor",
+      "name": "Undamaged Sterling Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 420,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "smith_zanite_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_zanite_armor",
+      "name": "Undamaged Zanite Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "smith_cardboard_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_cardboard_armor",
+      "name": "Undamaged Cardboard Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 580,
+      "rarity": "UNCOMMON",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "iron_horse_armor": {
+      "type": "item",
+      "content": "minecraft:iron_horse_armor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON"
+    },
+    "golden_horse_armor": {
+      "type": "item",
+      "content": "minecraft:golden_horse_armor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON"
+    },
+    "diamond_horse_armor": {
+      "type": "item",
+      "content": "minecraft:diamond_horse_armor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "UNCOMMON"
+    },
+    "copper_horse_armor": {
+      "type": "item",
+      "content": "caverns_and_chasms:copper_horse_armor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1050,
+      "rarity": "UNCOMMON"
+    },
+    "silver_horse_armor": {
+      "type": "item",
+      "content": "caverns_and_chasms:silver_horse_armor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON"
+    },
+    "sterling_horse_armor": {
+      "type": "item",
+      "content": "galosphere:sterling_horse_armor",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1250,
+      "rarity": "UNCOMMON"
+    },
+    "anvils": {
+      "type": "item",
+      "content": "minecraft:anvil",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON"
+    },
+    "vanilla_armor_trim": {
+      "type": "item_tag",
+      "content": "perpendicular:vanilla_armor_trims",
+      "name": "Any Vanilla Armor Trim",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1700,
+      "rarity": "RARE"
+    },
+    "diamond_or_wolfram_armor": {
+      "type": "item_tag",
+      "content": "perpendicular:smith_diamond_or_wolfram_armor",
+      "name": "Undamaged Diamond or Wolfram Armor",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 1250,
+      "rarity": "EPIC",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "diamond_shield": {
+      "type": "item",
+      "content": "shieldexp:diamond_shield",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 1150,
+      "rarity": "EPIC",
+      "components": {
+        "minecraft:damage": 0
+      }
+    },
+    "crossbow": {
+      "type": "item",
+      "content": "minecraft:crossbow",
+      "amount": {
+        "min": 4,
+        "max": 6
+      },
+      "unitWorth": 480,
+      "rarity": "EPIC",
+      "components": {
+        "minecraft:damage": 0
+      }
+    }
+  }
+}

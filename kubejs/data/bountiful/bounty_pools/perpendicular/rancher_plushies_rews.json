@@ -1,0 +1,81 @@
+{
+  "content": {
+    "cow": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_cow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    },
+    "pig": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_pig",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    },
+    "sheep": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_sheep",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    },
+    "chicken": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_chicken",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    },
+    "horse": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_horse",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    },
+    "donkey": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_donkey",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    },
+    "mule": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_mule",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE",
+      "weightMult": 0.0514
+    }
+  }
+}

@@ -10,6 +10,16 @@ const itemsToRemove = [
     'subterrous:citrine_spectacles', // Very laggy
 
     // -----------------
+    // Mod conflicts
+    // -----------------
+
+    // Totem of respite dupes items when used with Quark's totem of holding
+    'the_beyond:totem_of_respite',
+
+    // The Ender (doesn't work with other mods' mob heads)
+    'enderio:dark_steel_sword',
+
+    // -----------------
     // Unimplemented and deprecated items
     // -----------------
 
@@ -24,14 +34,24 @@ const itemsToRemove = [
     'dimdoors:fuzzy_fireball',
 
     // -----------------
-    // Consistency
+    // Removed/replaced features
     // -----------------
-
-    // The Ender (doesn't work with other mods' mob heads)
-    'enderio:dark_steel_sword',
 
     // PNC seismic sensor (using Oritech's oil instead)
     'pneumaticcraft:seismic_sensor',
+
+    // Various disabled Lightman's Currency features
+    'lightmanscurrency:wallet_nether_star', // Cap wallets at Netherite
+    'lightmanscurrency:wallet_ender_dragon',
+
+    // Immersive Pillagers crude totem of undying
+    // Crafting recipe is meant to be unlocked at the end of progression
+    // Replaced with custom totem recipes
+    'immersive_pillagers:crude_totem_of_undying',
+
+    // WD's Selling Bin (replaced by custom Angler bounty board rewards)
+    'selling_bin:selling_bin',
+
 
     // -----------------
     // Balancing
@@ -59,52 +79,15 @@ const itemsToRemove = [
 
     // Top-tier Productive Bees upgrades
     'productivelib:upgrade_productivity_4',
-    'productivelib:upgrade_block',
-
-    // Cap wallets at Netherite
-    'lightmanscurrency:wallet_nether_star',
-    'lightmanscurrency:wallet_ender_dragon',
-
-    // Plushies are reserved for Bountiful rewards
-    'plushie_buddies:fabric',
-    'plushie_buddies:sewing_needle',
-    'plushie_buddies:stuffing',
-    'plushie_buddies:thread'
+    'productivelib:upgrade_block'
 ]
 
 ServerEvents.recipes((event) => {
-    // Include custom wallet upgrades whose result is resolved at craft time.
-    event.remove({ id: /^lightmanscurrency:wallet\/.*wallet_nether_star$/ })
     event.remove({ input: itemsToRemove });
     event.remove({ output: itemsToRemove });
-});
 
-// Disable SFM recipe categories (so enchanting methods from other mods aren't redundant)
-ServerEvents.recipes(event => {
-    event.remove({ type: 'sfm:printing_press' })
-});
-
-// Disable all sewing machine recipes; plushies are bounty rewards only.
-ServerEvents.recipes(event => {
-    event.remove({ type: 'plushie_buddies:workbench' })
-});
-
-// Winemaker clothing is available from Brewer bounties and the wandering winemaker.
-ServerEvents.recipes(event => {
-    event.remove({ output: [
-        'vinery:straw_hat',
-        'vinery:winemaker_apron',
-        'vinery:winemaker_leggings',
-        'vinery:winemaker_boots'
-    ] });
-});
-
-ServerEvents.tags('block', event => {
-    event.removeAll('sfm:anvil_disenchanting')
-});
-
-RecipeViewerEvents.removeCategories(event => {
-    event.remove('sfm:falling_anvil')
+    // Include custom wallet upgrades whose result is resolved at craft time.
+    event.remove({ id: /^lightmanscurrency:wallet\/.*wallet_nether_star$/ })
 });
 
 // Hide in EMI
@@ -124,3 +107,17 @@ if (Platform.isLoaded("lootjs")) {
         itemsToRemove.forEach(id => tables.removeItem(id))
     })
 };
+
+// Disable SFM recipe categories (so enchanting methods from other mods aren't redundant)
+ServerEvents.recipes(event => {
+    event.remove({ type: 'sfm:printing_press' })
+});
+
+ServerEvents.tags('block', event => {
+    event.removeAll('sfm:anvil_disenchanting')
+});
+
+RecipeViewerEvents.removeCategories(event => {
+    event.remove('sfm:falling_anvil')
+});
+

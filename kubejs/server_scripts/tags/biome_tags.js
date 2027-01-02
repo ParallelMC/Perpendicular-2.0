@@ -114,6 +114,7 @@ ServerEvents.tags("worldgen/biome", (event) => {
   event.add('betterarcheology:has_structure/temple_jungle', tropicRainforests)
   event.add('betterarcheology:has_structure/fossil_jungle_0', tropicRainforests)
   event.add('betterarcheology:has_structure/fossil_jungle_1', tropicRainforests)
+  event.add('betterarcheology:has_structure/underwater', tropicOceans)
 
   // Underground structures
   // Used only by the Rootwood dwelling and No Man's Land small dungeon overrides.
@@ -530,6 +531,7 @@ ServerEvents.tags("worldgen/biome", (event) => {
   event.add('lilis_pottery:is_swamp', '#c:is_swamp')
 
   // mozaik
+  event.removeAll('mozaik:has_point_monument') // point_monument.nbt is corrupt in mozaik 1.0.5
   event.add('mozaik:has_desert_mosaic', '#c:is_desert')
   event.add('mozaik:has_river_mosaic', [
     'nomansland:blackwater_river',

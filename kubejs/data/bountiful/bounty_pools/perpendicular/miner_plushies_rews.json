@@ -1,0 +1,81 @@
+{
+  "content": {
+    "iron_golem": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_iron_golem",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    },
+    "stray": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_stray",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    },
+    "zombie_villager": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_zombie_villager",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    },
+    "piglin_brute": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_piglin_brute",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    },
+    "zombified_piglin": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_zombified_piglin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    },
+    "breeze": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_breeze",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    },
+    "shulker": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_shulker",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0972
+    }
+  }
+}

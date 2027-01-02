@@ -1,0 +1,147 @@
+{
+  "content": {
+    "parachute": {
+      "type": "item",
+      "content": "spelunkery:parachute",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 700,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 30,
+      "rarity": "COMMON",
+      "weightMult": 1.1
+    },
+    "torch_arrow": {
+      "type": "item",
+      "content": "quark:torch_arrow",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 32,
+      "rarity": "COMMON",
+      "weightMult": 1.1
+    },
+    "rope_arrow": {
+      "type": "item",
+      "content": "supplementaries:rope_arrow",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 60,
+      "rarity": "COMMON",
+      "weightMult": 1.1
+    },
+    "nephrite_block": {
+      "type": "item",
+      "content": "spelunkery:nephrite",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 125,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "spectre_flare": {
+      "type": "item",
+      "content": "galosphere:spectre_flare",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 130,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "pickup_upgrade": {
+      "type": "item",
+      "content": "sophisticatedbackpacks:pickup_upgrade",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "compacting_upgrade": {
+      "type": "item",
+      "content": "sophisticatedbackpacks:compacting_upgrade",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "advanced_pickup_upgrade": {
+      "type": "item",
+      "content": "sophisticatedbackpacks:advanced_pickup_upgrade",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1750,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "advanced_compacting_upgrade": {
+      "type": "item",
+      "content": "sophisticatedbackpacks:advanced_compacting_upgrade",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1850,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "bottled_cloud": {
+      "type": "item",
+      "content": "quark:bottled_cloud",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 240,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "pickarang": {
+      "type": "item",
+      "content": "quark:pickarang",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3400,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    },
+    "toolbox": {
+      "type": "item",
+      "content": "caverns_and_chasms:toolbox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3400,
+      "rarity": "LEGENDARY",
+      "weightMult": 4
+    }
+  }
+}

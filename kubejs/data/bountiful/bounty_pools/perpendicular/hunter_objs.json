@@ -1,0 +1,396 @@
+{
+  "content": {
+    "group_undead": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:rotten_flesh",
+      "name": "Slay Undead (Zombies, Husks, Drowned)",
+      "amount": {
+        "min": 12,
+        "max": 18
+      },
+      "unitWorth": 50,
+      "rarity": "COMMON",
+      "timeMult": 10.86
+    },
+    "group_skeletons": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:bone",
+      "name": "Slay Skeletons (Skeletons, Strays, Bogged)",
+      "amount": {
+        "min": 12,
+        "max": 18
+      },
+      "unitWorth": 50,
+      "rarity": "COMMON",
+      "timeMult": 10.86
+    },
+    "group_spiders": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:spider_eye",
+      "name": "Slay Spiders (Spiders, Cave Spiders)",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 55,
+      "rarity": "COMMON",
+      "timeMult": 11.39
+    },
+    "group_creepers": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:gunpowder",
+      "name": "Slay Creepers (Any Variant)",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 75,
+      "rarity": "COMMON",
+      "timeMult": 10.86
+    },
+    "group_endermen": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:ender_pearl",
+      "name": "Slay Endermen (Any Variant)",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 95,
+      "rarity": "COMMON",
+      "timeMult": 10.72
+    },
+    "group_slimes": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:slime_ball",
+      "name": "Slay Slimes, Magma Cubes, or Swets",
+      "amount": {
+        "min": 10,
+        "max": 16
+      },
+      "unitWorth": 55,
+      "rarity": "COMMON",
+      "timeMult": 11.39
+    },
+    "blaze": {
+      "type": "entity",
+      "content": "minecraft:blaze",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 80,
+      "rarity": "COMMON",
+      "timeMult": 10.18
+    },
+    "witch": {
+      "type": "entity",
+      "content": "minecraft:witch",
+      "amount": {
+        "min": 4,
+        "max": 6
+      },
+      "unitWorth": 145,
+      "rarity": "COMMON",
+      "timeMult": 11.24
+    },
+    "pillager": {
+      "type": "entity",
+      "content": "minecraft:pillager",
+      "amount": {
+        "min": 8,
+        "max": 14
+      },
+      "unitWorth": 65,
+      "rarity": "COMMON",
+      "timeMult": 11.39
+    },
+    "netherexp_vessel": {
+      "type": "entity",
+      "content": "netherexp:vessel",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 95,
+      "rarity": "COMMON",
+      "timeMult": 10.72
+    },
+    "group_raiders": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:crossbow",
+      "name": "Slay Illagers & Raiders",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 115,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.32
+    },
+    "group_nether_beasts": {
+      "type": "criteria",
+      "content": "minecraft:impossible",
+      "icon": "minecraft:gold_ingot",
+      "name": "Slay Nether Beasts (Hoglins, Piglins, Ghasts)",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 115,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.32
+    },
+    "wither_skeleton": {
+      "type": "entity",
+      "content": "minecraft:wither_skeleton",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "timeMult": 8.93
+    },
+    "ghast": {
+      "type": "entity",
+      "content": "minecraft:ghast",
+      "amount": {
+        "min": 4,
+        "max": 7
+      },
+      "unitWorth": 210,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.28
+    },
+    "guardian": {
+      "type": "entity",
+      "content": "minecraft:guardian",
+      "amount": {
+        "min": 8,
+        "max": 12
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "timeMult": 8.93
+    },
+    "breeze": {
+      "type": "entity",
+      "content": "minecraft:breeze",
+      "amount": {
+        "min": 4,
+        "max": 6
+      },
+      "unitWorth": 230,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.32
+    },
+    "caverns_deeper": {
+      "type": "entity",
+      "content": "caverns_and_chasms:deeper",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 145,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.24
+    },
+    "quark_wraith": {
+      "type": "entity",
+      "content": "quark:wraith",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 145,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.24
+    },
+    "shulker": {
+      "type": "entity",
+      "content": "minecraft:shulker",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 210,
+      "rarity": "RARE",
+      "timeMult": 7.91
+    },
+    "ravager": {
+      "type": "entity",
+      "content": "minecraft:ravager",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 580,
+      "rarity": "RARE",
+      "timeMult": 7.64
+    },
+    "evoker": {
+      "type": "entity",
+      "content": "minecraft:evoker",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 420,
+      "rarity": "RARE",
+      "timeMult": 7.91
+    },
+    "piglin_brute": {
+      "type": "entity",
+      "content": "minecraft:piglin_brute",
+      "amount": {
+        "min": 4,
+        "max": 6
+      },
+      "unitWorth": 340,
+      "rarity": "RARE",
+      "timeMult": 7.82
+    },
+    "netherexp_apparition": {
+      "type": "entity",
+      "content": "netherexp:apparition",
+      "amount": {
+        "min": 5,
+        "max": 8
+      },
+      "unitWorth": 260,
+      "rarity": "RARE",
+      "timeMult": 7.86
+    },
+    "netherexp_banshee": {
+      "type": "entity",
+      "content": "netherexp:banshee",
+      "amount": {
+        "min": 4,
+        "max": 6
+      },
+      "unitWorth": 340,
+      "rarity": "RARE",
+      "timeMult": 7.82
+    },
+    "aquamirae_maw": {
+      "type": "entity",
+      "content": "aquamirae:maw",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 430,
+      "rarity": "RARE",
+      "timeMult": 7.73
+    },
+    "quark_forgotten": {
+      "type": "entity",
+      "content": "quark:forgotten",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1100,
+      "rarity": "RARE",
+      "timeMult": 8.05
+    },
+    "warden": {
+      "type": "entity",
+      "content": "minecraft:warden",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1750,
+      "rarity": "EPIC",
+      "timeMult": 6.04
+    },
+    "friendsandfoes_wildfire": {
+      "type": "entity",
+      "content": "friendsandfoes:wildfire",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1650,
+      "rarity": "EPIC",
+      "timeMult": 6.41
+    },
+    "wither": {
+      "type": "entity",
+      "content": "minecraft:wither",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3600,
+      "rarity": "LEGENDARY",
+      "timeMult": 5.12
+    },
+    "beyond_enatious_totem": {
+      "type": "entity",
+      "content": "the_beyond:enatious_totem",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3600,
+      "rarity": "LEGENDARY",
+      "timeMult": 5.12
+    },
+    "cataclysm_ignited_revenant": {
+      "type": "entity",
+      "content": "cataclysm:ignited_revenant",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2400,
+      "rarity": "LEGENDARY",
+      "timeMult": 5.12
+    },
+    "thaumaturge_eldritch_guardian": {
+      "type": "entity",
+      "content": "thaumaturge:eldritch_guardian",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3600,
+      "rarity": "LEGENDARY",
+      "timeMult": 5.12
+    },
+    "aether_cockatrice": {
+      "type": "entity",
+      "content": "aether:cockatrice",
+      "icon": "minecraft:feather",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "timeMult": 8.93
+    },
+    "aether_zephyr": {
+      "type": "entity",
+      "content": "aether:zephyr",
+      "icon": "aether:cold_aercloud",
+      "amount": {
+        "min": 4,
+        "max": 7
+      },
+      "unitWorth": 210,
+      "rarity": "UNCOMMON",
+      "timeMult": 9.28
+    }
+  }
+}

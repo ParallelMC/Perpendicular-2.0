@@ -1,0 +1,290 @@
+{
+  "content": {
+    "red_wine": {
+      "type": "item",
+      "content": "vinery:red_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 425,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "apple_cider": {
+      "type": "item",
+      "content": "vinery:apple_cider",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 400,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "apple_wine": {
+      "type": "item",
+      "content": "vinery:apple_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 425,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "mead": {
+      "type": "item",
+      "content": "vinery:mead",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "cherry_wine": {
+      "type": "item",
+      "content": "vinery:cherry_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 500,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "noir_wine": {
+      "type": "item",
+      "content": "vinery:noir_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "glowing_wine": {
+      "type": "item",
+      "content": "vinery:glowing_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "mellohi_wine": {
+      "type": "item",
+      "content": "vinery:mellohi_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 500,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "solaris_wine": {
+      "type": "item",
+      "content": "vinery:solaris_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 550,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "strad_wine": {
+      "type": "item",
+      "content": "vinery:strad_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 500,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "eiswein": {
+      "type": "item",
+      "content": "vinery:eiswein",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 550,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "kelp_cider": {
+      "type": "item",
+      "content": "vinery:kelp_cider",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 525,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "bolvar_wine": {
+      "type": "item",
+      "content": "vinery:bolvar_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 675,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "chenet_wine": {
+      "type": "item",
+      "content": "vinery:chenet_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "lilitu_wine": {
+      "type": "item",
+      "content": "vinery:lilitu_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "stal_wine": {
+      "type": "item",
+      "content": "vinery:stal_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 625,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "clark_wine": {
+      "type": "item",
+      "content": "vinery:clark_wine",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 675,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "jo_special_mixture": {
+      "type": "item",
+      "content": "vinery:jo_special_mixture",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "creepers_crush": {
+      "type": "item",
+      "content": "vinery:creepers_crush",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "villagers_fright": {
+      "type": "item",
+      "content": "vinery:villagers_fright",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 650,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "aegis_wine": {
+      "type": "item",
+      "content": "vinery:aegis_wine",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 725,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "chorus_wine": {
+      "type": "item",
+      "content": "vinery:chorus_wine",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 775,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "cristel_wine": {
+      "type": "item",
+      "content": "vinery:cristel_wine",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 800,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "magnetic_wine": {
+      "type": "item",
+      "content": "vinery:magnetic_wine",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 700,
+      "rarity": "RARE",
+      "weightMult": 1
+    },
+    "bottle_mojang_noir": {
+      "type": "item",
+      "content": "vinery:bottle_mojang_noir",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800,
+      "rarity": "EPIC",
+      "weightMult": 1
+    },
+    "jellie_wine": {
+      "type": "item",
+      "content": "vinery:jellie_wine",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200,
+      "rarity": "EPIC",
+      "weightMult": 1
+    }
+  }
+}

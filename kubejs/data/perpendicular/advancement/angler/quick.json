@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "caught": {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "max_time": 80
+      }
+    }
+  }
+}

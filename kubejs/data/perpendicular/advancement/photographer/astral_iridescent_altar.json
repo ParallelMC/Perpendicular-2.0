@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "location_in_frame": {
+          "block": {
+            "blocks": "astralsorcery:altar_radiance"
+          }
+        }
+      }
+    }
+  }
+}

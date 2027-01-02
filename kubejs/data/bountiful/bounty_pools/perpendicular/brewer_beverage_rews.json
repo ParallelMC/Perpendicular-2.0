@@ -1,0 +1,761 @@
+{
+  "content": {
+    "miners_reserve": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "name": "Miner's Reserve",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Miner's Reserve\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_miners_reserve",
+          "color": 13208891
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 12,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:haste",
+              "amplifier": 2,
+              "duration": 12000
+            },
+            {
+              "id": "minecraft:night_vision",
+              "amplifier": 0,
+              "duration": 12000
+            }
+          ]
+        }
+      }
+    },
+    "goliath_stout": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1500,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Goliath Stout",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Goliath Stout\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_goliath_stout",
+          "color": 6439732
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 10,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:strength",
+              "amplifier": 2,
+              "duration": 6000
+            },
+            {
+              "id": "minecraft:resistance",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "mercury_wine": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "name": "Mercury Wine",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Mercury Wine\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_mercury_wine",
+          "color": 11390680
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 14,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:speed",
+              "amplifier": 2,
+              "duration": 6000
+            },
+            {
+              "id": "spectrum:swiftness",
+              "amplifier": 1,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "cloudberry_cider": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "name": "Cloudberry Cider",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Cloudberry Cider\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_cloudberry_cider",
+          "color": 15972982
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 6,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "spectrum:lightweight",
+              "amplifier": 1,
+              "duration": 12000
+            },
+            {
+              "id": "minecraft:slow_falling",
+              "amplifier": 0,
+              "duration": 12000
+            }
+          ]
+        }
+      }
+    },
+    "salamander_spirits": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Salamander Spirits",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Salamander Spirits\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_salamander_spirits",
+          "color": 14042149
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 35,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:fire_resistance",
+              "amplifier": 0,
+              "duration": 12000
+            },
+            {
+              "id": "spectrum:lava_gliding",
+              "amplifier": 0,
+              "duration": 12000
+            }
+          ]
+        }
+      }
+    },
+    "spiders_kiss": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1300,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Spider's Kiss",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Spider's Kiss\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_spiders_kiss",
+          "color": 4401495
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 18,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "vinery:climbing_effect",
+              "amplifier": 0,
+              "duration": 6000
+            },
+            {
+              "id": "vinery:double_jump",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "silver_mead": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1400,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Silver Mead",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Silver Mead\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_silver_mead",
+          "color": 12175568
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 9,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "spectrum:toughness",
+              "amplifier": 1,
+              "duration": 6000
+            },
+            {
+              "id": "spectrum:magic_annulation",
+              "amplifier": 1,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "hermits_tea": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "name": "Hermit's Tea",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Hermit's Tea\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_hermits_tea",
+          "color": 8559962
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 0,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "spectrum:calming",
+              "amplifier": 1,
+              "duration": 18000
+            }
+          ]
+        }
+      }
+    },
+    "scholars_reserve": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1300,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Scholar's Reserve",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Scholar's Reserve\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_scholars_reserve",
+          "color": 5013459
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 15,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "vinery:experience_effect",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "ambrosia": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2100,
+      "rarity": "EPIC",
+      "weightMult": 1,
+      "name": "Ambrosia",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Ambrosia\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_ambrosia",
+          "color": 15911496
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 12,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:regeneration",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:health_boost",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:absorption",
+              "amplifier": 1,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "architects_aperitif": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 850,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "name": "Architect's Aperitif",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Architect's Aperitif\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_architects_aperitif",
+          "color": 13547641
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 16,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "friendsandfoes:reach",
+              "amplifier": 1,
+              "duration": 12000
+            }
+          ]
+        }
+      }
+    },
+    "mariners_grog": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "name": "Mariner's Grog",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Mariner's Grog\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_mariners_grog",
+          "color": 2529975
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 10,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:dolphins_grace",
+              "amplifier": 1,
+              "duration": 12000
+            },
+            {
+              "id": "minecraft:water_breathing",
+              "amplifier": 0,
+              "duration": 12000
+            },
+            {
+              "id": "minecraft:night_vision",
+              "amplifier": 0,
+              "duration": 12000
+            }
+          ]
+        }
+      }
+    },
+    "anglers_tonic": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Angler's Tonic",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Angler's Tonic\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_anglers_tonic",
+          "color": 4958599
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 0,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "starcatcher:anglers_might",
+              "amplifier": 0,
+              "duration": 12000
+            }
+          ]
+        }
+      }
+    },
+    "hunters_cordial": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1400,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Hunter's Cordial",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Hunter's Cordial\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_hunters_cordial",
+          "color": 11874628
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 20,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "dungeonsdelight:feral_bite",
+              "amplifier": 0,
+              "duration": 3600
+            },
+            {
+              "id": "brewinandchewin:raging",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "guardians_bitter": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Guardian's Bitter",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Guardian's Bitter\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_guardians_bitter",
+          "color": 8948637
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 14,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "spectrum:projectile_rebound",
+              "amplifier": 2,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "nightshade_brandy": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Nightshade Brandy",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Nightshade Brandy\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_nightshade_brandy",
+          "color": 3615845
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 30,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "minecraft:invisibility",
+              "amplifier": 0,
+              "duration": 6000
+            },
+            {
+              "id": "caverns_and_chasms:subtle",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "black_lotus_wine": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1400,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Black Lotus Wine",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Black Lotus Wine\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_black_lotus_wine",
+          "color": 3157054
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 16,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "netherexp:wither_immunity",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "witchs_antidote": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Witch's Antidote",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Witch's Antidote\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_witchs_antidote",
+          "color": 13357946
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 0,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "spectrum:immunity",
+              "amplifier": 0,
+              "duration": 900
+            }
+          ]
+        }
+      }
+    },
+    "abyssal_reserve": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Abyssal Reserve",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Abyssal Reserve\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_abyssal_reserve",
+          "color": 2376025
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 15,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "netherexp:darkness_immunity",
+              "amplifier": 0,
+              "duration": 6000
+            },
+            {
+              "id": "netherexp:mining_fatigue_immunity",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "feastmasters_mead": {
+      "type": "item",
+      "content": "spectrum:infused_beverage",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1450,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "name": "Feastmaster's Mead",
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Feastmaster's Mead\",\"italic\":false}",
+        "spectrum:infused_beverage": {
+          "variant": "perpendicular_feastmasters_mead",
+          "color": 15247423
+        },
+        "spectrum:beverage": {
+          "days_aged": 72,
+          "alcohol_percent": 8,
+          "thickness": 1
+        },
+        "minecraft:potion_contents": {
+          "custom_effects": [
+            {
+              "id": "brewinandchewin:sweet_heart",
+              "amplifier": 0,
+              "duration": 6000
+            },
+            {
+              "id": "farmersdelight:nourishment",
+              "amplifier": 0,
+              "duration": 6000
+            }
+          ]
+        }
+      }
+    },
+    "poison_vodka": {
+      "type": "item",
+      "content": "crossroads:poison_vodka",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1000,
+      "rarity": "RARE",
+      "weightMult": 0.75
+    },
+    "nitroglycerin": {
+      "type": "item",
+      "content": "crossroads:nitroglycerin",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "weightMult": 0.65
+    }
+  }
+}

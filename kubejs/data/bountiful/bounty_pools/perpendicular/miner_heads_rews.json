@@ -1,0 +1,59 @@
+{
+  "content": {
+    "iron_golem": {
+      "type": "item",
+      "content": "spectrum:iron_golem_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 0.2429
+    },
+    "stray": {
+      "type": "item",
+      "content": "spectrum:stray_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 0.2429
+    },
+    "zombie_villager": {
+      "type": "item",
+      "content": "spectrum:zombie_villager_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 0.2429
+    },
+    "piglin_brute": {
+      "type": "item",
+      "content": "spectrum:piglin_brute_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 0.2429
+    },
+    "zombified_piglin": {
+      "type": "item",
+      "content": "spectrum:zombified_piglin_head",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 0.2429
+    }
+  }
+}

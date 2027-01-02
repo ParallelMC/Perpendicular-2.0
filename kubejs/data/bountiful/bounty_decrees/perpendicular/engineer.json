@@ -1,0 +1,14 @@
+{
+  "objectives": [
+    "engineer_objs"
+  ],
+  "rewards": [
+    "engineer_supplies_rews",
+    "engineer_tech_rews",
+    "engineer_heads_rews",
+    "engineer_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

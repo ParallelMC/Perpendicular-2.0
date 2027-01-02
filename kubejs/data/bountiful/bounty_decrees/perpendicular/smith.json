@@ -1,0 +1,16 @@
+{
+  "objectives": [
+    "smith_objs"
+  ],
+  "rewards": [
+    "smith_supplies_rews",
+    "smith_projectiles_rews",
+    "smith_weapons_rews",
+    "generic_rews",
+    "smith_heads_rews",
+    "smith_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

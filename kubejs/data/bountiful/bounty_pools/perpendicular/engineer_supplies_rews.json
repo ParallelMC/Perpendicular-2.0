@@ -1,0 +1,95 @@
+{
+  "content": {
+    "transfer_gadget": {
+      "type": "item",
+      "content": "pneumaticcraft:transfer_gadget",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON",
+      "weightMult": 1.2
+    },
+    "diamond_grit_sandpaper": {
+      "type": "item",
+      "content": "createaddition:diamond_grit_sandpaper",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 750,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "whirligig": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run give @s crossroads:whirligig[crossroads:winding_energy={broken:0b,winding_level:10.0d}] 1",
+      "icon": "crossroads:whirligig",
+      "name": "Fully Wound Whirligig",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "energetic_fluid_conduit": {
+      "type": "item",
+      "content": "enderio:conduit",
+      "amount": {
+        "min": 12,
+        "max": 16
+      },
+      "unitWorth": 82,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1,
+      "name": "Energetic Fluid Conduit",
+      "components": {
+        "enderio:conduit": "enderio:pressurized_fluid"
+      }
+    },
+    "energetic_item_conduit": {
+      "type": "item",
+      "content": "enderio:conduit",
+      "amount": {
+        "min": 12,
+        "max": 16
+      },
+      "unitWorth": 82,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1,
+      "name": "Energetic Item Conduit",
+      "components": {
+        "enderio:conduit": "enderio:enhanced_item"
+      }
+    },
+    "energetic_energy_conduit": {
+      "type": "item",
+      "content": "enderio:conduit",
+      "amount": {
+        "min": 12,
+        "max": 16
+      },
+      "unitWorth": 82,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.1,
+      "name": "Energetic Energy Conduit",
+      "components": {
+        "enderio:conduit": "enderio:enhanced_energy"
+      }
+    },
+    "storage_cell_1k": {
+      "type": "item",
+      "content": "ae2:item_storage_cell_1k",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    }
+  }
+}

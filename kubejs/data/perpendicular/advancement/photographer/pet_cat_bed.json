@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "minecraft:cat",
+            "type_specific": {
+              "type": "exposure:tamed",
+              "is_tamed": true
+            }
+          }
+        ],
+        "location_in_frame": {
+          "block": {
+            "blocks": "#minecraft:beds"
+          }
+        }
+      }
+    }
+  }
+}

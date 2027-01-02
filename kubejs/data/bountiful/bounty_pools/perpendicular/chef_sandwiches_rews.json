@@ -1,0 +1,709 @@
+{
+  "content": {
+    "delvers_club": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Delver's Club",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Delver's Club\",\"italic\":false,\"color\":\"gold\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:beef_patty",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:flaxen_cheese_wedge",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:sliced_onion",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 14270531,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:haste",
+                    "amplifier": 1,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:night_vision",
+                    "amplifier": 0,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "sprinters_blt": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Sprinter's BLT",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Sprinter's BLT\",\"italic\":false,\"color\":\"aqua\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:burger_bun_bottom",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:cooked_bacon",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:tomato_slices",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:cabbage_leaf",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 8171462,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "amplifier": 1,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:jump_boost",
+                    "amplifier": 1,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:burger_bun_top",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "brawlers_double": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Brawler's Double",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Brawler's Double\",\"italic\":false,\"color\":\"red\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:burger_bun_bottom",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:beef_patty",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:scarlet_cheese_wedge",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:beef_patty",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 9643043,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:strength",
+                    "amplifier": 1,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 0,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:burger_bun_top",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "deep_divers_sub": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Deep Diver's Sub",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Deep Diver's Sub\",\"italic\":false,\"color\":\"dark_aqua\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "minecraft:cooked_salmon",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:kelp_roll_slice",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:tomato_slices",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 3035801,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:water_breathing",
+                    "amplifier": 0,
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:dolphins_grace",
+                    "amplifier": 0,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "netherfire_melt": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Netherfire Melt",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Netherfire Melt\",\"italic\":false,\"color\":\"gold\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "minecraft:cooked_porkchop",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:kimchi",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:scarlet_cheese_wedge",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 14981690,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:fire_resistance",
+                    "amplifier": 0,
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:strength",
+                    "amplifier": 0,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "golden_orchard": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Golden Orchard",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Golden Orchard\",\"italic\":false,\"color\":\"yellow\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:golden_apple_slices",
+            "count": 1
+          },
+          {
+            "id": "minecraft:honey_bottle",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:chopped_golden_carrot",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 16766720,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "amplifier": 1,
+                    "duration": 1200
+                  },
+                  {
+                    "id": "minecraft:absorption",
+                    "amplifier": 1,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "skyfarers_panini": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Skyfarer's Panini",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Skyfarer's Panini\",\"italic\":false,\"color\":\"white\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "minecraft:cooked_chicken",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:apple_slices",
+            "count": 1
+          },
+          {
+            "id": "minecraft:honey_bottle",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 15790320,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:slow_falling",
+                    "amplifier": 0,
+                    "duration": 3000
+                  },
+                  {
+                    "id": "minecraft:speed",
+                    "amplifier": 1,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "midnight_express": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Midnight Express",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Midnight Express\",\"italic\":false,\"color\":\"blue\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:fried_egg",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:cooked_bacon",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:flaxen_cheese_wedge",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 2039713,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:night_vision",
+                    "amplifier": 0,
+                    "duration": 3600
+                  },
+                  {
+                    "id": "minecraft:haste",
+                    "amplifier": 1,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "hearthkeepers_stack": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Hearthkeeper's Stack",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Hearthkeeper's Stack\",\"italic\":false,\"color\":\"light_purple\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:burger_bun_bottom",
+            "count": 1
+          },
+          {
+            "id": "minecraft:cooked_mutton",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:sliced_onion",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:tomato_slices",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 13458603,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "amplifier": 0,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 0,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:burger_bun_top",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "sweet_tooth_supreme": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Sweet Tooth Supreme",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Sweet Tooth Supreme\",\"italic\":false,\"color\":\"light_purple\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "create_confectionery:bar_of_ruby_chocolate",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:sweet_berry_jam",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:golden_apple_slices",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 16738740,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "amplifier": 1,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:absorption",
+                    "amplifier": 1,
+                    "duration": 2400
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "kimchi_crunch": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Kimchi Crunch",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Kimchi Crunch\",\"italic\":false,\"color\":\"red\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:kimchi",
+            "count": 1
+          },
+          {
+            "id": "minecraft:cooked_porkchop",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:fried_egg",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 13382451,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:strength",
+                    "amplifier": 0,
+                    "duration": 3000
+                  },
+                  {
+                    "id": "minecraft:speed",
+                    "amplifier": 0,
+                    "duration": 3000
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:toasted_bread_slice",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "royal_banquet_burger": {
+      "type": "item",
+      "content": "someassemblyrequired:sandwich",
+      "name": "The Royal Banquet Burger",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"The Royal Banquet Burger\",\"italic\":false,\"color\":\"gold\"}",
+        "someassemblyrequired:sandwich_contents": [
+          {
+            "id": "someassemblyrequired:burger_bun_bottom",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:beef_patty",
+            "count": 1
+          },
+          {
+            "id": "farmersdelight:cooked_bacon",
+            "count": 1
+          },
+          {
+            "id": "someassemblyrequired:golden_apple_slices",
+            "count": 1
+          },
+          {
+            "id": "brewinandchewin:flaxen_cheese_wedge",
+            "count": 1
+          },
+          {
+            "id": "minecraft:potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_color": 16755200,
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "amplifier": 0,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:resistance",
+                    "amplifier": 0,
+                    "duration": 2400
+                  },
+                  {
+                    "id": "minecraft:saturation",
+                    "amplifier": 0,
+                    "duration": 200
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "someassemblyrequired:burger_bun_top",
+            "count": 1
+          }
+        ]
+      }
+    }
+  }
+}

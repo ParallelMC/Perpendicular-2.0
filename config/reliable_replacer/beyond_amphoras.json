@@ -1,0 +1,11 @@
+[
+  {
+    "input": "the_beyond:amphora",
+    "output": "lootr:decorated_pot",
+    "output_nbt": "{LootTable:\"the_beyond:blocks/amphora\"}",
+    "keep_states": false,
+    "keep_nbt": false,
+    "retrogen": false,
+    "player_blocks": false
+  }
+]

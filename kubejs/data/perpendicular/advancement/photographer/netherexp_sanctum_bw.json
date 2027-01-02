@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "taken": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "location_in_frame": {
+          "structures": "netherexp:sanctum"
+        },
+        "frame": {
+          "type": "black_and_white"
+        }
+      }
+    }
+  }
+}

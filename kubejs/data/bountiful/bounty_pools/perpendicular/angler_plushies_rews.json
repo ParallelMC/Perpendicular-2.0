@@ -1,0 +1,81 @@
+{
+  "content": {
+    "axolotl": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_axolotl",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    },
+    "dolphin": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_dolphin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    },
+    "pufferfish": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_pufferfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    },
+    "squid": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_squid",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    },
+    "glow_squid": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_glow_squid",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    },
+    "turtle": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_turtle",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    },
+    "frog": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_frog",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE",
+      "weightMult": 0.0914
+    }
+  }
+}

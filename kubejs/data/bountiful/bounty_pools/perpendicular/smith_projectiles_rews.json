@@ -1,0 +1,92 @@
+{
+  "content": {
+    "kunai": {
+      "type": "item",
+      "content": "caverns_and_chasms:kunai",
+      "amount": {
+        "min": 12,
+        "max": 24
+      },
+      "unitWorth": 68,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.2
+    },
+    "lead_bolt": {
+      "type": "item",
+      "content": "oreganized:lead_bolt",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 104,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.2
+    },
+    "incendiary_arrow": {
+      "type": "item",
+      "content": "nomansland:incendiary_arrow",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 104,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.2
+    },
+    "blunt_arrow": {
+      "type": "item",
+      "content": "caverns_and_chasms:blunt_arrow",
+      "amount": {
+        "min": 16,
+        "max": 32
+      },
+      "unitWorth": 50,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.2
+    },
+    "sparkgel_arrow": {
+      "type": "item",
+      "content": "subterrous:sparkgel_arrow",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 105,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.2
+    },
+    "large_arrow": {
+      "type": "item",
+      "content": "caverns_and_chasms:large_arrow",
+      "amount": {
+        "min": 6,
+        "max": 10
+      },
+      "unitWorth": 145,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9
+    },
+    "ricochet_arrow": {
+      "type": "item",
+      "content": "caverns_and_chasms:ricochet_arrow",
+      "amount": {
+        "min": 12,
+        "max": 24
+      },
+      "unitWorth": 68,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9
+    },
+    "phasmo_arrow": {
+      "type": "item",
+      "content": "netherexp:phasmo_arrow",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 185,
+      "rarity": "RARE",
+      "weightMult": 1
+    }
+  }
+}

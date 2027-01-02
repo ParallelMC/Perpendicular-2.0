@@ -1,0 +1,3994 @@
+{
+  "content": {
+    "aquamarine_pike": {
+      "type": "item",
+      "content": "starcatcher:aquamarine_pike",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "blossomfish": {
+      "type": "item",
+      "content": "starcatcher:blossomfish",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "crystalback_sturgeon": {
+      "type": "item",
+      "content": "starcatcher:crystalback_sturgeon",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "deepjaw_herring": {
+      "type": "item",
+      "content": "starcatcher:deepjaw_herring",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "driftfin": {
+      "type": "item",
+      "content": "starcatcher:driftfin",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "drifting_bream": {
+      "type": "item",
+      "content": "starcatcher:drifting_bream",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "dripfin": {
+      "type": "item",
+      "content": "starcatcher:dripfin",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "dusktail_snapper": {
+      "type": "item",
+      "content": "starcatcher:dusktail_snapper",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "embergill": {
+      "type": "item",
+      "content": "starcatcher:embergill",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "frostgill_chub": {
+      "type": "item",
+      "content": "starcatcher:frostgill_chub",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "frostjaw_trout": {
+      "type": "item",
+      "content": "starcatcher:frostjaw_trout",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "garnet_mackerel": {
+      "type": "item",
+      "content": "starcatcher:garnet_mackerel",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "glimmergill": {
+      "type": "item",
+      "content": "starcatcher:glimmergill",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "glowstone_seeker": {
+      "type": "item",
+      "content": "starcatcher:glowstone_seeker",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "gold_fan": {
+      "type": "item",
+      "content": "starcatcher:gold_fan",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "hollowbelly_darter": {
+      "type": "item",
+      "content": "starcatcher:hollowbelly_darter",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mistback_chub": {
+      "type": "item",
+      "content": "starcatcher:mistback_chub",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "obidontiee": {
+      "type": "item",
+      "content": "starcatcher:obidontiee",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "pale_carp": {
+      "type": "item",
+      "content": "starcatcher:pale_carp",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "peakdweller": {
+      "type": "item",
+      "content": "starcatcher:peakdweller",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "phillipsfish": {
+      "type": "item",
+      "content": "starcatcher:phillipsfish",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "pink_koi": {
+      "type": "item",
+      "content": "starcatcher:pink_koi",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "rainfin": {
+      "type": "item",
+      "content": "starcatcher:rainfin",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "rockgill": {
+      "type": "item",
+      "content": "starcatcher:rockgill",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sandtail": {
+      "type": "item",
+      "content": "starcatcher:sandtail",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "scorchfish": {
+      "type": "item",
+      "content": "starcatcher:scorchfish",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sea_bass": {
+      "type": "item",
+      "content": "starcatcher:sea_bass",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "valve": {
+      "type": "item",
+      "content": "starcatcher:valve",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "vivid_moss": {
+      "type": "item",
+      "content": "starcatcher:vivid_moss",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "whiteveil": {
+      "type": "item",
+      "content": "starcatcher:whiteveil",
+      "amount": {
+        "min": 3,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "black_eel": {
+      "type": "item",
+      "content": "starcatcher:black_eel",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "brassgill": {
+      "type": "item",
+      "content": "starcatcher:brassgill",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "chorus_minnow": {
+      "type": "item",
+      "content": "starcatcher:chorus_minnow",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "coggill": {
+      "type": "item",
+      "content": "starcatcher:coggill",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "cryospine": {
+      "type": "item",
+      "content": "starcatcher:cryospine",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "crystalback_minnow": {
+      "type": "item",
+      "content": "starcatcher:crystalback_minnow",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "crystalback_trout": {
+      "type": "item",
+      "content": "starcatcher:crystalback_trout",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "downfall_bream": {
+      "type": "item",
+      "content": "starcatcher:downfall_bream",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "dreamliner": {
+      "type": "item",
+      "content": "starcatcher:dreamliner",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "elderscale": {
+      "type": "item",
+      "content": "starcatcher:elderscale",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "end_glow": {
+      "type": "item",
+      "content": "starcatcher:end_glow",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "ghostly_pike": {
+      "type": "item",
+      "content": "starcatcher:ghostly_pike",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "icetooth_sturgeon": {
+      "type": "item",
+      "content": "starcatcher:icetooth_sturgeon",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "ironjaw_herring": {
+      "type": "item",
+      "content": "starcatcher:ironjaw_herring",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "magma_fish": {
+      "type": "item",
+      "content": "starcatcher:magma_fish",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mechanical_snail": {
+      "type": "item",
+      "content": "starcatcher:mechanical_snail",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mirage_carp": {
+      "type": "item",
+      "content": "starcatcher:mirage_carp",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "morganite": {
+      "type": "item",
+      "content": "starcatcher:morganite",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mossfin": {
+      "type": "item",
+      "content": "starcatcher:mossfin",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "petaldrift_carp": {
+      "type": "item",
+      "content": "starcatcher:petaldrift_carp",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "pinfish": {
+      "type": "item",
+      "content": "starcatcher:pinfish",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "pyrotrout": {
+      "type": "item",
+      "content": "starcatcher:pyrotrout",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "redscaled_tuna": {
+      "type": "item",
+      "content": "starcatcher:redscaled_tuna",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "scalding_pike": {
+      "type": "item",
+      "content": "starcatcher:scalding_pike",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "shadowfin": {
+      "type": "item",
+      "content": "starcatcher:shadowfin",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "silverfin_pike": {
+      "type": "item",
+      "content": "starcatcher:silverfin_pike",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "silverveil_perch": {
+      "type": "item",
+      "content": "starcatcher:silverveil_perch",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sludge_catfish": {
+      "type": "item",
+      "content": "starcatcher:sludge_catfish",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sunny_sturgeon": {
+      "type": "item",
+      "content": "starcatcher:sunny_sturgeon",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "willish": {
+      "type": "item",
+      "content": "starcatcher:willish",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "yellowstone_fish": {
+      "type": "item",
+      "content": "starcatcher:yellowstone_fish",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3226,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "agave_bream": {
+      "type": "item",
+      "content": "starcatcher:agave_bream",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "blue_crystal_fin": {
+      "type": "item",
+      "content": "starcatcher:blue_crystal_fin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "blue_herring": {
+      "type": "item",
+      "content": "starcatcher:blue_herring",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "bluegigi": {
+      "type": "item",
+      "content": "starcatcher:bluegigi",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "charfish": {
+      "type": "item",
+      "content": "starcatcher:charfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "cinder_squid": {
+      "type": "item",
+      "content": "starcatcher:cinder_squid",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "cogtopus": {
+      "type": "item",
+      "content": "starcatcher:cogtopus",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "crystalback_boreal": {
+      "type": "item",
+      "content": "starcatcher:crystalback_boreal",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "drive_pike": {
+      "type": "item",
+      "content": "starcatcher:drive_pike",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "fossilized_angelfish": {
+      "type": "item",
+      "content": "starcatcher:fossilized_angelfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "glowing_dark": {
+      "type": "item",
+      "content": "starcatcher:glowing_dark",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "glowstone_pufferfish": {
+      "type": "item",
+      "content": "starcatcher:glowstone_pufferfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "lilac_minnow": {
+      "type": "item",
+      "content": "starcatcher:lilac_minnow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "lily_snapper": {
+      "type": "item",
+      "content": "starcatcher:lily_snapper",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mechanical_brass_snail": {
+      "type": "item",
+      "content": "starcatcher:mechanical_brass_snail",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "meka_agave_bream": {
+      "type": "item",
+      "content": "starcatcher:meka_agave_bream",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "molten_shrimp": {
+      "type": "item",
+      "content": "starcatcher:molten_shrimp",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "mothfish": {
+      "type": "item",
+      "content": "starcatcher:mothfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "pale_pinfish": {
+      "type": "item",
+      "content": "starcatcher:pale_pinfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "petal_bass": {
+      "type": "item",
+      "content": "starcatcher:petal_bass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "pipehead": {
+      "type": "item",
+      "content": "starcatcher:pipehead",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "ripple_catfish": {
+      "type": "item",
+      "content": "starcatcher:ripple_catfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "spacejelly": {
+      "type": "item",
+      "content": "starcatcher:spacejelly",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sporefish": {
+      "type": "item",
+      "content": "starcatcher:sporefish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sun_seeking_carp": {
+      "type": "item",
+      "content": "starcatcher:sun_seeking_carp",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "suneater": {
+      "type": "item",
+      "content": "starcatcher:suneater",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sunflower_carp": {
+      "type": "item",
+      "content": "starcatcher:sunflower_carp",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "the_quarrish": {
+      "type": "item",
+      "content": "starcatcher:the_quarrish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "twilight_koi": {
+      "type": "item",
+      "content": "starcatcher:twilight_koi",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "wintery_pike": {
+      "type": "item",
+      "content": "starcatcher:wintery_pike",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 0.3333,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "amethystback": {
+      "type": "item",
+      "content": "starcatcher:amethystback",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "bigeye_tuna": {
+      "type": "item",
+      "content": "starcatcher:bigeye_tuna",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "blue_ice_pike": {
+      "type": "item",
+      "content": "starcatcher:blue_ice_pike",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "boreal": {
+      "type": "item",
+      "content": "starcatcher:boreal",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "bright_amethyst_snapper": {
+      "type": "item",
+      "content": "starcatcher:bright_amethyst_snapper",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "cactifish": {
+      "type": "item",
+      "content": "starcatcher:cactifish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "carpenjoe": {
+      "type": "item",
+      "content": "starcatcher:carpenjoe",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "chorus_crab": {
+      "type": "item",
+      "content": "starcatcher:chorus_crab",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "dark_amethyst_snapper": {
+      "type": "item",
+      "content": "starcatcher:dark_amethyst_snapper",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "eel_dynamo": {
+      "type": "item",
+      "content": "starcatcher:eel_dynamo",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "frostbit_jelly": {
+      "type": "item",
+      "content": "starcatcher:frostbit_jelly",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "geode_eel": {
+      "type": "item",
+      "content": "starcatcher:geode_eel",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "lava_crab": {
+      "type": "item",
+      "content": "starcatcher:lava_crab",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "lightning_bass": {
+      "type": "item",
+      "content": "starcatcher:lightning_bass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "livid_bamboo": {
+      "type": "item",
+      "content": "starcatcher:livid_bamboo",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "lush_pike": {
+      "type": "item",
+      "content": "starcatcher:lush_pike",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "molten_deepslate_crab": {
+      "type": "item",
+      "content": "starcatcher:molten_deepslate_crab",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "nebula_squid": {
+      "type": "item",
+      "content": "starcatcher:nebula_squid",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "obsidian_crab": {
+      "type": "item",
+      "content": "starcatcher:obsidian_crab",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "purple_carp": {
+      "type": "item",
+      "content": "starcatcher:purple_carp",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "rose_siamese_fish": {
+      "type": "item",
+      "content": "starcatcher:rose_siamese_fish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sage_catfish": {
+      "type": "item",
+      "content": "starcatcher:sage_catfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "sculkfish": {
+      "type": "item",
+      "content": "starcatcher:sculkfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "shroomfish": {
+      "type": "item",
+      "content": "starcatcher:shroomfish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "thunder_bass": {
+      "type": "item",
+      "content": "starcatcher:thunder_bass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "voidfin": {
+      "type": "item",
+      "content": "starcatcher:voidfin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "willow_bream": {
+      "type": "item",
+      "content": "starcatcher:willow_bream",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "EPIC",
+      "weightMult": 0.3704,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 5"
+        }
+      ]
+    },
+    "aurora": {
+      "type": "item",
+      "content": "starcatcher:aurora",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "azure_crystalback_minnow": {
+      "type": "item",
+      "content": "starcatcher:azure_crystalback_minnow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "cerberay": {
+      "type": "item",
+      "content": "starcatcher:cerberay",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "cloudfin": {
+      "type": "item",
+      "content": "starcatcher:cloudfin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "deepslatefish": {
+      "type": "item",
+      "content": "starcatcher:deepslatefish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "joel": {
+      "type": "item",
+      "content": "starcatcher:joel",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "king_of_the_frost": {
+      "type": "item",
+      "content": "starcatcher:king_of_the_frost",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "oasis_sturgeon": {
+      "type": "item",
+      "content": "starcatcher:oasis_sturgeon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "obsidian_eel": {
+      "type": "item",
+      "content": "starcatcher:obsidian_eel",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "pure_strain": {
+      "type": "item",
+      "content": "starcatcher:pure_strain",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "scorched_bloodsucker": {
+      "type": "item",
+      "content": "starcatcher:scorched_bloodsucker",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "stonefish": {
+      "type": "item",
+      "content": "starcatcher:stonefish",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "vesani": {
+      "type": "item",
+      "content": "starcatcher:vesani",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "voidbiter": {
+      "type": "item",
+      "content": "starcatcher:voidbiter",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    },
+    "ward": {
+      "type": "item",
+      "content": "starcatcher:ward",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2000,
+      "rarity": "LEGENDARY",
+      "weightMult": 0.6667,
+      "timeMult": 3,
+      "forbids": [
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 9"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 12"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_copper 15"
+        },
+        {
+          "type": "command",
+          "content": "execute as \"%PLAYER_NAME%\" run give @s lightmanscurrency:coin_iron 3"
+        }
+      ]
+    }
+  }
+}

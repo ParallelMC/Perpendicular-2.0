@@ -1,0 +1,81 @@
+{
+  "content": {
+    "witch": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_witch",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    },
+    "allay": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_allay",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    },
+    "phantom": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_phantom",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    },
+    "vex": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_vex",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    },
+    "vindicator": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_vindicator",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    },
+    "pillager": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_pillager",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    },
+    "evoker": {
+      "type": "item",
+      "content": "plushie_buddies:plushie_evoker",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2250,
+      "rarity": "RARE",
+      "weightMult": 0.0704
+    }
+  }
+}

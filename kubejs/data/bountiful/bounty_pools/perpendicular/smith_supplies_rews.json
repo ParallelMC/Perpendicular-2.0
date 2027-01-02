@@ -1,0 +1,59 @@
+{
+  "content": {
+    "anvil": {
+      "type": "item",
+      "content": "minecraft:anvil",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 750,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "lapis": {
+      "type": "item",
+      "content": "minecraft:lapis_lazuli",
+      "amount": {
+        "min": 24,
+        "max": 40
+      },
+      "unitWorth": 24,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "xp_bottles": {
+      "type": "item",
+      "content": "minecraft:experience_bottle",
+      "amount": {
+        "min": 16,
+        "max": 24
+      },
+      "unitWorth": 38,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "quiver": {
+      "type": "item",
+      "content": "supplementaries:quiver",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 800,
+      "rarity": "COMMON",
+      "weightMult": 0.9
+    },
+    "armor_lootbox": {
+      "type": "item",
+      "content": "weaversparadise:armor_lootbox",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1250,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.5
+    }
+  }
+}

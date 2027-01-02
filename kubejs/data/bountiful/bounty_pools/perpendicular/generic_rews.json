@@ -1,0 +1,81 @@
+{
+  "content": {
+    "common_loot_bag": {
+      "type": "item",
+      "content": "thaumaturge:loot_bag_common",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "emerald_block": {
+      "type": "item",
+      "content": "minecraft:emerald_block",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 550,
+      "rarity": "COMMON",
+      "weightMult": 1
+    },
+    "uncommon_loot_bag": {
+      "type": "item",
+      "content": "thaumaturge:loot_bag_uncommon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "medicinal_bandage": {
+      "type": "item",
+      "content": "nomansland:medicinal_bandage",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 140,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.75
+    },
+    "stack_upgrade_starter_tier": {
+      "type": "item",
+      "content": "sophisticatedbackpacks:stack_upgrade_starter_tier",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "item_magnet": {
+      "type": "item",
+      "content": "spelunkery:item_magnet",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1500,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45
+    },
+    "experience_lantern": {
+      "type": "item",
+      "content": "create_enchantment_industry:experience_lantern",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.5
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "content": {
+    "chef_hat_with_goggles": {
+      "type": "item",
+      "content": "ratatouille:chef_hat_with_goggles",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 750,
+      "rarity": "COMMON",
+      "weightMult": 0.8
+    },
+    "advanced_feeding_upgrade": {
+      "type": "item",
+      "content": "sophisticatedbackpacks:advanced_feeding_upgrade",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1250,
+      "rarity": "UNCOMMON",
+      "weightMult": 1
+    },
+    "enchanted_diamond_knife": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:chef/enchanted_diamond_knife",
+      "icon": "farmersdelight:diamond_knife",
+      "name": "Enchanted Diamond Knife",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "enchanted_diamond_cleaver": {
+      "type": "command",
+      "content": "execute as \"%PLAYER_NAME%\" run loot give @s loot perpendicular:chef/enchanted_diamond_cleaver",
+      "icon": "dungeonsdelight:diamond_cleaver",
+      "name": "Enchanted Diamond Cleaver",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.9
+    },
+    "candy_cane_sword": {
+      "type": "item",
+      "content": "aether:candy_cane_sword",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2400,
+      "rarity": "EPIC",
+      "weightMult": 1
+    }
+  }
+}

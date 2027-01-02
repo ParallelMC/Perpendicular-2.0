@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "caught": {
+      "trigger": "starcatcher:fish_caught",
+      "conditions": {
+        "require_golden": true,
+        "require_perfect_catch": true
+      }
+    }
+  }
+}

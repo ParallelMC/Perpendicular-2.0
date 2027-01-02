@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "caverns_and_chasms:copper_helmet",
+    "caverns_and_chasms:copper_chestplate",
+    "caverns_and_chasms:copper_leggings",
+    "caverns_and_chasms:copper_boots"
+  ]
+}

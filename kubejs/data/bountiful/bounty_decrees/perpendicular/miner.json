@@ -1,0 +1,16 @@
+{
+  "objectives": [
+    "miner_objs"
+  ],
+  "rewards": [
+    "miner_bombs_rews",
+    "miner_gear_rews",
+    "miner_decor_rews",
+    "generic_rews",
+    "miner_heads_rews",
+    "miner_plushies_rews"
+  ],
+  "canSpawn": true,
+  "canReveal": true,
+  "canWanderBuy": true
+}

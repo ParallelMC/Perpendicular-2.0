@@ -128,6 +128,13 @@ ServerEvents.tags('block', event => {
         'quark:violet_corundum',
         'quark:white_corundum',
         'quark:yellow_corundum',
-        'subterrous:arkose'
+        'subterrous:arkose',
+        'the_beyond:gaussanite',
+        'the_beyond:vilet',
+        'the_beyond:zymote'
+    ]);
+    
+    event.remove('productivebees:flowers/quarry', [
+        'betterarchaeology:fossiliferous_dirt'
     ]);
 });

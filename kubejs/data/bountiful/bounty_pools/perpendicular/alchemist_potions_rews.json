@@ -1,0 +1,324 @@
+{
+  "content": {
+    "elixir_of_the_mole": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Elixir of the Mole",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Elixir of the Mole\",\"italic\":false,\"color\":\"gold\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 14262040,
+          "custom_effects": [
+            {
+              "id": "minecraft:haste",
+              "amplifier": 1,
+              "duration": 4800
+            },
+            {
+              "id": "minecraft:fire_resistance",
+              "amplifier": 0,
+              "duration": 4800
+            }
+          ]
+        }
+      }
+    },
+    "vial_of_phantom_step": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Vial of Phantom Step",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Vial of Phantom Step\",\"italic\":false,\"color\":\"aqua\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 9157375,
+          "custom_effects": [
+            {
+              "id": "minecraft:speed",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:invisibility",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "tonic_of_the_mountain_goat": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Tonic of the Mountain Goat",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Tonic of the Mountain Goat\",\"italic\":false,\"color\":\"green\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 7206480,
+          "custom_effects": [
+            {
+              "id": "minecraft:jump_boost",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:slow_falling",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "draught_of_the_iron_lung": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Draught of the Iron Lung",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Draught of the Iron Lung\",\"italic\":false,\"color\":\"dark_aqua\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 2529950,
+          "custom_effects": [
+            {
+              "id": "minecraft:water_breathing",
+              "amplifier": 0,
+              "duration": 4800
+            },
+            {
+              "id": "minecraft:resistance",
+              "amplifier": 0,
+              "duration": 4800
+            }
+          ]
+        }
+      }
+    },
+    "serum_of_the_juggernaut": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Serum of the Juggernaut",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Serum of the Juggernaut\",\"italic\":false,\"color\":\"red\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 11141120,
+          "custom_effects": [
+            {
+              "id": "minecraft:health_boost",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:resistance",
+              "amplifier": 1,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "tincture_of_sunfire": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Tincture of Sunfire",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1150,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Tincture of Sunfire\",\"italic\":false,\"color\":\"gold\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 16747520,
+          "custom_effects": [
+            {
+              "id": "minecraft:fire_resistance",
+              "amplifier": 0,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:regeneration",
+              "amplifier": 1,
+              "duration": 2400
+            }
+          ]
+        }
+      }
+    },
+    "essence_of_the_night_owl": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Essence of the Night Owl",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Essence of the Night Owl\",\"italic\":false,\"color\":\"blue\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 3355647,
+          "custom_effects": [
+            {
+              "id": "minecraft:night_vision",
+              "amplifier": 0,
+              "duration": 4800
+            },
+            {
+              "id": "minecraft:invisibility",
+              "amplifier": 0,
+              "duration": 4800
+            },
+            {
+              "id": "minecraft:slow_falling",
+              "amplifier": 0,
+              "duration": 4800
+            }
+          ]
+        }
+      }
+    },
+    "brew_of_the_living_fortress": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Brew of the Living Fortress",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Brew of the Living Fortress\",\"italic\":false,\"color\":\"yellow\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 15066368,
+          "custom_effects": [
+            {
+              "id": "minecraft:absorption",
+              "amplifier": 2,
+              "duration": 3000
+            },
+            {
+              "id": "minecraft:resistance",
+              "amplifier": 1,
+              "duration": 3000
+            }
+          ]
+        }
+      }
+    },
+    "elixir_of_the_zephyr": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Elixir of the Zephyr",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1550,
+      "rarity": "EPIC",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Elixir of the Zephyr\",\"italic\":false,\"color\":\"aqua\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 10092543,
+          "custom_effects": [
+            {
+              "id": "minecraft:speed",
+              "amplifier": 2,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:jump_boost",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:slow_falling",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    },
+    "panacea_of_the_alchemist": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "name": "Panacea of the Alchemist",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1650,
+      "rarity": "EPIC",
+      "weightMult": 1,
+      "components": {
+        "minecraft:custom_name": "{\"text\":\"Panacea of the Alchemist\",\"italic\":false,\"color\":\"light_purple\"}",
+        "minecraft:potion_contents": {
+          "custom_color": 16738047,
+          "custom_effects": [
+            {
+              "id": "minecraft:regeneration",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:absorption",
+              "amplifier": 1,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:fire_resistance",
+              "amplifier": 0,
+              "duration": 3600
+            },
+            {
+              "id": "minecraft:water_breathing",
+              "amplifier": 0,
+              "duration": 3600
+            }
+          ]
+        }
+      }
+    }
+  }
+}
