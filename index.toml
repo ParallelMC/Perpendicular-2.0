@@ -1313,6 +1313,9 @@ hash = "f82fdd03b03a0fcb5cc131809f6608c4d5baab28777e8230273c04e0a0f503ea"
 file = "kubejs/data/immersive_pillagers/advancement/research/illager_literacy.json"
 hash = "57fff7968eef04f592f9415731ca9d6577dff0a73f507ce96bbd08e7b5989be1"
 
+[[files]]
+file = "kubejs/data/lightmanscurrency/advancement/currency/ancient_coin.json"
+hash = "108801b44be5821c7c59aefca523d5b420c5800223c28cfb5c30fb34a71d1c06"
 
 [[files]]
 file = "kubejs/data/lightmanscurrency/enchantment/coin_magnet.json"
@@ -1325,6 +1328,26 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "kubejs/data/lightmanscurrency/enchantment/money_mending_chocolate.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/archaeology/ancient_city/ancient_ruins.json"
+hash = "517ff9d4a1f5259bf21c5a93e4bcd302229f6470c87f96dba03bce82ac8ac7d1"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/desert_banker.json"
+hash = "0521cf942c392ab6e83e37bf01b11f536e1212a54ba1868950cee65a6f1ce6ab"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/desert_shop.json"
+hash = "fc5dd7478090c6fcaf79e5b0fa2fe381f28aed7a319efb1c99119f79205e1582"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/plains_shop.json"
+hash = "0fbaf62f032ea81832cb10f03f4f090f3df656fecb2fa2021e6578dfe468c688"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/taiga_shop.json"
+hash = "b58afce17bb49d6fcc3d636101b6e8e691f384a6c36074a9776f3ab69f47c836"
 
 [[files]]
 file = "kubejs/data/lilis_pottery/kubejs/recipe_schema/firing.json"
