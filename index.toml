@@ -3484,6 +3484,10 @@ file = "kubejs/startup_scripts/perpendicular.js"
 hash = "32a4b01f3ed2c59c690d827fb4a9068ff2878fa8aba306f6aac2898749ca3aae"
 
 [[files]]
+file = "kubejs/startup_scripts/unbreakable.js"
+hash = "8222002ec75944e37cd7e5b247a8a6adf961c51b5926755cb24a5f0d7cdabe88"
+
+[[files]]
 file = "kubejs/startup_scripts/villager_trades.js"
 hash = "75f62a3847624f42c904a200b0287c6f8a3b994793ce9a03211e0cca4f5d9f0d"
 
