@@ -845,6 +845,14 @@ file = "kubejs/data/betterarcheology/kubejs/recipe_schema/identifying.json"
 hash = "8d5a27ae39077e68f08e3f613c486b86cae6eba34d0a9bae3b8d5ae58f4d113e"
 
 [[files]]
+file = "kubejs/data/betterarcheology/structure/catacombs/catacombs_room_5.nbt"
+hash = "bdd6c7f08546eb3dfc314233156c85713d595f88d6e0b95b3f465c1f1ab53a57"
+
+[[files]]
+file = "kubejs/data/betterarcheology/structure/light_temple/flower_room.nbt"
+hash = "d9861fe2a6add38922d89ea381bfe770078a0a8983aa60b675f9020102fe97c0"
+
+[[files]]
 file = "kubejs/data/brewinandchewin/kubejs/recipe_components.json"
 hash = "31659d94b759eb376882f18b9d53952f478e124f33bc7b22f9dce542268b3635"
 
