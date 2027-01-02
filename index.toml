@@ -3357,7 +3357,7 @@ hash = "0d7445f4c7150502d4673b96e744e06206516c4535aae89cba3a34545e3a19f7"
 
 [[files]]
 file = "kubejs/server_scripts/no_recipe_advancements.js"
-hash = "a3ff27530b29babd734b418614b13763001d716f6eca05c5fcabf064dbca2114"
+hash = "3f8008d33b8ef16005649582aa3ebf1a22a33f050491539dfd13ef0960ff019f"
 
 [[files]]
 file = "kubejs/server_scripts/ore_processing/duplicates.js"

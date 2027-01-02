@@ -5,9 +5,10 @@ if (Platform.isLoaded('dramaticdoors')) {
 }
 
 // Prevent Platform / Vanilla Backport's DynamicRecipeManager from injecting dynamic
-// recipe advancements into ServerAdvancementManager after RecipeManager.apply runs.
+// recipe advancements into ServerAdvancementManager (runs after DynamicRecipeManager.generate
+// at RecipeManager.apply HEAD, and before ServerAdvancementManager.apply).
 if (Platform.isLoaded('platform')) {
-    ServerEvents.afterRecipes(() => {
+    ServerEvents.recipes(() => {
         Java.loadClass('com.blackgear.platform.common.v2.recipe.DynamicRecipeManager').getAdvancements().clear()
     })
 }
