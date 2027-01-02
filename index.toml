@@ -26,7 +26,7 @@ hash = "4d50432d219d6901daf9a81aeecfcc8707d6ec63b50aea9946141f107b71a288"
 
 [[files]]
 file = "config/adorablehamsterpets/ui.toml"
-hash = "69dca1a5e8e6ceb14876e0c6b38418dccabd378433b4e785482b750a5c2c622d"
+hash = "2abf6b914fdb2a9cb9a533534f7f15ad33a77bf02824b6a3e76d998d4058f479"
 
 [[files]]
 file = "config/advancementframes-client.toml"
