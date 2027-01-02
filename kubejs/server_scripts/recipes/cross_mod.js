@@ -283,6 +283,12 @@ ServerEvents.recipes(event => {
     // Shell horn recipe for Captain Cornelia re-summoning
     event.shapeless('aquamirae:shell_horn', ['create_aquatic_ambitions:spiky_shell', 'takesapillage:ravager_horn', 'upgrade_aquatic:thrasher_tooth']).id('perpendicular:crafting/shell_horn');
 
+    // Gravisand to unstable nacre
+    event.shapeless('the_beyond:unstable_nacre', ['the_beyond:nacre', 'quark:gravisand']).id('perpendicular:crafting/unstable_nacre');
+
+    // Fossil fuel to fossil stone
+    event.shapeless('tfmg:fossilstone', ['netherexp:fossil_fuel', '#c:stones']).id('perpendicular:crafting/fossilstone');
+
     // Eye blocks
     event.remove({ id: 'neovitae:dungeon/dungeon_eye' });
     event.shapeless('neovitae:dungeon_eye', ['neovitae:dungeon_stone', 'minecraft:glowstone', 'netherman:eye_block']).id('perpendicular:crafting/dungeon_eye');

@@ -3315,7 +3315,7 @@ hash = "c31ab508474ba68a39dee716fb136ea201af2f92a44884af177c2f33efdd0878"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/cross_mod.js"
-hash = "66b4241b7e16a6de1a545e67b3ce7da90b6d3b6adf938b41153f8be97475ed4e"
+hash = "be2147e54e4664747a93214c8799ce8afbbfdcb425a2432bacdf41a30478333c"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/custom_items.js"
