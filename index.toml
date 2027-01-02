@@ -925,8 +925,12 @@ file = "config/jaopca/modules/storage_blocks.toml"
 hash = "a199f053742eb8871529fbbb7eaab27001a76db7bb840403fd51808ed220263a"
 
 [[files]]
+file = "config/lightmanscurrency-client.txt"
+hash = "81a4918ee985679a6e1deb6af01356625a027a241e5a7493d593b8eb1f676bc5"
+
+[[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "1b01bd1b4a2bd1063baaa45842671e74947b4449ee8062cb890c6f4b259b896b"
+hash = "fd893c2ce7be4d259ae045950f2529a2fa48ecac5581a9d2eb87c9eb6f8cffb6"
 
 [[files]]
 file = "config/lightmanscurrency-server.txt"
@@ -1235,6 +1239,14 @@ hash = "2c1270569a103ebfc2dfb038e27b75cee21fb91d18faca475b134af17237ccae"
 [[files]]
 file = "kubejs/assets/ae2/lang/en_us.json"
 hash = "69d5af9b9dcfece16360f55a6e1093e49ff4d63614444025e21c6340dff79641"
+
+[[files]]
+file = "kubejs/assets/betterarcheology/lang/en_us.json"
+hash = "8a562b82d091eb3245bd5148a9a0e339f0ad8afa865623b8c782bdc22d0281cf"
+
+[[files]]
+file = "kubejs/assets/bountiful/lang/en_us.json"
+hash = "88ee6c0f811f5cdea35d448006661ac9145d012c2eeeaa1dffdced97092730b5"
 
 [[files]]
 file = "kubejs/assets/enderio/lang/en_us.json"
@@ -6107,6 +6119,10 @@ hash = "d6652b7457c767016a9a3c63412ef3457c8c93dc8c11c3e542b0bd7785c104fc"
 [[files]]
 file = "kubejs/startup_scripts/perpendicular.js"
 hash = "32a4b01f3ed2c59c690d827fb4a9068ff2878fa8aba306f6aac2898749ca3aae"
+
+[[files]]
+file = "kubejs/startup_scripts/unbreakable.js"
+hash = "8222002ec75944e37cd7e5b247a8a6adf961c51b5926755cb24a5f0d7cdabe88"
 
 [[files]]
 file = "kubejs/startup_scripts/villager_trades.js"
