@@ -873,6 +873,10 @@ file = "kubejs/data/betterarcheology/structure/light_temple/flower_room.nbt"
 hash = "d9861fe2a6add38922d89ea381bfe770078a0a8983aa60b675f9020102fe97c0"
 
 [[files]]
+file = "kubejs/data/betterarcheology/structure/light_temple/side_room_4.nbt"
+hash = "fc9b59b21e1cd2e193f4761a9adc425141283fc497c75e22a7141f7d90eb2310"
+
+[[files]]
 file = "kubejs/data/brewinandchewin/kubejs/recipe_components.json"
 hash = "31659d94b759eb376882f18b9d53952f478e124f33bc7b22f9dce542268b3635"
 
