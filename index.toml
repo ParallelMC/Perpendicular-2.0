@@ -1506,7 +1506,7 @@ hash = "a2f445524e4eac9b9bbc961eae7dca483f02de9c4548d7f48088195f156f08a1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/wooded_badlands.json"
-hash = "e4fd6c3dfa68fcd5f1ad193d284c22439a7669c503e03a83a1dca1688f8f7334"
+hash = "ae03b1695aaa8a7125f58b1a8e9b12ccaeb0efbc02cfa7164feddf5511703a08"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/configured_feature/flower_cherry.json"
