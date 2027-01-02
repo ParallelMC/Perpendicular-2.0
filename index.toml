@@ -1910,6 +1910,27 @@ file = "kubejs/data/perpendicular/lithostitched/biome_injector/sandy_catacombs.j
 hash = "4d187643f0275ae2b13d2c650ea861e9c6cc4d6b7257265e5b2e3a2670c2838b"
 
 [[files]]
+file = "kubejs/data/perpendicular/loot_table/chests/betterarcheology/vase.json"
+hash = "73d5c76905ba506298ac77182e97c9dc63e403fec8a08afaedff9a000d3711a4"
+
+[[files]]
+file = "kubejs/data/perpendicular/loot_table/chests/betterarcheology/vase_green.json"
+hash = "64b85fb2990beb2987d3c217d0c7884944e9575219bd26af07239561a918c879"
+
+[[files]]
+file = "kubejs/data/perpendicular/loot_table/chests/betterarcheology/vase_green_treasure.json"
+hash = "b3bca0bf3976f329e3e17a404cdd39cccc5d021a51a515912a453ae34cca4a70"
+
+[[files]]
+file = "kubejs/data/perpendicular/loot_table/chests/betterarcheology/vase_supplies.json"
+hash = "a934e7f0725b1df53f4853025ded7e1ddb24a23eece672dd5006d4c7fa4ee5e0"
+
+[[files]]
+file = "kubejs/data/perpendicular/loot_table/chests/betterarcheology/vase_treasure.json"
+hash = "e4f7755aba227f562990cf2236cedea83d1054ab8079f12ac8b1b52f1c343ef3"
+
+
+[[files]]
 file = "kubejs/data/perpendicular/neoforge/biome_modifier/pro_was_here_deeper_down.json"
 hash = "641686c1021188e5f939709882358279ff45864364dc8074ab0b62bb2372678d"
 
