@@ -294,7 +294,7 @@ hash = "81a4918ee985679a6e1deb6af01356625a027a241e5a7493d593b8eb1f676bc5"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "1b01bd1b4a2bd1063baaa45842671e74947b4449ee8062cb890c6f4b259b896b"
+hash = "fd893c2ce7be4d259ae045950f2529a2fa48ecac5581a9d2eb87c9eb6f8cffb6"
 
 [[files]]
 file = "config/lightmanscurrency-server.txt"
