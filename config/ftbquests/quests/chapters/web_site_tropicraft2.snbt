@@ -1,0 +1,163 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_tropicraft2"
+	group: "6972C8DBAD1E4CB3"
+	id: "76036449782B396F"
+	images: [
+		{
+			height: 50.0d
+			id: "298CB1F64D4F516F"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "19D0ED835F567061"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "454EABC447A6888F"
+			image: "prep:textures/sites/site_tropicraft_2.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "7068ECCE7EE824CD"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "5CC3A7E52CDDD615"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:1A8514F620C46D4A"
+			height: 0.663391d
+			id: "1CEF2438F9199421"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 0.995086d
+			id: "22A3560375F09872"
+			image: "item:tropicraft:coconut_chunk"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -6.787830d
+			y: -2.892170d
+		}
+		{
+			height: 0.995086d
+			id: "126CB0CF1E3A8C75"
+			image: "item:tropicraft:ashen_mask_bat_boy"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 1.073973d
+			y: -2.892170d
+		}
+		{
+			height: 0.995086d
+			id: "4FE65858D9C6002E"
+			image: "item:tropicraft:exploding_coconut"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -6.787830d
+			y: -1.413756d
+		}
+		{
+			height: 0.995086d
+			id: "64E1615C90D1B790"
+			image: "item:tropicraft:bamboo_spear"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 1.073973d
+			y: -1.413756d
+		}
+		{
+			height: 0.995086d
+			id: "21E078C46C4A2355"
+			image: "item:tropicraft:tiki_torch"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -6.787830d
+			y: 0.917588d
+		}
+		{
+			height: 0.995086d
+			id: "2410DA45F4EAC029"
+			image: "item:tropicraft:drink_mixer"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 1.073973d
+			y: 0.917588d
+		}
+		{
+			height: 0.995086d
+			id: "0C10EF4218267ECE"
+			image: "item:tropicraft:bamboo_chest"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -6.787830d
+			y: 2.396002d
+		}
+		{
+			height: 0.995086d
+			id: "72EC29F545AA225A"
+			image: "item:tropicraft:yellow_scuba_goggles"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 1.073973d
+			y: 2.396002d
+		}
+		{
+			click_action: "open_quest:1A8514F620C46D4A"
+			height: 0.796069d
+			id: "0D1A3E3C19DECE0D"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 3.340832d
+			x: -5.746532d
+			y: 4.983225d
+		}
+	]
+	order_index: 64
+	quest_links: [ ]
+	quests: [ ]
+}

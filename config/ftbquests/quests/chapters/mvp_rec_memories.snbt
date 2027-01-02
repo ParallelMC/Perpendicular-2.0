@@ -1,0 +1,96 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_rec_memories"
+	group: ""
+	id: "71DB842B13526BB6"
+	images: [
+		{
+			height: 15.058968d
+			id: "37D4D9AE32520DF9"
+			image: "prep:textures/mvp/memory_glitch.apng.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.741282d
+			x: 0.709518d
+			y: -0.333377d
+		}
+		{
+			height: 50.0d
+			id: "65825152E44F9BEE"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "1DB50B7510E1C400"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "6B46BD5B5ACE229A"
+			image: "prep:textures/mvp/rec_memories.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "60DCA977DCFE3BE0"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "6688A45F30D4AC5A"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 8.675451d
+			y: -6.360755d
+		}
+		{
+			click_action: "open_quest:6533078A9F310498"
+			height: 0.796069d
+			id: "7EB730E3D85D1A63"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.506099d
+			x: -6.286502d
+			y: -5.64998d
+		}
+		{
+			click_action: "open_quest:6533078A9F310498"
+			height: 0.72973d
+			id: "146E80FAD5914E22"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -7,6 +7,7 @@
 	images: [
 		{
 			height: 50.0d
+			id: "361D28B1CA89772B"
 			image: "ae2:part/formation_plane_on"
 			order: -1
 			rotation: 0.0d
@@ -16,7 +17,8 @@
 		}
 		{
 			height: 27.0d
-			image: "prep:textures/home.png"
+			id: "342AE6BC5C8CCA99"
+			image: "prep:textures/mvp/home2.png"
 			rotation: 0.0d
 			width: 27.0d
 			x: 1.904761904761898d
@@ -24,6 +26,7 @@
 		}
 		{
 			height: 55.0d
+			id: "447CB69411B7F9EA"
 			image: "tfmg:block/aluminum_frame"
 			rotation: 0.0d
 			width: 55.0d
@@ -31,9 +34,9 @@
 			y: 2.738095238095255d
 		}
 		{
-			click: "#4760BEF7542EE4FC"
+			click_action: "open_quest:4760BEF7542EE4FC"
 			height: 1.0d
-			hover: ["Modpack Basics"]
+			id: "1D0F2469B1ECF929"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -41,9 +44,8 @@
 			y: -4.979591836734684d
 		}
 		{
-			click: "#5C18F67189D50848"
 			height: 1.0d
-			hover: ["Community Portals"]
+			id: "04A08711B714B075"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -51,9 +53,9 @@
 			y: -1.8231292517006707d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:62EA6C4CC80A2B1D"
 			height: 1.0d
-			hover: ["Inbox"]
+			id: "0C1612DF83A36AB4"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -61,9 +63,9 @@
 			y: 1.1292517006802854d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:16DA9488D0A74256"
 			height: 1.0d
-			hover: ["Mod Showcases"]
+			id: "4483E41AA62F11CA"
 			image: ""
 			order: 1
 			rotation: 0.0d
@@ -72,12 +74,9 @@
 			y: 4.176870748299329d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:46A4CD7AA9796C74"
 			height: 1.0d
-			hover: [
-				"Jobs"
-				"(Challenges)"
-			]
+			id: "1A7306823E1BA3D7"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -85,9 +84,9 @@
 			y: -4.918367346938766d
 		}
 		{
-			click: "#201F5F590C164C73"
+			click_action: "open_quest:201F5F590C164C73"
 			height: 1.0d
-			hover: ["Recycle Bin"]
+			id: "0F307A5896F5E01F"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -95,12 +94,9 @@
 			y: -1.9183673469387656d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 1.0d
-			hover: [
-				"Start"
-				"(Back to desktop)"
-			]
+			id: "5BAB2D4404023A13"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -108,22 +104,37 @@
 			y: 7.462585034013621d
 		}
 		{
-			entity_vis_enabled: true
-			entity_vis_entity: "minecraft:pig"
-			entity_vis_idle_mode: "USE_GLOBAL"
-			entity_vis_offset_x: 0.0f
-			entity_vis_offset_y: 0.0f
-			entity_vis_rotation: 0.0f
-			entity_vis_silhouette: false
-			entity_vis_size: 1.0f
-			entity_vis_spin_mode: "USE_GLOBAL"
-			entity_vis_walk_mode: "USE_GLOBAL"
-			height: 1.0d
+			click_action: "open_quest:6533078A9F310498"
+			height: 2.520885d
+			id: "13A3D201978301EE"
 			image: ""
 			rotation: 0.0d
-			width: 1.0d
-			x: 3.0d
-			y: 1.0d
+			width: 2.125984d
+			x: -2.377578d
+			y: 1.206812d
+		}
+		{
+			dependency: "36BA81F276B71A34"
+			height: 0.563882d
+			id: "0169667FDE6B4EA4"
+			image: "prep:textures/mvp/unread_dot.png"
+			order: 5
+			rotation: 0.0d
+			width: 0.51631d
+			x: -4.590337d
+			y: 0.467606d
+		}
+		{
+			click_action: "open_quest:67275D96FA8EB061"
+			dependency: "3F70175A024C1D16"
+			height: 2.255528d
+			id: "4EE22BB21ED6AF78"
+			image: "prep:textures/mvp/supply_icon.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.429696d
+			x: -2.377578d
+			y: 4.391088d
 		}
 	]
 	order_index: 1

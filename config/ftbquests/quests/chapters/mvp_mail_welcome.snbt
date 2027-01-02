@@ -1,0 +1,126 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_mail_welcome"
+	group: "4457B817DDF59489"
+	id: "4D67E093A092F5AD"
+	images: [
+		{
+			height: 8.756757d
+			id: "088743FE9A2FE593"
+			image: "prep:textures/mvp/mailspin_perpendicular.apng.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.890889d
+			x: 0.813648d
+			y: 0.547985d
+		}
+		{
+			height: 50.0d
+			id: "14A896DD93E44C52"
+			image: "ae2:part/formation_plane_on"
+			order: -2
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "1A8ED3721F664697"
+			image: "tfmg:block/aluminum_frame"
+			order: -2
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "0CE3F5A3B92244B5"
+			image: "prep:textures/mvp/mail_welcome.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "222FB33C2EF23380"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "7BDF2E1FA67F2137"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 8.675451d
+			y: -6.360755d
+		}
+		{
+			click_action: "open_quest:62EA6C4CC80A2B1D"
+			height: 0.796069d
+			id: "02A97CD038C21CDA"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.220894d
+			x: -6.408732d
+			y: -5.64998d
+		}
+		{
+			click_action: "open_quest:62EA6C4CC80A2B1D"
+			height: 0.72973d
+			id: "03BC85492E8B7BFB"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+		{
+			dependency: "6821C2F28909970B"
+			height: 0.928747d
+			id: "4ED0464B9E441D4B"
+			image: "prep:textures/mvp/stamp_read.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.340832d
+			x: -1.607371d
+			y: 4.727346d
+		}
+	]
+	order_index: 12
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["3CBA9FCC4BC7D4F6"]
+		disable_toast: true
+		entity_vis_size: 1.0f
+		hide_dependency_lines: true
+		hide_dependent_lines: true
+		icon: {
+			components: {
+				"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+			}
+			id: "ftbquests:custom_icon"
+		}
+		id: "6821C2F28909970B"
+		tasks: [{
+			id: "175E0298A5EC77A7"
+			type: "checkmark"
+		}]
+		x: -5.251915d
+		y: 4.727346d
+	}]
+}

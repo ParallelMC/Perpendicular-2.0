@@ -6,7 +6,19 @@
 	id: "16DA9488D0A74256"
 	images: [
 		{
+			click_action: "open_quest:6B2B2555AC94D2DE"
+			height: 3.283784d
+			id: "5BC36208512EA0E7"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 17.281215d
+			x: 0.644437d
+			y: 3.973924d
+		}
+		{
 			height: 50.0d
+			id: "3044EB2E4E1C9F17"
 			image: "ae2:part/formation_plane_on"
 			order: -1
 			rotation: 0.0d
@@ -16,6 +28,7 @@
 		}
 		{
 			height: 27.0d
+			id: "4B7CF79CA37C72DB"
 			image: "prep:textures/ie-base.png"
 			rotation: 0.0d
 			width: 27.0d
@@ -24,6 +37,7 @@
 		}
 		{
 			height: 55.0d
+			id: "642330CC8FD78B72"
 			image: "tfmg:block/aluminum_frame"
 			order: -1
 			rotation: 0.0d
@@ -32,12 +46,9 @@
 			y: 1.738095238095255d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 1.0d
-			hover: [
-				"Start"
-				"(Back to desktop)"
-			]
+			id: "692E032C08D175A4"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -45,9 +56,9 @@
 			y: 6.462585034013621d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:17F8EF6AA2536706"
 			height: 4.0d
-			hover: ["Tech"]
+			id: "087CE27E9F9191E3"
 			image: "prep:textures/quest-anim/showcase-cog.apng.png"
 			rotation: 0.0d
 			width: 3.5d
@@ -55,9 +66,9 @@
 			y: -0.6692823443269873d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:7F5591E0A2E85745"
 			height: 4.44d
-			hover: ["Magic"]
+			id: "2930C22F7C85115C"
 			image: "prep:textures/quest-anim/showcase-witch.apng.png"
 			rotation: 0.0d
 			width: 4.25d
@@ -65,9 +76,9 @@
 			y: -0.6011904761904816d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:149E277A70B7222F"
 			height: 4.44d
-			hover: ["Exploration"]
+			id: "5D841ADC442B7CB0"
 			image: "prep:textures/quest-anim/showcase-adventure.apng.png"
 			rotation: 0.0d
 			width: 4.25d
@@ -75,9 +86,9 @@
 			y: -0.6011904761904816d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:673982EF254B764E"
 			height: 4.44d
-			hover: ["Misc."]
+			id: "5CED70134AD59217"
 			image: "prep:textures/quest-anim/showcase-paint.png"
 			rotation: 0.0d
 			width: 4.24d
@@ -85,9 +96,9 @@
 			y: -0.6011904761904816d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 0.5d
-			hover: ["Close"]
+			id: "338ED24C16754104"
 			image: ""
 			rotation: 0.0d
 			width: 0.5d
@@ -95,9 +106,9 @@
 			y: -6.523809523809504d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:17F8EF6AA2536706"
 			height: 1.0d
-			hover: ["Tech"]
+			id: "7828E47A755E985A"
 			image: "ftbquests:textures/shapes/none/background.png"
 			rotation: 0.0d
 			width: 1.5d
@@ -105,9 +116,9 @@
 			y: 1.6488095238095184d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:7F5591E0A2E85745"
 			height: 1.0d
-			hover: ["Magic"]
+			id: "5B9A75CC81A9D798"
 			image: "ftbquests:textures/shapes/none/background.png"
 			rotation: 0.0d
 			width: 1.5d
@@ -115,9 +126,9 @@
 			y: 1.7202380952380878d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:673982EF254B764E"
 			height: 1.0d
-			hover: ["Misc."]
+			id: "0998AABB29FE7F09"
 			image: "ftbquests:textures/shapes/none/background.png"
 			rotation: 0.0d
 			width: 1.5d
@@ -125,9 +136,9 @@
 			y: 1.7202380952380878d
 		}
 		{
-			click: "#16DA9488D0A74256"
+			click_action: "open_quest:149E277A70B7222F"
 			height: 1.0d
-			hover: ["Exploration"]
+			id: "02A71915D4614E57"
 			image: "ftbquests:textures/shapes/none/background.png"
 			rotation: 0.0d
 			width: 3.0d
@@ -135,25 +146,17 @@
 			y: 1.684523809523803d
 		}
 		{
-			height: 1.0d
-			image: "minecraft:block/acacia_sapling"
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "4381749F5A664B4B"
+			image: ""
 			rotation: 0.0d
-			width: 1.0d
-			x: -0.5d
-			y: 4.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
 		}
 	]
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		entity_vis_size: 1.0f
-		id: "696385E2C4E4B8DE"
-		tasks: [{
-			id: "1BE359CFDD2A5BC3"
-			item: { count: 1, id: "minecraft:emerald" }
-			type: "item"
-		}]
-		x: 28.5d
-		y: 7.0d
-	}]
+	quests: [ ]
 }

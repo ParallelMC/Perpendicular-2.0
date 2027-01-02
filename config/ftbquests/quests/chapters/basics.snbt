@@ -8,6 +8,7 @@
 	images: [
 		{
 			height: 50.0d
+			id: "23791E9E7A35560D"
 			image: "ae2:part/formation_plane_on"
 			order: -1
 			rotation: 0.0d
@@ -17,7 +18,8 @@
 		}
 		{
 			height: 27.0d
-			image: "prep:textures/basicsbase.png"
+			id: "70DB875C8E7CB054"
+			image: "prep:textures/basicsbase2.png"
 			rotation: 0.0d
 			width: 27.0d
 			x: 0.904761904761898d
@@ -25,6 +27,7 @@
 		}
 		{
 			height: 55.0d
+			id: "59E119933E8F9733"
 			image: "tfmg:block/aluminum_frame"
 			order: -1
 			rotation: 0.0d
@@ -33,12 +36,9 @@
 			y: 1.738095238095255d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 1.0d
-			hover: [
-				"Start"
-				"(Back to desktop)"
-			]
+			id: "19A5B27326D33D8C"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -46,9 +46,9 @@
 			y: 6.462585034013621d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 0.5d
-			hover: ["Close"]
+			id: "25F0CA1464153DB6"
 			image: ""
 			rotation: 0.0d
 			width: 0.5d
@@ -56,66 +56,138 @@
 			y: -5.142857142857125d
 		}
 		{
-			click: "#6EB63BE341782378"
+			click_action: "open_quest:6EB63BE341782378"
 			height: 1.0d
-			hover: ["FTB"]
+			id: "026A58194E32FEAA"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.095238095238102d
 			y: -3.3333333333333144d
 		}
+		{
+			click_action: "open_quest:2A4E306C809BF900"
+			height: 2.255528d
+			id: "27CF4D78F0881D7D"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -1.425143d
+			y: -3.204911d
+		}
+		{
+			click_action: "open_quest:7CD00EEC9BE4AD21"
+			height: 2.255528d
+			id: "453B989A0E500ACB"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: 1.36033d
+			y: -3.204911d
+		}
+		{
+			click_action: "open_quest:16B1C3D435E5E5BB"
+			height: 2.255528d
+			id: "5A36B5C7AEE3502C"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -1.425143d
+			y: -1.044153d
+		}
+		{
+			click_action: "open_quest:598B07D75E4907F3"
+			height: 2.255528d
+			id: "2D2B5CD6CF50BB16"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -4.210617d
+			y: 1.116605d
+		}
+		{
+			click_action: "open_quest:6C91016DDD78309E"
+			height: 2.255528d
+			id: "0852DE5C0BE939F9"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -1.425143d
+			y: 1.116605d
+		}
+		{
+			click_action: "open_quest:3A22288FE883444F"
+			height: 2.255528d
+			id: "59538C3034D826E9"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -4.210617d
+			y: -1.044153d
+		}
+		{
+			click_action: "open_quest:487BE80B90CC89D2"
+			height: 2.255528d
+			id: "323B8FD11FD56DAC"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: 1.36033d
+			y: -1.044153d
+		}
+		{
+			click_action: "open_quest:77CBBD3239388D02"
+			height: 2.255528d
+			id: "26476479B7DDF8D2"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: 1.36033d
+			y: 1.116605d
+		}
+		{
+			click_action: "open_quest:2E0B733D24B91278"
+			height: 2.255528d
+			id: "26717872F29E3F05"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: 4.145803d
+			y: -1.044153d
+		}
+		{
+			click_action: "open_quest:3ECCCBC1F8E6748D"
+			height: 2.255528d
+			id: "5ED5BB18D7E8D56C"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: 4.145803d
+			y: -3.204911d
+		}
+		{
+			click_action: "open_quest:6C51993ADB4E34DB"
+			height: 2.255528d
+			id: "0917AB6F5B2AAFE8"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: 4.145803d
+			y: 1.116605d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
-	quests: [
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "6FCA1CF864D594B0"
-			tasks: [{
-				id: "5B6AC38BF0254B4A"
-				type: "checkmark"
-			}]
-			x: -1.428571428571459d
-			y: -3.41666666666665d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "71E96E16619350DB"
-			tasks: [{
-				id: "72499DC11A566CA9"
-				type: "checkmark"
-			}]
-			x: 1.357142857142847d
-			y: -3.464285714285701d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "244B99F79E7DFFE0"
-			tasks: [{
-				id: "7F68B230B4217B00"
-				type: "checkmark"
-			}]
-			x: 4.142857142857125d
-			y: -3.4880952380952195d
-		}
-	]
+	quests: [ ]
 }
