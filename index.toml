@@ -921,6 +921,18 @@ file = "config/jaopca/modules/storage_blocks.toml"
 hash = "a199f053742eb8871529fbbb7eaab27001a76db7bb840403fd51808ed220263a"
 
 [[files]]
+file = "config/lightmanscurrency-common.txt"
+hash = "1b01bd1b4a2bd1063baaa45842671e74947b4449ee8062cb890c6f4b259b896b"
+
+[[files]]
+file = "config/lightmanscurrency-server.txt"
+hash = "40b8b622b41345cc54396e334e4f5b9aebeaa72a6a4872ca34806a96d1db6c85"
+
+[[files]]
+file = "config/lightmanscurrency/SeasonalEvents.json"
+hash = "2e7e38eda411b2471241917e4db6a48dd10383e5916bba37659bbf07df086d06"
+
+[[files]]
 file = "config/lmft.json"
 hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
 
@@ -1197,6 +1209,26 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/advanced_ae/lang/en_us.json"
+hash = "2c1270569a103ebfc2dfb038e27b75cee21fb91d18faca475b134af17237ccae"
+
+[[files]]
+file = "kubejs/assets/ae2/lang/en_us.json"
+hash = "69d5af9b9dcfece16360f55a6e1093e49ff4d63614444025e21c6340dff79641"
+
+[[files]]
+file = "kubejs/assets/enderio/lang/en_us.json"
+hash = "8f8fa6efab99dc14ce192d24e8b11d672aef8268149d5e7e8775ebbe180b2041"
+
+[[files]]
+file = "kubejs/assets/extendedae/lang/en_us.json"
+hash = "ff1553424aa319176f4fb146be55c2947159096d61b7f93fe51f672b93f20df8"
+
+[[files]]
+file = "kubejs/assets/ftbquests/lang/en_us.json"
+hash = "1f5fef08c58aaf54be12135a135fbc4339a7fbca5d2c9c9b3069e04adf813be8"
+
+[[files]]
 file = "kubejs/assets/ftbquests/textures/item/book.png"
 hash = "fe1af3c2368f79d00f523de3b2bef13bb7b6f1f065f4b495beb4bb70f51f4193"
 
@@ -1221,16 +1253,28 @@ file = "kubejs/assets/jaopca/models/item/metallic/washed_ores.json"
 hash = "96bc96bfdfe530e077153d11efafaaccc9fce94ea8742cb77beb637beeded46b"
 
 [[files]]
+file = "kubejs/assets/minecraft/atlases/blocks.json"
+hash = "29fa97525f49e8150f95be46d7adcc15577696ac9ee30e026deab112e2ff2fb1"
+
+[[files]]
 file = "kubejs/assets/moresnifferflowers/lang/en_us.json"
 hash = "320c59fc81befb2c2841b7e6e12854ec6ee2290eed187744eadb3e78036e06f1"
 
 [[files]]
+file = "kubejs/assets/oritech/lang/en_us.json"
+hash = "993a27c2da157a414b7b7f07b7fcdfd92dfa9e1ef3721911c2992233f35c3ed7"
+
+[[files]]
 file = "kubejs/assets/perpendicular/lang/en_us.json"
-hash = "aeb1bd2837f88664764286676d8eec4de4e9e983d8d31ab9b94b99e21c5e4ab2"
+hash = "9c77aeacd754cf64354cb05e81c21f7638c2b012179216fa06bc6f87e6b20f8c"
 
 [[files]]
 file = "kubejs/assets/perpendicular/textures/slot/wireless_terminal.png"
 hash = "0b4cfc5d739439964314f1f0d4b8a0428c12c0d3010dd38eeb176c1d38131e01"
+
+[[files]]
+file = "kubejs/assets/pneumaticcraft/lang/en_us.json"
+hash = "f519e2f05b561b774569f0e5aed882120237cec115d25195c8c363e59d8747b3"
 
 [[files]]
 file = "kubejs/assets/prep/sounds.json"
@@ -1833,20 +1877,8 @@ file = "kubejs/assets/prep/textures/sites/list_exploration.png"
 hash = "fcad6ddf6dfa67b67d6200776aec21ce9b854a15c1e85280d9072f083b0d0499"
 
 [[files]]
-file = "config/lightmanscurrency-common.txt"
-hash = "1b01bd1b4a2bd1063baaa45842671e74947b4449ee8062cb890c6f4b259b896b"
-
-[[files]]
-file = "config/lightmanscurrency-server.txt"
-hash = "40b8b622b41345cc54396e334e4f5b9aebeaa72a6a4872ca34806a96d1db6c85"
-
-[[files]]
-file = "config/lightmanscurrency/SeasonalEvents.json"
-hash = "2e7e38eda411b2471241917e4db6a48dd10383e5916bba37659bbf07df086d06"
-
-[[files]]
-file = "config/lmft.json"
-hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
+file = "kubejs/assets/prep/textures/sites/list_magic.png"
+hash = "988242a983ed0d55753cde1e5466853de0c3af69efdc54918f4412d142f7faac"
 
 [[files]]
 file = "kubejs/assets/prep/textures/sites/list_misc.png"
@@ -2121,28 +2153,8 @@ file = "kubejs/assets/prep/textures/sites/site_neovitae_2.png"
 hash = "d20be1aab40e5511a8d78a4a3908f2515655da5a32b55f4c12311087aeb8b097"
 
 [[files]]
-file = "kubejs/assets/advanced_ae/lang/en_us.json"
-hash = "2c1270569a103ebfc2dfb038e27b75cee21fb91d18faca475b134af17237ccae"
-
-[[files]]
-file = "kubejs/assets/ae2/lang/en_us.json"
-hash = "69d5af9b9dcfece16360f55a6e1093e49ff4d63614444025e21c6340dff79641"
-
-[[files]]
-file = "kubejs/assets/enderio/lang/en_us.json"
-hash = "8f8fa6efab99dc14ce192d24e8b11d672aef8268149d5e7e8775ebbe180b2041"
-
-[[files]]
-file = "kubejs/assets/extendedae/lang/en_us.json"
-hash = "ff1553424aa319176f4fb146be55c2947159096d61b7f93fe51f672b93f20df8"
-
-[[files]]
-file = "kubejs/assets/ftbquests/lang/en_us.json"
-hash = "1f5fef08c58aaf54be12135a135fbc4339a7fbca5d2c9c9b3069e04adf813be8"
-
-[[files]]
-file = "kubejs/assets/jaopca/lang/en_us.json"
-hash = "9353149159b52e915e931a069e04a8033d6b20ba0e6155a69f90aa2ccc28dc86"
+file = "kubejs/assets/prep/textures/sites/site_oritech.png"
+hash = "3e9d3df89e511a1b49c2ab5bbdd05d4a1e80d88c42206366d796d3df4b54a456"
 
 [[files]]
 file = "kubejs/assets/prep/textures/sites/site_oritech_2.png"
@@ -2157,20 +2169,12 @@ file = "kubejs/assets/prep/textures/sites/site_oritech_4.png"
 hash = "8ed7c065572a0498bdac20aeeb7a26b5a3ff07a43e6f4949d08b6f9b6763ff96"
 
 [[files]]
-file = "kubejs/assets/minecraft/atlases/blocks.json"
-hash = "29fa97525f49e8150f95be46d7adcc15577696ac9ee30e026deab112e2ff2fb1"
+file = "kubejs/assets/prep/textures/sites/site_pastel.png"
+hash = "2f4e3d3d495acea3b352befa0cfce591c31343c880b6f94f43825973c7b07dcb"
 
 [[files]]
-file = "kubejs/assets/moresnifferflowers/lang/en_us.json"
-hash = "320c59fc81befb2c2841b7e6e12854ec6ee2290eed187744eadb3e78036e06f1"
-
-[[files]]
-file = "kubejs/assets/oritech/lang/en_us.json"
-hash = "993a27c2da157a414b7b7f07b7fcdfd92dfa9e1ef3721911c2992233f35c3ed7"
-
-[[files]]
-file = "kubejs/assets/perpendicular/lang/en_us.json"
-hash = "9c77aeacd754cf64354cb05e81c21f7638c2b012179216fa06bc6f87e6b20f8c"
+file = "kubejs/assets/prep/textures/sites/site_pneumaticcraft.png"
+hash = "1b38fd221d1fa5369b8ec814a338f28ab436693976400c7625a8baf856026757"
 
 [[files]]
 file = "kubejs/assets/prep/textures/sites/site_pneumaticcraft_2.png"
@@ -2271,10 +2275,6 @@ hash = "021fc85c75e029464c021b35d6ed2d918e3d74e7e5d8568bc11bb54932b170e4"
 [[files]]
 file = "kubejs/assets/prep/textures/sites/site_vehicles.png"
 hash = "8e04c35487ed37a8f189486aee4f9064896e96c16df70205d16cd3385469cabc"
-
-[[files]]
-file = "kubejs/assets/pneumaticcraft/lang/en_us.json"
-hash = "f519e2f05b561b774569f0e5aed882120237cec115d25195c8c363e59d8747b3"
 
 [[files]]
 file = "kubejs/assets/productivebees/lang/en_us.json"
@@ -5017,16 +5017,28 @@ file = "kubejs/server_scripts/tags/tooltip_assignments.js"
 hash = "2a61f98609eaa670d881da51130d20b54b2755ca6d2753564cb966f63ff1f954"
 
 [[files]]
-file = "kubejs/startup_scripts/dragon_egg.js"
-hash = "e83eec0cc026fcc83a28ddbfbd36fd8768e8e4119f2904b7612e0d6b8dfc98d3"
+file = "kubejs/server_scripts/unread_dot.js"
+hash = "5930d6c8c2bbfa5e57bcb777eaf6cb22846ef3639196a90b817673efd188cceb"
 
 [[files]]
 file = "kubejs/startup_scripts/currency_item.js"
 hash = "43a27d3db0f53fd81ca53d84141e6370a9b4fafa137c2712380b0f43667bc390"
 
 [[files]]
+file = "kubejs/startup_scripts/dragon_egg.js"
+hash = "e83eec0cc026fcc83a28ddbfbd36fd8768e8e4119f2904b7612e0d6b8dfc98d3"
+
+[[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
 hash = "896c30158d15f43d3f4708ed63c2ca9634ab460b863eeed46b68f6651be4402e"
+
+[[files]]
+file = "kubejs/startup_scripts/forall_key.js"
+hash = "3bcfec08ccf6f37c79b519a358e7e2bf42647575a9b5cd24d40088a05027daa0"
+
+[[files]]
+file = "kubejs/startup_scripts/intro_items.js"
+hash = "26b20f3136634c1f3ca8a33f4de3baeef58e13af63c6f145e27dc7b84e6c54b9"
 
 [[files]]
 file = "kubejs/startup_scripts/items/aether_concentrates.js"
@@ -5063,14 +5075,6 @@ hash = "d6652b7457c767016a9a3c63412ef3457c8c93dc8c11c3e542b0bd7785c104fc"
 [[files]]
 file = "kubejs/startup_scripts/perpendicular.js"
 hash = "32a4b01f3ed2c59c690d827fb4a9068ff2878fa8aba306f6aac2898749ca3aae"
-
-[[files]]
-file = "kubejs/startup_scripts/forall_key.js"
-hash = "3bcfec08ccf6f37c79b519a358e7e2bf42647575a9b5cd24d40088a05027daa0"
-
-[[files]]
-file = "kubejs/startup_scripts/intro_items.js"
-hash = "26b20f3136634c1f3ca8a33f4de3baeef58e13af63c6f145e27dc7b84e6c54b9"
 
 [[files]]
 file = "kubejs/startup_scripts/villager_trades.js"
