@@ -130,7 +130,7 @@ hash = "15f235ee618866741a94a15fe10444b79ccbae0cd5b9f178a25671abb42461e5"
 
 [[files]]
 file = "config/darkerdepths-common.toml"
-hash = "6a5a56589aac0fa28d0591df26501eaf8c3eec4d774bc82dadd620ef565c1cbf"
+hash = "8abf6583e3beb186a4efab5f034822bf37f57e1a64dd0b470ee542abf44da3e8"
 
 [[files]]
 file = "config/dimdoors-config.json5"
