@@ -1,0 +1,168 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_mail_tutorial"
+	group: "4457B817DDF59489"
+	id: "74ADBD1A7E6EBCC1"
+	images: [
+		{
+			height: 8.756757d
+			id: "7D7FD348CEF40E0E"
+			image: "prep:textures/mvp/mailspin_perpendicular.apng.png"
+			order: -1
+			rotation: 0.0d
+			width: 18.890889d
+			x: 0.813648d
+			y: 0.547985d
+		}
+		{
+			height: 50.0d
+			id: "18A7565AE577E537"
+			image: "ae2:part/formation_plane_on"
+			order: -2
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "514E4278C0FEF88A"
+			image: "tfmg:block/aluminum_frame"
+			order: -2
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "3203F5C173AF9CA6"
+			image: "prep:textures/mvp/mail_tutorial.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "5BD20A6FB89A3D9C"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "48377667B2DF7A79"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 8.675451d
+			y: -6.360755d
+		}
+		{
+			click_action: "open_quest:62EA6C4CC80A2B1D"
+			height: 0.796069d
+			id: "6BE712FDC5420082"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.220894d
+			x: -6.408732d
+			y: -5.64998d
+		}
+		{
+			click_action: "open_quest:62EA6C4CC80A2B1D"
+			height: 0.72973d
+			id: "2FDE08E4B22887CA"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+		{
+			dependency: "3F629D448FB4EDF7"
+			height: 0.928747d
+			id: "1489F1306A956649"
+			image: "prep:textures/mvp/stamp_read.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.340832d
+			x: -1.607371d
+			y: 4.727346d
+		}
+		{
+			dependency: "0F7F2A506218FE2A"
+			height: 0.928747d
+			id: "334F805EA41D03B2"
+			image: "prep:textures/mvp/stamp_taken.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.340832d
+			x: 4.718517d
+			y: 3.931277d
+		}
+	]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["23CE7B242CF97BC1"]
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3F629D448FB4EDF7"
+			tasks: [{
+				id: "07AF19CAA3624E6C"
+				type: "checkmark"
+			}]
+			x: -5.251915d
+			y: 4.727346d
+		}
+		{
+			dependencies: ["23CE7B242CF97BC1"]
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0F7F2A506218FE2A"
+			rewards: [{
+				auto: "no_toast"
+				id: "1DAA02BAB1D551E6"
+				item: {
+					count: 1
+					id: "supplementaries:key"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "51BD5516B7B82D36"
+				type: "checkmark"
+			}]
+			x: 1.073973d
+			y: 3.931277d
+		}
+	]
+}

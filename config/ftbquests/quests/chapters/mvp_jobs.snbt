@@ -1,0 +1,148 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_jobs"
+	group: "725371C0557ED3CA"
+	id: "46A4CD7AA9796C74"
+	images: [
+		{
+			height: 50.0d
+			id: "1182E2FF381E1F6F"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "564FF168FE191657"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "239D7BD1E4EF0FCC"
+			image: "prep:textures/mvp/jobs.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "176F71FAFD27FB4F"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.464373d
+			id: "1AC759FD076075C9"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.485939d
+			x: 8.675451d
+			y: -6.360755d
+		}
+		{
+			click_action: "open_quest:46A4CD7AA9796C74"
+			height: 0.72973d
+			id: "32F2336CF3719931"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.859393d
+			x: -3.924259d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:2479AD53BCC67F6C"
+			dependency: "3B1748B70E88131A"
+			height: 2.653563d
+			id: "357E55A311EA3D0F"
+			image: "prep:textures/mvp/job_lane1_open.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.611924d
+			x: -6.110986d
+			y: -3.091187d
+		}
+		{
+			click_action: "open_quest:2479AD53BCC67F6C"
+			dependency: "2479AD53BCC67F6C"
+			height: 2.653563d
+			id: "6E3F43D1EC90639C"
+			image: "prep:textures/mvp/job_lane1_done.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.611924d
+			x: -6.110986d
+			y: -3.091187d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["3B1748B70E88131A"]
+		disable_toast: true
+		entity_vis_size: 1.0f
+		hide_dependency_lines: true
+		hide_dependent_lines: true
+		hide_until_deps_complete: true
+		icon: {
+			components: {
+				"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+			}
+			id: "ftbquests:custom_icon"
+		}
+		id: "2479AD53BCC67F6C"
+		size: 1.5d
+		tasks: [
+			{
+				consume_items: false
+				id: "782617FF8E3F578C"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "23AF9F5C7ADBEE8F"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "4A9BBEA2F252CEB9"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "06DB78494E2B6419"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}
+			{
+				consume_items: false
+				id: "5DAAD8EFDF15E945"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}
+		]
+		x: -6.110986d
+		y: -3.318635d
+	}]
+}

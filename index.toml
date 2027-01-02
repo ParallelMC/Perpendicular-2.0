@@ -210,35 +210,667 @@ hash = "ddd7518de726f0ca162715098a43b7fa91fd0033547f665ca5eff57fedba480b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basics.snbt"
-hash = "84a831987304294f600c33899457ab5a2e1129c5d75adf8033267e7fadbe7a59"
+hash = "00a20d8ee92e96f417936043d6fbf0378de1fab6bf0ac85dd877e619cfbdbb80"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/basics_readme.snbt"
+hash = "a8ab95992096807d1608ccb5571785e8737f8fa70f0b078c58930018d5994059"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basicsftb.snbt"
-hash = "dfc03290b911f43abb4c255d5be72d0e8d683d2be456d4b1c579775aef08ae00"
+hash = "1c38976bcaad31e7991133317e0e5ad1d5d32ac43b066676eeab4b011adc7fbb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_archive.snbt"
+hash = "91e5be52d90542e0e016cd696be1024a62d784badf3cb5acd4cb8646934e2361"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_dark_1414.snbt"
+hash = "db4e086cbb920092e3a4ae887fbe2e4e197436261ed5221e1c850a5c4b8e5bf6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_inbox1.snbt"
+hash = "067de4bd1fc5271b44a8aa0e573b5f91c3908e3f31e860a0d8eaa466ce771d4a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_jobs.snbt"
+hash = "54d7c4cb5a9aaf509c8f8d1c66849d61e2bac62b13e286f182695bed22d79b62"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_currency.snbt"
+hash = "c7aa9e33795cd8348eaa8f651c0ba66f82afab434b29b93d203160d3d4123cb4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_feat_backpack.snbt"
+hash = "7cd8971e84d5c27b473506de3dca2172f4f099babde1475ab19bb6e28677b337"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_hintinfo.snbt"
+hash = "d50848cd2d09abe9b7243cec1e1caf6de64d001dc4a93fc3b3bd5c830f1ed74b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_jn_alive.snbt"
+hash = "ad8b51adb045f344e4770dba4a99f75476067059f62a9f997a4942b06df00455"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_jn_link.snbt"
+hash = "aee4b6712eb262146389f25a24d30117279996ab8517e78b8ef331fa5d6100a7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_jn_silence.snbt"
+hash = "a57450d51ab477a1957547aa85ee4a742fb911a64522b0286d8e5c1784206de6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_lane.snbt"
+hash = "f81a397b88a9fc3f41103b7cc3c601e86af3389e746912d122a46a6f051715a6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_supply.snbt"
+hash = "68fa460c7fc445f07269838fdbad7398af9a2a8d30b27b654a2983e0f31b047c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_things.snbt"
+hash = "d962089fd4c6d7feb135726a42ef076dc82a3959dcd9214e440d38893efbcb36"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_tutorial.snbt"
+hash = "da8d80c1cee67f03852c75274f87d4244bfeede3c07590fb9b52554c178fa0d8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_mail_welcome.snbt"
+hash = "f898b0aebeb586b2208ff4bb34535060f4a80adc7ee9865db9e26bc562357850"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_rec_collapse.snbt"
+hash = "7f29afdb6bd933da4fe53a505e81d8d762e6272f33daa61e8d27f1ba4c907f98"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_rec_memories.snbt"
+hash = "b345db15fd1a484c06ead48ce2f0aaf4307a27526155d2de37022e19d9f71ec1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_rec_parallel.snbt"
+hash = "7d0e6b6b55ee5851713e5bd20b7524498ec6d6fde8c5a1ae8d9f97a4a3d8bb75"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_rec_perp1.snbt"
+hash = "4b3e314916fa5d61031c6b276c8a7aa962c9a71159bbedcd2d32744145c360b3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_rec_perp2.snbt"
+hash = "f01ea4c18128974e51742e749e418a0b9fbff6cd106b18dd6a3d965c81b41f82"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_rec_theory.snbt"
+hash = "673f0cbaedd4c257153733868bcb15ed83d00f17fee37e64bf015ca67dfcfc52"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_supply.snbt"
+hash = "201b84684cf5ea7690b76f565626918b856e82604c985ca6158f64e0d60cddfd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mvp_triggers.snbt"
+hash = "50edf6ebbd29cbb45b01fac241961c4c4b75ba7c9530fbb600b0872e3988e8e1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mycomputer.snbt"
-hash = "9e03b864babd3843181ac80954fb82b2efe828e17ee5629e2ea9fba3a1594cdb"
+hash = "b3e79e7610a76e2ade8131a6f37044f17b163a7f79907ec6f05400d3c94f80fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/readme.snbt"
-hash = "f01ae621c7c817d370a10638e28804f1218c3e39e0d9225ca24df1cdc2234155"
+hash = "69eb2d06de01d0214625b69c2c7f468f18ca9f48909bc57ad56a08bbbec5744f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/recycle_bin_base.snbt"
-hash = "4f5c122b9facac64766e062b7bdd076a1e3bedd3a5c567bf4db557e8ef0fd1ea"
+hash = "61236e17893a234413f29ccf4c22f717b8871a1743acb35da252daa509aae781"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/showcase_main.snbt"
-hash = "df32cff3f56989fd33d2e8cb944e36b20b3731fdb5de31cfbbd92aad0b8564fb"
+hash = "5b494ca9f1f2d171694f6f000d9599ec75b3f5cf154d6a21e2b7955c55147ee4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_list_exploration.snbt"
+hash = "60bc569eaaa146f5c13d028399e0e549037bbd26ccbd0a8f4e3bdfa8e485171d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_list_magic.snbt"
+hash = "b7f10db1552487f418c1ab941f0eb7b735c285fbd7c913d8540237ef2ee292bb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_list_misc.snbt"
+hash = "89205b4d8fcfbf29b2772e714bf9e4366605b4724b696ff6bcbf4ba190ae15fc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_list_tech.snbt"
+hash = "f082de27bb98cff23b9da9434817bca8e2b0025c463325425a5c6cd60c9c2b42"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_ae2.snbt"
+hash = "061a2fd5a024740eaa68016727bda421bc0e7540c9f9b4e283cd222b098bbf70"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_ae22.snbt"
+hash = "66d4b4cd4c3a12437f47a176375718ba16f6f36855c5b4c1aea119011ae75c13"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_ae23.snbt"
+hash = "b807b46422654e2e5a4587dc998e4f3eb277bc336ac29c6b9eab62cb126f82aa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_aeronautics.snbt"
+hash = "a77df8876ee0cdd9410b82f430c9943ec83dee777ce25983489d7af5c81c7a84"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_aeronautics2.snbt"
+hash = "631f7345a1529d52e1a0af774aa8eeb383f2cc716e548962d16029a5588c41e4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_aeronautics3.snbt"
+hash = "34cf99d1fe21971193e1344dff7a3ec08996e755a3cf44481b1649023c192838"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_aether.snbt"
+hash = "768598abe73aa37c1f0ed990552a9ba207c10a4a54879c894f335532590be9d0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_aether2.snbt"
+hash = "72b757a1f6a56c093800ad7ce8a90aed4e6f34b5368d12026aebf51f89975440"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_ars_nouveau.snbt"
+hash = "3bae5befdca8fc25a8a4618dfee342e8f6541354ccf8eb2e7c9c99cf3ff58c3a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_astralsorcery.snbt"
+hash = "747448eea5dc0a76dff04a0ab3a665c8944a5ebcc1a40227f76c0f25715c1d9d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_astralsorcery2.snbt"
+hash = "a42e9d650cf73edbf37928017d8def35d1fed04b0cf1c81f3a9ef4e18c3ee61e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_astralsorcery3.snbt"
+hash = "c1a4756c904bf407b441a542b2ed28b33efae1e03818e957d573421d03389e16"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_astralsorcery4.snbt"
+hash = "363ac104a7c7122d65b14352506b09530f4cf1d751f5749c382218497dc749bb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_computercraft.snbt"
+hash = "85514a5bc627b291ef10ee0aa632b50b8f64e1fdb8376a27dd026489400f87f0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_computercraft2.snbt"
+hash = "4dae8549e0cc2b8b0bafb5533ff3c7c48c89b177bb9709c63c9f9525ddc7c16d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_computercraft3.snbt"
+hash = "dd431011eb79db4abfb142c60b31b14479faee690ca432652baaae76ee36d2cf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_create.snbt"
+hash = "e1025efac30e666687f670d412b75a37eee07aa967b14c1175e8cf6a794b556b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_create2.snbt"
+hash = "75d28d083caa3197ad9d7c2f4b57891fba6da7b167afbb82b6540b7792b3d59d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_create3.snbt"
+hash = "bd64544dc7c0d0f26990ab9e699dbaffc728ad7b93962c9552adc0e7895ee7a6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_crossroads.snbt"
+hash = "a5632bcc1bf00bd6e12a131d6fef0e7ce7ff6d68a4845c40a141fef0dcf4be0b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_crossroads2.snbt"
+hash = "6c60b6eb48d961234f2a3694311eecac638d19c3c0af05f6a89797b1434db8a9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_crossroads3.snbt"
+hash = "7c305abcf9dfa63a10ab65332d916dba3d8eda32e0c1add6b4c2b2a0964e21b2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_devmenu.snbt"
+hash = "669438f0d4c6d89e92bd746b42b224f108e823906a10e4dda5450a538923085a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex.snbt"
+hash = "dfc2a041431cbb4b5efdf0ce90c252c2abcd74604c19bf5b0942b622a5b04de5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex10.snbt"
+hash = "f7155514d8a6306e3e0644a3b2a9c9dd98d97ffff1316f3f2f8c7013b50b52e4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex11.snbt"
+hash = "ff9a745d705e1201b33fa2441a3838c5d9bed20dcc9cb22d62268c29f946a20e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex12.snbt"
+hash = "4c7cbf457a082e869ff7426f85145d44815ef3e66a3302b73725e707f455e229"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex13.snbt"
+hash = "956d48232759b0d9e0a5787defe3dfd8d9bbe8f34c0bd8d80d41a050781ee80e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex14.snbt"
+hash = "133c59be93a0ba568153f7c106cd63f22cd81a46b8244892b12192c0b694632b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex15.snbt"
+hash = "10fbaedded68b96851e6c830977ea2478f290e44f71c43cd0004cea4b04e5769"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex16.snbt"
+hash = "7f7b1c4e257e6f929c541c76db5ac838cb69b4433c24e131ab0f2725eb56fd61"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex17.snbt"
+hash = "d6053fd8f442c4c84ca85c21444c4df7fd3a711ec5ff5f9994139bdc225d6232"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex18.snbt"
+hash = "26697de737682da8e12a7bdc88afbb9ed8c7bda6e75c094b6dc6c630f2740ed9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex19.snbt"
+hash = "0af89cad0a464434d12f6438f62eab07d0f20147a0a524baa0f53741105fb025"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex2.snbt"
+hash = "44cb7c17d974f72c68ac40d8afb3a086a730bb58e6c611712a3844316cf4a9d7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex20.snbt"
+hash = "6fa0506d1bec1d21b4cdc504925319414c1fc763c6ffc840353e974e4bf4f488"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex21.snbt"
+hash = "ccf08e75251e6079b6667de21e6cc4dda8941c90a8dd8286110469428c0a939e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex22.snbt"
+hash = "20c4c57e764d5e411697f4c44312f4f5d2dac1226cd9300c3307a4211f73b0c1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex23.snbt"
+hash = "f029bb033d7c18d5db900e54397425288c2669b0d0d7571447495be90351adda"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex24.snbt"
+hash = "1f4613cc02e748cfd2939def082d54add912f12c7a3c9747f5f41f86bcd3a8cc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex25.snbt"
+hash = "6e2828bf39a75dfbfefd68849a8ddaf0b3f662c877ab59a34a3fd0c4198c2f86"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex26.snbt"
+hash = "9e76147b8a88e07510f26f4cca5c2c213e043c8711ba2017883fd62274633665"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex27.snbt"
+hash = "29aa465027ef74b1e7afe0f5b258f48e699ffa939ca766d15ed7967b6d0ba6df"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex28.snbt"
+hash = "cd3e84a083abb9a46621d77f11f4375c5a83eebe9f588a3e47d307093a3f28cf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex29.snbt"
+hash = "a748855ecad6b2ed369cc80415295fcdf4cf7bc58d18fe4a1ebdb555ba2f10da"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex3.snbt"
+hash = "22d14f1fe45395a8580f37912f4cb58cf6dd901123eb0903bc88501096c720f8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex4.snbt"
+hash = "4e2a7c7f5c074be19ab0d8d43234dacfcbadcf050a0e19407f1dda07bf54ee09"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex5.snbt"
+hash = "c9b6cd746a1aa2c6f3496d639eff06fe6f30b1ef8384e7566ec592bde34c3bc6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex6.snbt"
+hash = "cf46650d0b496948e36f9860c44b2a46ae234f4b2a9490e821ed3dc379aa05c6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex7.snbt"
+hash = "a769f9550c5a59247e6f1de62a01d5b3ca4edd1fae3539c8a2960da3cbd2a6cd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex8.snbt"
+hash = "89aee49952ef198d58ad400ad72e4c39e4c7158c080f9c3f3e7cdb8a8141af54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dex9.snbt"
+hash = "8405ab813c3f06c3b84edcbc110b13a8efc2c5556c7cd66ee37d18b2f2a12328"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dimdoors.snbt"
+hash = "43af3e1198184cc4c3115dd910acd486236bdcbe98b96048223244f61d06b091"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_dimdoors2.snbt"
+hash = "7b90efef745a310fe2c7728dd3168a495228f59a0adb0f1c8a90443441934f26"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_enderio.snbt"
+hash = "b3b8dba2faf8950c23e09a339bad1ab8f6768b80a0496c62807dc57866de8a11"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_enderio2.snbt"
+hash = "1ec2e489d6c0f10d444573a1bf73ad32eac0c93a7e7690edfef3e64e9d18c99e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_enderscape.snbt"
+hash = "c2588d00a2b66eec4fa4b5ab295245be52f0acc18942769fa1abd52c2a8769bd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_livefresh.snbt"
+hash = "d0ecf03595421b41702dbf0828595976ce67283366c2c7ed91abea0b23fc56dd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_livefresh2.snbt"
+hash = "47b19a8153522e819d99ba0240482fbeaf4cbf43167dfd96b7b37967739bbbea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_livefresh3.snbt"
+hash = "bad14ca71855a8517c235d1d1e3c9a8f5d9b850dd9325e9c1cd8a01b5004821f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_livefresh4.snbt"
+hash = "b1196b1c812b7eb188d8b5e193afbd99457c5a314dadf125db57cc3fb044d357"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_livefresh5.snbt"
+hash = "a313023f7e1246c9ea9ad27bb70d198f85b61e8f191902fc53d3ac7a3a317f7e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_logistics.snbt"
+hash = "76727faec83427ef2504fb4b78aad2b2cc5eedc560c2e20cd9d81a52b1a06af0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_morphtool.snbt"
+hash = "79da10d09baa7b43ed5cf75d5e1bfaae8b586f9f804fa0f3da7a04b49a804db7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_neovitae.snbt"
+hash = "4d9c0cb9c38c17c49dedf8d2e68560ae751b0db7fa780a29b3eb16c2c018b06c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_neovitae2.snbt"
+hash = "bd7499c17d9f4d5714deadfbf81a7fecf9bba7afc1b62abe4f1188005f6d189c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_oritech.snbt"
+hash = "2970f4a3ecfd2bd6d2e7ff2dd25f41e08caec870d47c18566fe0bc56f24ee58f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_oritech2.snbt"
+hash = "903f28a12890c15bbd6f7d7b29bbd3688e4ff5f92ede3f7d3d03455912a186b8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_oritech3.snbt"
+hash = "ce67a7786ea0111b44e4310bc099a113eba28cc55d22574dfbdb1dfce78fc314"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_oritech4.snbt"
+hash = "9f93aa8538280f6caab33e49ea83b52ce2ed4a62961e0286c0e62792b8264e98"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_pastel.snbt"
+hash = "cad2629d31cf9c33626066e1568008385ba6e6fd77ba5f0241054eb61535686c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_pneumaticcraft.snbt"
+hash = "86f80d423c9773ce2f329bdce4ac5218729728e31dbc78e59f796edf44928d2c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_pneumaticcraft2.snbt"
+hash = "d0f40ed9bcf04abb5404da093f1c5dce4c045d4dceeb35dec90acc16cdbbe907"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_portablehole.snbt"
+hash = "8fa270029d3f4d6cf020fd57efb0c0da90664225791fb7f15dcdc137b02cc0d0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_productivebees.snbt"
+hash = "a90c6313236839a11ea302fde86ff886d180bb3f0f27947b3bc80da81a31f3ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_productivebees2.snbt"
+hash = "3aafdd8c071a678920abedb986f1a61cb76adfe5a1271450096fb2889c7c5679"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_productivebees3.snbt"
+hash = "710a61ee367079ceaec96fd0d1e31a968672dfaa6a430a62292fc4afdc18761e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum.snbt"
+hash = "55806ba7e8572a3f70e7c54f4e0f114207e5fcd04fd4b45df6aab66e85c43478"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum10.snbt"
+hash = "66fc787d88242e84c50cae99c6773bb7e1ac64ead7ee9268c453da51f14b285a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum11.snbt"
+hash = "87f62db1377bfccb12de416da9ba6ddeeb218cb4cb8fa2d30bfcd3af7b6b0126"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum12.snbt"
+hash = "186ca178ec7f1a3990f0d3726191273f188e477d5e1a6b3e3b0722729194ada9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum13.snbt"
+hash = "466c2772beeda8da354ddd3e1479ec836a893df6e4e56dd1cf767920a206c447"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum14.snbt"
+hash = "ebab98841deba4c62700dfff14e668797ee8a2ec23fe30eff869d42ad50a365b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum2.snbt"
+hash = "4947addb3fef94141d51ac234e0a0797c69cfaeef7ae1aa92d2cec1e5f6210ed"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum3.snbt"
+hash = "97fe424ef348eb4b3cd07388a48efa90f3f0d735869a696fa6c8d150b8ced2d3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum4.snbt"
+hash = "6445c8717a581f64d32a2be093584cca6954795f90df8adf94e22f88ca91783b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum5.snbt"
+hash = "bdf4b3344d60c0aadcc180b1d8d48d5b04c73cb851d239dba2048e0b5643ce08"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum6.snbt"
+hash = "b698d6885f1ba623e7b72c5fcc41378b306027a33b6e64c1df2a446b0ba9ee00"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum7.snbt"
+hash = "233bd6f5bd5615b763a28ac6c4cee7b471c623f566c8971ba1963fdc0019adf6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum8.snbt"
+hash = "aa7238a98c6b0863b94b73cec44359e20ca2c97bf73ba69a8e4539bb5252ea9a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_spectrum9.snbt"
+hash = "82acb4005ca6845e1f0f032db31c92c8e74e828d992c7501e16430d1f1bc2e0e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_storage.snbt"
+hash = "fe31e112b52b917d7b56f16bad15e1cdda12bbe078629f7c578171b713e4647c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_thaumaturge.snbt"
+hash = "764e6123a4f360b3316a26e0fd1a4048fc8c2b19e0f01318203ae1c97185a04c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_thaumaturge2.snbt"
+hash = "52c0333f2ffdf3bec8685da358dd3de287145f25f37f7f4465026f01574ab118"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_tropicraft.snbt"
+hash = "e81903983979938d27038c57d53082ec3fb869170a61408e5964cd86d613d066"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_tropicraft2.snbt"
+hash = "7bc61277b8d13f7ea28a97709e0b604584cada7f510220a30cca0fc0124931d3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/web_site_vehicles.snbt"
+hash = "cde6a2ae1b126f1e8f98ba598503cdc717d73b0e12af94b09da0b873c3666ea2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_carryon_1.snbt"
+hash = "956d1dab429ef5c2eb5c597eb4596a157d8d05690568b0d1b6046a0b20f4aa84"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_carryon_2.snbt"
+hash = "14ba2af9bcf68674b95e473b2b612b1529f52c53d4df1e60123e7e6ed57ac3be"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_claims_1.snbt"
+hash = "f0f5eb5d329602f7ac04b7188ea28cef971f33007c0a77ada3fa371b8edb70a7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_claims_2.snbt"
+hash = "14013841b80b68f1f580bcabbb5ca4fec62816c604635f06f40c1f1175d12b23"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_claims_3.snbt"
+hash = "29e6f735936e77c4299888dbe4ae6c1b57c2ff6036d5932930481b0b7fec7d11"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_claims_4.snbt"
+hash = "4097551219e4a1ad51c65297e9bf9447209a3733091a394b15f954eb8e5ab227"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_commands_1.snbt"
+hash = "1b848140df3b48ac81333ea4fe7d554c90ca62bac478865d1213a9d7207b9dd0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_commands_2.snbt"
+hash = "8454dc8edccc3439b9205d64b858c547682ba5b11f6d2c54e8647d71943e801d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_commands_3.snbt"
+hash = "a42c9ecb96b6bcca4430e28329778518398b09cc679cb135594c4d80bfc98e82"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_ftbquests_1.snbt"
+hash = "9e1384783e7717e69e1658e061f2ce964bbc7418db6161e30a6763fcddc66689"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_ftbquests_2.snbt"
+hash = "8594d9d1acc530aedea212c3d4ff683a024fad66083d6ab5a2dbaa98214eb5a9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_ftbteams_1.snbt"
+hash = "abbb16e8b9744688ef52c369160c93304d742baa369ab2829e952d654744bcb5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_ftbteams_2.snbt"
+hash = "bf5b62b45e705cd33e707ae308e9a8859cb743b1fcf133edaa661b2c991cdcec"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_ftbteams_3.snbt"
+hash = "0db38dee735ad959049bec236eacb057b316da17d0e1bed3d17e046b418e4413"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_jade_1.snbt"
+hash = "f8a0985dabedb51604315719ea43491d64957111230f6cd66b954b42412d2ee2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_jei_1.snbt"
+hash = "848c83e906e71c79728cdc70cd24cb5317e6b83e77c5cb230a6441f5722f303a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_jei_2.snbt"
+hash = "2d9f37265927a5a14370a374a624651ab21951f96c3a5859c154bd1c30e4a868"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_keybinds_1.snbt"
+hash = "0732fb9491cdbcfb91bec7de55c130242bc04dbcc35b7faa928db90849d41863"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_keybinds_2.snbt"
+hash = "fe4903796b8b0a8afc38cfdcce33f49442b142fc6dc8f5facb56c03fbd3e7da9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_1.snbt"
+hash = "db8e2b7c7b14b06d54aa6e75de0a16435744a8265c4ce534e8bbc910acc9bfae"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_2.snbt"
+hash = "83f3b02225a6d8e3477eb5925f977a389ae5d1293694e621dfda673a387cf47e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_3.snbt"
+hash = "095657672ca6ae82fe177052586bcba7b43d6c4f4c28f46b5f43822eb155d908"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_4.snbt"
+hash = "fd84e9eac48b2438a6c414733f1a14c42337152c2b62221da4945b6d196e7994"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_5.snbt"
+hash = "aa6edee5c0176d410a8514643b00bad0e9e35f05488d742ef52209179d9c38ca"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_6.snbt"
+hash = "17341e6b8fcb25d6075e000876a8f4db0e65a6334eaadfd99678ac62d90a9729"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_7.snbt"
+hash = "a8b047e47101b67666908196767967a1764bf281d3cce72ae1ef29cc0be6c6a9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_8.snbt"
+hash = "ee39d366b21e27f1221f624e006185f17f7e3a72de280250bac5596b9de7cec2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_lag_9.snbt"
+hash = "1b4dd239d6ac962cf5b894aa53d5cad3f84ff8d5234162fc8d4af50828aefaa0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_map_1.snbt"
+hash = "9ae1fba607769da48631f3c388805d2e299347de1c8877da42e7ed3621820bbf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_map_2.snbt"
+hash = "335ade522dd8c6a9788f812bcf3fac90c8351b423644492586d414fe62f6f468"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_pings_1.snbt"
+hash = "52218d503b4ef235999f7874d1776e464d0175e8577538dda535f3cf57e494f4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_voice_1.snbt"
+hash = "61fab9d29d8b7fd2f43e3c1c641afe593f76486e5bee935d44ed105da72cdd16"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wiz_voice_2.snbt"
+hash = "7feb36113423935f8cba6326adbb2b245bb29e659fc521f7442577cff17dcf11"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "df92fd6b31e38ecbe9761f6ca2260e1b19eb9bcce38e9116565733ad47078b76"
+hash = "4e90e0c5f886d2f786e460a9be860404fa8062320269e86cddc4743ead6a95a0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "de2fcd506490587f5484e3b4ab66730a0699c334cc7064eb21b937f31c8accf4"
+hash = "eef5a9d2ef300c4ff7e91e317bd2164d8094f54096fa4eaba5aa67121147b093"
 
 [[files]]
 file = "config/hauntedharvest-common.toml"
@@ -629,6 +1261,14 @@ file = "kubejs/assets/ftbquests/lang/en_us.json"
 hash = "1f5fef08c58aaf54be12135a135fbc4339a7fbca5d2c9c9b3069e04adf813be8"
 
 [[files]]
+file = "kubejs/assets/ftbquests/textures/item/book.png"
+hash = "fe1af3c2368f79d00f523de3b2bef13bb7b6f1f065f4b495beb4bb70f51f4193"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/item/book.png.mcmeta"
+hash = "9a83b5194c8d6e87f12b969820a3d49bba5530ad0f04c22f2796ac966ef5c6b0"
+
+[[files]]
 file = "kubejs/assets/jaopca/lang/en_us.json"
 hash = "9353149159b52e915e931a069e04a8033d6b20ba0e6155a69f90aa2ccc28dc86"
 
@@ -669,6 +1309,1006 @@ file = "kubejs/assets/pneumaticcraft/lang/en_us.json"
 hash = "f519e2f05b561b774569f0e5aed882120237cec115d25195c8c363e59d8747b3"
 
 [[files]]
+file = "kubejs/assets/prep/sounds.json"
+hash = "ce989c87849b28a3e4514e6c73955d8ff77777a284d2492ea5f379b68c1b2a5d"
+
+[[files]]
+file = "kubejs/assets/prep/sounds/youve_got_mail.ogg"
+hash = "68c0445cd77d0d92121e43dddcbf2e28cfcee6f06d5a6f6d56b38e5688d00cad"
+
+[[files]]
+file = "kubejs/assets/prep/textures/basicsbase.png"
+hash = "f2ef595d88fd45a7fe8040631ba96300c5a80222ddd0b6b3020741d15b738374"
+
+[[files]]
+file = "kubejs/assets/prep/textures/basicsbase2.png"
+hash = "38bb3fd88ea2e65cd179186d4989f85fe3e08e1828062347704aeccec61695b3"
+
+[[files]]
+file = "kubejs/assets/prep/textures/basicsftb.png"
+hash = "9fcdddeeb3e277a2307a14aff1a50fb4bb43bf047fc00f1ffa9079daa64992af"
+
+[[files]]
+file = "kubejs/assets/prep/textures/basicsftb2.png"
+hash = "86d9c55831f27ad407abd5107af30ecf2b9386b48483e11698d9e6a82cb6d02e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/home.png"
+hash = "70ac7400020b399339309cd8cc5f32b76b2c7164493c8191dccfba89609d8484"
+
+[[files]]
+file = "kubejs/assets/prep/textures/ie-base.png"
+hash = "70a95032617c45cc3f9a9ff76a381086f95015ed2bacf16319303871ede3eace"
+
+[[files]]
+file = "kubejs/assets/prep/textures/init.png"
+hash = "87f78e2a7b60afb749cfd8af75596b0e9e74345d2bf2099463dfe9d2aa4d6f76"
+
+[[files]]
+file = "kubejs/assets/prep/textures/item/communicator.png"
+hash = "4e9189b487b489eddfda4c3356e630a731c19e990b2234cac1ddbf32398224cb"
+
+[[files]]
+file = "kubejs/assets/prep/textures/item/communicator.png.mcmeta"
+hash = "c092d8cad3b1b0559b454bea4210171020c6cfcc545f115916265627e9d6abd0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/item/token.png"
+hash = "edbc8f437c6d86418d1b7745e53b196d579baf148432731fd2ea5026210e8ac7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/archive.png"
+hash = "b899e48ee8313b2a16c5cb61b05c8d326b1b40f121b2378bced804665aa4f8ea"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/darknet.png"
+hash = "df5dbf5dc04bf09c63443eae8c11a1af9e4bf59760e122b8146904dad5daeb08"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_currency_new.png"
+hash = "a461b477d0a7eda8613be6991c60577998d7d70bb5e951a3d7cc69c28373e31c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_currency_read.png"
+hash = "78e8cc3c78a45ed1b0279713a7dbe3ad511e0839cb139cc829746f1c639f9147"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_feat_backpack_new.png"
+hash = "9efff22913d4718bc76f31be8def194bb7c852c57ad523d6ceb8956d47c1dd00"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_feat_backpack_read.png"
+hash = "241057e22785bdbdd396fe656c8142592ca08fe2f9af2d940826ceb1f5cb5687"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_hintinfo_new.png"
+hash = "6da60db2f1de31e4dfa912e56720b8266ff1fd8114fd3a88bcf70d8d3d3a5f2f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_hintinfo_read.png"
+hash = "c41b95b71effdcd48d045661c7244ce5a3abefd918e3ab5055a24b4ff7138915"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_jn_alive_new.png"
+hash = "4e61e93e1607a2a06c600d44a6ef2df48702fef2a0af43a31be47b1da7a48270"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_jn_alive_read.png"
+hash = "ea4ad123cc51f8a1abae4b92854d2017675f5b39b360d5910e96c18799de6c86"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_jn_link_new.png"
+hash = "30a96194c0cccd6a78810364b1b44d1b64741060d79c2908629da2b9ac09095d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_jn_link_read.png"
+hash = "e36c9c0f40b64321c6f66049044536d6fd57b6674eeb942e80c0732a42e9620b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_jn_silence_new.png"
+hash = "be3660a071fa08dd030137e2d384d6f5f76fe8b73aa89f2518f80b677804badc"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_jn_silence_read.png"
+hash = "b3271b780199b401499c796f47a2de5089df7de290b6dc2c2e913431f9fd0070"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_lane_new.png"
+hash = "f14c69d76fe10f5bf69bb2908a314ac4c01eef3d5e9f8aa2aeaef1165fcbc664"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_lane_read.png"
+hash = "18188644d248c37119df6459301e4544c57feba4e6151211c96223ed0367c117"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_supply_new.png"
+hash = "53646582072c3b705009a6c4da9ff4a6a6c648f43bf77639031baff82dd4714c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_supply_read.png"
+hash = "58450ab139706cdfa384f2293d4da32e0fee69e8f482cdcbc645b4d2936bdb78"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_things_new.png"
+hash = "e7741bbc1fdbe2342e2dae3a2def2dd4afab317c4f114f166d978f60c447f251"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_things_read.png"
+hash = "a3839d4934ff4612af3feac28aba996cc0d5426f8ebd23a31d0b6e57d54ddeed"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_tutorial_new.png"
+hash = "9f9e0cde75882ba056fdf3b551a4d9d98f134c8d49e1e4170fbca8cc53a2b037"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_tutorial_read.png"
+hash = "30f6dd5d108977169b0f9eb043698637ed228f0f0fdd4a7fcbd168fad3f420a5"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_welcome_new.png"
+hash = "912457d259ef081a559578e3618aa69c4862382db47a55c82bc89581351a2720"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/env_welcome_read.png"
+hash = "9c5ee28d9104d61e244740e88b5e72fc66f86a761258bb7b3e5b4fd67513d8d6"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/home2.png"
+hash = "1f7dc1c31d27cfd0665220c9c6e5a45926c98ce0993b7af47d605c8951703215"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/inbox1.png"
+hash = "17c169a0e5a2fade601e11f3bd32d11b816a5ff8506db892cb2b2c992792004e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/job_lane1_done.png"
+hash = "766a9923096a771eeccd0107eb3667c680ceb2d881136bb51974a62136d84256"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/job_lane1_open.png"
+hash = "0a651dbb06ef77ddc4b14b0ef848b60fe8ced8b8858b68a3cbf62ca0c392c965"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/jobs.png"
+hash = "67a648b6e78dc644d41f1b81971a328d6e233e0bb2050e7ce747c760e096d4d4"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/linked.apng.png"
+hash = "b57d5640d7065f3c82d04c50b242ce4c0b5d7826a71d129a0fa0052f3ae8c9ef"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_currency.png"
+hash = "6116e84e1f7cf4ec23fb82bc81664a5db3a89535e4b2bb4715cf259e0a348ccc"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_feat_backpack.png"
+hash = "250800f1181d8ccda35fa050c66da7430db1728d52c747862536c0e6059577ac"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_hintinfo.png"
+hash = "0cd8fb66db3c3a07d25d4c736dd682d1f76f16ad30599ded149fadca682f7d45"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_jn_alive.png"
+hash = "f5e197d50fedfca78a6996dbd88dd2c819d384e8aea0a9a61034e00db5909a1b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_jn_link.png"
+hash = "75b9c15ecf54707a90adb5a4ca9cdb65bc7b8a6d3d0d9e68239135864dea424b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_jn_silence.png"
+hash = "521119bd7e2e58abc5f7e91d58c4b05e36af281b523f4191fcfa7f9923c37d20"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_lane.png"
+hash = "6e76e08abbef4e7134ea118bb3c77238d2d4643352272bfe113ffb28d894af93"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_supply.png"
+hash = "d06fd3cab50b4878ff84da27f7542a21f1be6c834d4a4c543b2177459ca513c1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_things.png"
+hash = "3e30073b6d0488fcf943f4f0168dc8bc65a33dcb89fd65d117c84ef9b6becf1c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_tutorial.png"
+hash = "c14aad9eb1a23077aaed646d092a4010b28cd09fc22ac327b07a456a0040f18b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mail_welcome.png"
+hash = "7cc321fab0f49144d39aa630d4ffe099cd62e2ba3b0f431526143bccac0366b0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mailspin_parallel.apng.png"
+hash = "b7248297232cdd9837847d2fbc0622ca423b7dcac41bea0aa1f6f2c8e65624cf"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/mailspin_perpendicular.apng.png"
+hash = "1f8400486f28ce4634f7d68557279a7a80894df71b5a0fff2a16db9fe6d6cd29"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/memory_glitch.apng.png"
+hash = "8f67c789cb9c4a3234390dea2e9b50549e419588560f03b0873d403a61b9551e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/readme_txt.png"
+hash = "42fa4bbece16d4fb557f9f8447ead07a1d13e24614822bdb3fd299f3240bf23d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/rec_collapse.png"
+hash = "92b585a19be02644932bb13abff3f91b484bd0afaed8cf4987fc08cebade26b8"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/rec_memories.png"
+hash = "ae9d105044992bbd5431b59f2388e99b7712a7bcb1fbcee48729dd719afbbda2"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/rec_parallel.png"
+hash = "024c45420265d47db92489d13693a3bcefa1bc43eed11311569d42c06aa2af96"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/rec_perp1.png"
+hash = "dcc0cf8f137818f441f12ec5001a44d8761355d30a2d61a82eb4ba30030dbe21"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/rec_perp2.png"
+hash = "a0fcb94bff829fc5429407b4979c77392f1fd04045125457cead7340c292dd96"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/rec_theory.png"
+hash = "a99eff958d3465c4b3070ebf133039ab5accf300bb5e54982b3468c965636bce"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/recyclebin.png"
+hash = "9a2317e919fd2476b2abafaa6a6f7b1c97609742b5d87eccf81e80ab93a532ab"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/stamp_read.png"
+hash = "6833bc5dea1a12cb90f7ff194fa187a6c7e839071fdaf4b599de553d21f4aeac"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/stamp_taken.png"
+hash = "c223089374298b9362977264327fb86d2d15a51f9a6c4652d15b41d2c9e9a3b2"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/supply.png"
+hash = "1addefbc863f2f1a3d084fe40ab0d4c0fe29c1ab5b7be8120a41bdcc1af54f98"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/supply_claimed.png"
+hash = "6f40261df5ba80eebd817880ee4de5777b85bb2b1af99649f95200668e08a409"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/supply_icon.png"
+hash = "31a3c286f38b32ab8a008699b55cd13b7c4d6780650e565d2ffc3b898dbab9e1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/unread_dot.png"
+hash = "d0b7012a48b0fc67c34855e83895cc2d34672f2042b6f9cd3d27b96f1276c48b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_carryon_1.png"
+hash = "480e803e1ced6a4eb3082327f8ff66d9147a35bd2fd655f30cb4a9f5be1fd85c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_carryon_2.png"
+hash = "8e91c8e6d629564015598c3000d427d3c9f0f25c8e8b866c14fc3e82a4e86e9e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_claims_1.png"
+hash = "88175910db39ac1b049fd7910388a7617a85d17ddbf8e53fcc1898b091a4d18f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_claims_2.png"
+hash = "d753a2f09d04871de2c9ca13448046b16f987e17107af27d4802c1b0012502b4"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_claims_3.png"
+hash = "b26ef4ae10235b1881c90d39e48e2af69381ee8f37f670e6352a701ee18708c3"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_claims_4.png"
+hash = "18f7a35333b3c794a2e5165e4f76497bfb569a3e1b33c77016437136b3d7c56d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_commands_1.png"
+hash = "b46fefc2beee2122d7852a0ea913c9a3dc8182fce7842f7da5be4911dd96c055"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_commands_2.png"
+hash = "7fc6197fd70e3434e464c339cc5f189e5b330d0ae8bcf257454b54f82826c434"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_commands_3.png"
+hash = "a17c0d41d3144a804fe0a07ede21592cf31ff7e615754b55061046179b6d6e2f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_ftbquests_1.png"
+hash = "7f3d80aaa8beee72daeeb6a59a427015cf93fe758be56572a3c5a02bf27147bf"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_ftbquests_2.png"
+hash = "f9e4914764008ed41a83404d0cff98f9da191f6d6a3a969667d12fd4628cc6ea"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_ftbteams_1.png"
+hash = "a00e56216425244b9743286eac241efa5367565b087f8f81cbcf314ab4cc6df5"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_ftbteams_2.png"
+hash = "10a7787e73c3291810718c9c935f674ff66ef37210d97a0f59379c7c8b3e42d5"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_ftbteams_3.png"
+hash = "c6f242ade3663690e90d4cec3a494b1595fc8f2dd147727632e05e769f3d42c3"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_jade_1.png"
+hash = "a80f1ddd3767d47cb3098fac3b17b8a1b89c4da865f21ff1ab15510a626a54b6"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_jei_1.png"
+hash = "3b4c9461ab31a69e16c2c0338a6568edc456f16d6512bba538836d5ac9859b5a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_jei_2.png"
+hash = "9fce9e8107b9e2e64a079e906a07785c9cb88ef7c88adae5c4d726414da2fc48"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_keybinds_1.png"
+hash = "bb7621f5c9406f4bec014e55f03285de4ae104cfb77328822a79d9fbe7d7f934"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_keybinds_2.png"
+hash = "a8edb8d9a9b641d44b75bdd394a9ac74401d219eab2e538376972bafcbf22308"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_1.png"
+hash = "e670348bbf6fac51b5122afb1cea3989a6059d58e5d31838e75588e7390f77d9"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_2.png"
+hash = "d50312daf504bbb809432df7aadc29a431daca8643917b02b5cbc56e20467003"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_3.png"
+hash = "7fbb7bfa34a28ddb492fbe4e658fc3a1131b7188b6440e31294ba6022380566b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_4.png"
+hash = "ed9737f5d907044622ee4cbd1cc49533d71780ff5aa92bed6f727df5d3114b53"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_5.png"
+hash = "8ebb5b3a346414a33cbc4d3623ac014d3cb4c0eccdf7294fbb3ae9a6a3fda3ba"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_6.png"
+hash = "959e38203481ed550893027301045f4af7e92592764a8bd4578944b1dbb9a7c3"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_7.png"
+hash = "e45f525ec645d4e95eeb07a38641efee6b9e3919480eae5d13b11b981a277b5a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_8.png"
+hash = "5fcd24e8a195ebe3a3ee05a408e6ac589bc130a72c9c6c30ba60158f8689fcb7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_lag_9.png"
+hash = "4d17e782054873e211ff40a4fd23b23a64d4902cd89ce4f03661a7710565cf89"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_map_1.png"
+hash = "e197424a5ec33ea7dfc28fd372a4db2ab8be677774c752adb627645b7a19e13b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_map_2.png"
+hash = "b7dc32e87792885c59fdabbbc651f586dc9fd12c8e234f50b259528523f9a065"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_pings_1.png"
+hash = "438adee4f5f085cbcbf7bd8b7617580dc31a114c0578e5c7bfd1940af1d0c70c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_voice_1.png"
+hash = "4d722a4498a2463b28424367ff0053dcff754ca1baaff0c16828b79be7788685"
+
+[[files]]
+file = "kubejs/assets/prep/textures/mvp/wiz_voice_2.png"
+hash = "469e08effd3b1bca7eb6c80dcf1de90d4e79682fb3fed5f2065ebc9131cd170a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/quest-anim/showcase-adventure.apng.png"
+hash = "5b84fbb28fec3008ab9ca462ffd1c904f26eff3b4c4f4932d7f44c5f5e7d086e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/quest-anim/showcase-cog.apng.png"
+hash = "7752c73b2fd27321597894e2b4905b3854418b13dcd846696d32b754eb5b401f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/quest-anim/showcase-paint.png"
+hash = "b9aa281ae8c4ba261fce8cbcf872c2835d572a25cd6fd009bdaf895c5842d874"
+
+[[files]]
+file = "kubejs/assets/prep/textures/quest-anim/showcase-witch.apng.png"
+hash = "9882468769f6012fa9e83efe90f9374d796211ea5a260d216b3770f218c9f6f0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/recyclebin-base.png"
+hash = "62da272e7044f2876623dba004421262fc67c770a7663143d87960daa05b88b1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/recyclebinbase.png"
+hash = "0ed3dfbea7606f6d53529d9aa3704f183e7927d1ba8f5f23f9446f253133c8bd"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/aero_butterfly.apng.png"
+hash = "c28c6ff7393eebcb6de6019783bca7ff64f3d8a69fc19d1b23cc31927adbe2cc"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/aero_clownfish.apng.png"
+hash = "d5dea44472c558a297849a505c84ab690366fe3fd1f266d046bf8abbfb736192"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/aero_globe.apng.png"
+hash = "0fdb25053591a07b7c82dcff717dcb66a1e2ce63c988a8f1050132ae890376bf"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/aero_goldfish.apng.png"
+hash = "8d2600cfe4a349140bd870873be6c27f616e5e49d7484401d111b0c2b00e17d6"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/aero_school.apng.png"
+hash = "f96fb5709de0e20f02cd703ef61be9e165d2caff749cce7f0dee3eb339cd7521"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/airplane-3.apng.png"
+hash = "18f327b55c841c5b50912a1bd814907f0fa95252b61b47a480957dac962b539f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/alien-0.apng.png"
+hash = "ff1926f875d91636c760a3d16c18ed61454d5bd98f1879356e5ef2acea19f9d1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/alien-3.apng.png"
+hash = "e7b6a0e70a6101bd428777ca93f8664771b50ed0dcadfaaf0dd83b6d7bee97c2"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/candle-0.apng.png"
+hash = "6eee5ddab4f651cf46b506f85f00b549b3944209870a75f5e404f4dc48f077f0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/candle-7.apng.png"
+hash = "f38eee16f35a6bbe41e964948282880c97b9abb73ebd153fcc521f8cb2e4f662"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/counter-0.apng.png"
+hash = "dbe903c7db945602a9ee30133ae40b1943fbe391953dfd16bf20f70fc0970324"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/counter-4.apng.png"
+hash = "9222483a3d24a9cedadc89d0c7b62b614352da60a9b422f6d97994c6a27349a2"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/dex_down.apng.png"
+hash = "0d0dc59eb77773579a715680310b6a945464d949331030cf0138fa722848d930"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/dex_up.apng.png"
+hash = "f67435bd91f9721568db670fc735474e9ab98d2ade9b4f3413c434166912069e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/dragon-0.apng.png"
+hash = "1414ee15590bc9539cd49fa8c99f682d3cde05af5019532e0dc0d47e6d2bd74b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/eye-7.apng.png"
+hash = "6d6fa92e2156dc80955a06df76f8493c7094f6d068f85cb3be1174a49ad0a837"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/flower-0.apng.png"
+hash = "7666465d1a53a610a760bff13ee51e3c6ce9019bebc99cfff1cc2081952121ac"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/flower-1.apng.png"
+hash = "907982df6d724142fdb7d2df1b77c4043cfb9b78730eb82e53c13488293bd095"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/flower-6.apng.png"
+hash = "e5b8cf7b18b2772ec8a1b3741f2feba01ee34ecdb49e9c35419feaf00e09a11c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/guestbook-6.apng.png"
+hash = "f7ff0e5f020d4906e538f728a804cc66320f9d83aed9261110b7fb6bdcf8ba78"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/hot-3.apng.png"
+hash = "f5d970db5217fcdce956169aea041cf3433d69f436ff9204d84229fe9eae570c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/money-0.apng.png"
+hash = "9fc5b398f085bf56d638d6fade043f1ca8ff8afc9972b0a13bb793d4062e3c32"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/monolith_eye.apng.png"
+hash = "6e7f93c36b64f7cc05dadbc4e0215e0f1519aa05b71be4d96c72cac9210dface"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/new-2.apng.png"
+hash = "d8f8788b0518d3bba678c0bee5ae319d0b67ba052803e09403f3ce2ca6227258"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/new-3.apng.png"
+hash = "8c9c8068a48e46209751538e765026c54508dc924908d974820968ed1f89d4df"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/paintbrush-1.apng.png"
+hash = "7638e4366588c58c31f108d6f3d49a5caef057c763f1e8a671494befe60a92b7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/rainbow_line-0.apng.png"
+hash = "75ac0cb536b85bcf48d8e2e8bfdb9f5f3e04c8d0d99f7f0cc0ba86e4b920a31f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/rickroll.apng.png"
+hash = "db910305574a5facdd346dbda32125fbc28e3691903227976a96c3214a926d05"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/sale-5.apng.png"
+hash = "5ae31888c8bdded492459277a602855771ab2a10e46c3f906c24d63de174b9f2"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/shipbreaker_head.apng.png"
+hash = "105cf4ce1adf01517125214de11faebde1c0ca47da3a51653309ba04049e2bc9"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/skull-0.apng.png"
+hash = "9b764df7fa3b37b5058d3b9ff1accae6699f4bcacaf3de73efe39f796b564b60"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/skull-5.apng.png"
+hash = "9e56c7a5893aef498005135c8eb27529755bb72aab8cc817afe2f19d2df6c92f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/ufo-4.apng.png"
+hash = "468ce3110301bf73711b8666de1905b7b25ba3f5cd49fe05a70fb5a15766b99f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/ufo-6.apng.png"
+hash = "88e5fbbe3ee748f359b7fdc9d5b4a4d01a67f7bd57884e562e3358585b6668d6"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/under_construction-5.apng.png"
+hash = "36cc52fa6900ac00be293c289ff39340303a9d6b45f6bc1cefa9893361106c54"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/under_construction-6.apng.png"
+hash = "7f9175154e0ca5b52bcc7d7b249c74a873a5faa282744eec581c6846afa63d4a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/video_logistics.apng.png"
+hash = "0eadd16f1b4d06e047c50fd29c78c63c6d459a20cd6db6c1e1e087d515f878c1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/video_storage.apng.png"
+hash = "35a8acc613a419b2e825a023b1c0dda424cf5901bd02569cc4bdb039e7d2112b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/witch-2.apng.png"
+hash = "6d987a7ff9f571bbbbe4df341b392dd42e01caf0d2b698aa100fad2107452a35"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/gif/wizard-4.apng.png"
+hash = "e8a8a0a7cc42846d841c6b3f279808464f1691254473ed9994d3acea9e2ee970"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/list_exploration.png"
+hash = "fcad6ddf6dfa67b67d6200776aec21ce9b854a15c1e85280d9072f083b0d0499"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/list_magic.png"
+hash = "988242a983ed0d55753cde1e5466853de0c3af69efdc54918f4412d142f7faac"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/list_misc.png"
+hash = "47a1e53b5d10c7816adbab589573ee3d0cb67fdd3885bc1a431ac294ef5486ae"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/list_tech.png"
+hash = "be4ede20039442b96824b9fef0ae2fde9c97908b59753564727cb1084d8334b0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_ae2.png"
+hash = "1e901c84066b5e3a46e299f8d402b95d5aa8f308c2e304b74527c46333178d0e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_ae2_2.png"
+hash = "5f2552076488d2d138e7c74fcc18a732d0eb65ef6d21b49fca333a82856518d9"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_ae2_3.png"
+hash = "b81974b7c7bcd207d03ebdcfae8403149f1c088b949eec3884a95a9be90aa470"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_aeronautics.png"
+hash = "233feb0a721d5fb13a16034cb07e1b177a6c4e963464cf2938c4988a919ac39e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_aeronautics_2.png"
+hash = "ad4ea33cd6761de073ed7f59d5e92e79253e37497b4e10053305af525adb7e97"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_aeronautics_3.png"
+hash = "b0ecea610440430a47c2e0941e720f462d0e4df83e4baa531007d6158ec215cf"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_aether.png"
+hash = "3e98157d248fa451167ec8f9e7ecd1ce9cf0b0c4d8dd863caebd9fb91547152a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_aether_2.png"
+hash = "795c9e189bf30d62cf6d1e21b89ecd26699e8fb0b5f9505e185fa99aba593269"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_ars_nouveau.png"
+hash = "8edb8726ee98bab6ff3024f366877fc657296f761d8fde4408500e67cca6bd8a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_astralsorcery.png"
+hash = "e511807300ea15edfcc011dad178664dc12f4f2a15241d73666c5245d04d654e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_astralsorcery_2.png"
+hash = "c033e1677feeefc3d4ca9f48b78e36bcaf4de094209f6e44f12df658dbf007d0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_astralsorcery_3.png"
+hash = "74cf8e6b77160083c37da41d690f3bfbbaf3ee94f76e0b385ac6ae0a1dcd31f4"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_astralsorcery_4.png"
+hash = "7bd3ad68823cdea2938954b27c3145ae9fbdaf4e7ecbe4b549fced3bcf48a48d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_computercraft.png"
+hash = "ef35e48f9231479dda9fe169afa0f017965dbd8710f8d503e0619a9770095b77"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_computercraft_2.png"
+hash = "e368b0158f4b863a8dea6426bd7f55fad6a48d2e2e084d2fd6cd1b2f11ed591d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_computercraft_3.png"
+hash = "94a2ff47e77be9f3808c4fecdf846bf174996d3916d490e6c0770454d3595b6b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_create.png"
+hash = "55b549855d543f184f27829da27b8ad241c41f6026b8a8118dcc78ce8dabf4ea"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_create_2.png"
+hash = "689a3b94bb8b14e77c87e33b2f63e225b26441741f38b3eb72bee996ebe0df2d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_create_3.png"
+hash = "26e1526f35d751b0d3de60c426cf37ae651cb536eb897cfbead6f737a403c6d9"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_crossroads.png"
+hash = "72e1179aa27850c95bda3d674f935cd16e2f8aa62176f44039432aee27d87bdd"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_crossroads_2.png"
+hash = "1595154526c7f51dc0b572528662b33e936696ddf3c7f810ee4acb14c130d567"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_crossroads_3.png"
+hash = "80539cf4a8b6025c5d4082ff7ed48d43ed829363cd1dd642e55e75a9283c4cf9"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_devmenu.png"
+hash = "0e4048bfd15b381e80835eec5532e5fbaa4d53a80f270f17890d39c994dba388"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex.png"
+hash = "6f8483d373a6f95a564c028383ede7459e95365457230aa343024d8ff699c025"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_10.png"
+hash = "0bbeec256f3e8ad4c817540c79cd91f1aaf25f6014b7895c1bf1c6151157ca4d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_11.png"
+hash = "49cffe1677a49ca5a807405967e4fe78ef8335a898f07006283b8626bba07961"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_12.png"
+hash = "3dde0e4f4905e0b30c5282684461d2d1f4e42e5745024057b92b19792e95d0fb"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_13.png"
+hash = "cd4561ca699cd26ed62e9da2b61b9564be34f726cbbd72ba9a9d5cf375c6d7e7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_14.png"
+hash = "f87b33b921885ade1564ac37a46122a6e5c02ff5025dce2c779ea040bb9dc89d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_15.png"
+hash = "0d8cd31ee024fde8b7efd1bdbedd8767fc0a505f2304247981330f85e37b3252"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_16.png"
+hash = "0ec7b779fb8e6008808856772c613b9019ce45d4bbffdca1ab8f72d408dc7eec"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_17.png"
+hash = "cdfbb18cb28d461c49bb05ef2a7b01969eeda571a1eebaed5f733d714b8bfd07"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_18.png"
+hash = "669fdad370116ba51923cea812f067a29bf1e3aeb718eed774e487db5acce5e1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_19.png"
+hash = "ce97dc082df7823bdfc36b1d3872021e54f4df858cd93d744e07ac687a539f10"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_2.png"
+hash = "c3d6027aa63d8516bff2ea3ba8c4f1615427e7bed9b9b298fc66348b61aaafb7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_20.png"
+hash = "1111f69d4c7dd477a5ae37d629cfef9704e0aeaa041ece61346562055d167869"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_21.png"
+hash = "0e53ad11297d0ef955b199edb627998a35ff854b969d726122dc057366bc50ea"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_22.png"
+hash = "c57b3152f91dbf53c3a811f99d6d41c97971663db2c1c18ea45dc0678c869e30"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_23.png"
+hash = "08a4bc16c6e8cbd0fd1b2580d82ebfa758ecf2a160a4be749021c3ced1983d85"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_24.png"
+hash = "bcab7138af4712bf5a38402453bf21a00b828841ce6fb1114741472d36622943"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_25.png"
+hash = "adc99faa1a46e6f064671c9c8d263fc401e3b87eb84e6afe385f6c2c9c732cf0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_26.png"
+hash = "f39302515746fbc30cd245b38b9e4c102652d6428e7964290f5a9695895bfe0e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_27.png"
+hash = "da033a3d0af559101c39ebec958eadf001d03568b4bc5b40593802e67febcefc"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_28.png"
+hash = "6976c25c2761a927cff7783cd66ca658a8f10207d5b0aa93bb16b401dfb6a90b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_29.png"
+hash = "e8275d12502dd51b241c2346fc0ef79038115447a7a6d8bfa120e7a8d1b7c52d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_3.png"
+hash = "985992012257fa3b164da1cbecfd47c0a22192c222839c5eed208de1ef1b06e4"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_4.png"
+hash = "ed6d3f8a9c85e1daf44481dcd5dca033c1acb785b839d5d8068691458bf35d53"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_5.png"
+hash = "81fe9db1d695844ebb177e75937db63546fd64965609bc92d02bf233212c995f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_6.png"
+hash = "603d1c4107c9ea32abb3a58b5ffa52647ca3140fe7687e0e499022cd5b02cf89"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_7.png"
+hash = "e9dfc952283c3ec1e17cc9d6996ac3b9eae87affc9905127f714aa326b715f69"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_8.png"
+hash = "da30cb15f479c95d38113c3fb17742e73d041cc8e202a56bc21770b862cbd56c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dex_9.png"
+hash = "0802af7a7a651ddb036df05c492ae32af369d956b1ccf7d6e52b9ef8ca9dba63"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dimdoors.png"
+hash = "c9cf6a308d834d26d29b04263d832b226f2ec2115ea52b52218e70240c38b112"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_dimdoors_2.png"
+hash = "b329dd59fe732e5792243ebc0d7ebf4186c3600c1d885f32852a7d85aeacab31"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_enderio.png"
+hash = "7049f295549df09de599eb230dbb6520c6345e9d0e999233c9ab92e75dd99b0a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_enderio_2.png"
+hash = "79f593f020f51783cf57052f27e42634cc61c2d7eacf9169440f7cce23d47ef1"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_enderscape.png"
+hash = "20b96d9f9ed28b1f6d1a7438d7b296c29edce59c28520a84620328be4ea2186b"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_livefresh.png"
+hash = "cfad10ada4f436f32fba551369f469f218abb809ac68488f3f24ec4095b3e451"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_livefresh_2.png"
+hash = "f9295bbf05c78e299747a38258ddd85720e9be7ae126141fb2727f2e7803c5c3"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_livefresh_3.png"
+hash = "4aa037f2b6b205668810c0d046375cf30274ef59f1071cd92dfc1a3dc1cf27af"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_livefresh_4.png"
+hash = "179e0fbfce3b6c8ccec852de5b2f0b518ef386368bba81a7a207a80c54bc9e0d"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_livefresh_5.png"
+hash = "9eef4c56016cf6802e90b01fe4f3956d8870a93f5472a9e78ab97dc949dd649f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_logistics.png"
+hash = "fb3a0c49dfc6cd9f569031a7a0caacb16942af696b2b6a92c92d7b2e9714b915"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_morphtool.png"
+hash = "a242708ad00862111c494acbb01138425076004193590ff97fc261eeb45101d6"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_neovitae.png"
+hash = "452a49b526fc41d12ef5ba88324e8116e4776bcce7905c140c90f47e9a4d0538"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_neovitae_2.png"
+hash = "d20be1aab40e5511a8d78a4a3908f2515655da5a32b55f4c12311087aeb8b097"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_oritech.png"
+hash = "3e9d3df89e511a1b49c2ab5bbdd05d4a1e80d88c42206366d796d3df4b54a456"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_oritech_2.png"
+hash = "16db2b29ec097475c6c589dceb9cd1569983f4b712669e6be34f031573d7da49"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_oritech_3.png"
+hash = "a3747c19c56e98de52a0ad204eea0dc7cae12b358677de6c10053486cc2bdeb8"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_oritech_4.png"
+hash = "8ed7c065572a0498bdac20aeeb7a26b5a3ff07a43e6f4949d08b6f9b6763ff96"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_pastel.png"
+hash = "2f4e3d3d495acea3b352befa0cfce591c31343c880b6f94f43825973c7b07dcb"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_pneumaticcraft.png"
+hash = "1b38fd221d1fa5369b8ec814a338f28ab436693976400c7625a8baf856026757"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_pneumaticcraft_2.png"
+hash = "3e95e5fc96f67348b0d9157d61efb1a977489b2a132b5c2f34965b5f90ec38ed"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_portablehole.png"
+hash = "4071b069cfdf352a2e97d7cde7b4b8db0bbd18f3e71d7a0aa2b299e5ed14666e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_productivebees.png"
+hash = "ada035beae43e7433b5e0af32566e618393f0b0d0fb9450e6a2ac04b3a5a076c"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_productivebees_2.png"
+hash = "475e12ed20894f25641c3bc5317ac7427077ce7f478dfb885c6b9b22f931ac12"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_productivebees_3.png"
+hash = "e8e354e2f89df5afbea67d07d79896eb5080ea7cf96438b05dd95808e3d5978a"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum.png"
+hash = "404ad0785a4787a02f8e6dde70ee5e20161853bf7f835c1f01a3c98d4765f0e7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_10.png"
+hash = "a7877d4af584aada7e5111b3aacf55aeb920647423586a27276f450ab88eeb84"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_11.png"
+hash = "be8f814550537cd9d14e96d151fe17dc289680fb787ea187d5cd5414e41d9850"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_12.png"
+hash = "2a4c5e056353eef9e9e941b90267b277ed333916a10c69349d09bf8b6a5751ac"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_13.png"
+hash = "98c6699f2297336541208a93d0e70cbe4dfa0bf778ec93e19cbd25ee5554b4c4"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_14.png"
+hash = "1900bf569c21ccf094b702d4700265acc19057dce6677e664212eea35a7c132f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_2.png"
+hash = "e50854e7a92e4ff3c10417a52abfb591ee23cabe342949e68bbd94301eeb4d49"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_3.png"
+hash = "971997fee9e21c5483982ae6c96caef4383e872794d8bafb6399100bfad58bf7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_4.png"
+hash = "00087aec8cbd8e6f1acadb33c3f0ecfeba691946b88cef0f0d67e267bf8b8865"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_5.png"
+hash = "ed4b349d86fec7b85130410845c5616b08604e9c4332ffcfe242280848897aaf"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_6.png"
+hash = "e8bebc83d12e65bf5d181a23edd1d56cb3207c5d984ad8480d65da7f6349eeaf"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_7.png"
+hash = "ce60c7684e32ab643b39258eb6de66838fd915c4ef581763d7ba058f739e8af7"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_8.png"
+hash = "4f19f6fda1a32993d8e83c2f90b5be07ea8506362cdff276a5486aa8b022db0f"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_spectrum_9.png"
+hash = "b27161c7195cdf00ea8f1ca40c7d62141ad29402a83ede01c86f12a56f2d2b08"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_storage.png"
+hash = "e0e69d6d51dd641503f69941953456f64d53f3207c02a7871def3b2d61c54806"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_thaumaturge.png"
+hash = "4b87e817c035109d3ff08cbf316cfbf41cbd717adb8d0f657823fddfb7d0547e"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_thaumaturge_2.png"
+hash = "37a0f8ac3e49221ba74886b205dcd2ff29d58f5a046954db1901a9f6f84dfb63"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_tropicraft.png"
+hash = "b11c30bc1cc5a427316581e17f8bb7e763cf07423d3767b6b5bcf5ffe6ac72d0"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_tropicraft_2.png"
+hash = "021fc85c75e029464c021b35d6ed2d918e3d74e7e5d8568bc11bb54932b170e4"
+
+[[files]]
+file = "kubejs/assets/prep/textures/sites/site_vehicles.png"
+hash = "8e04c35487ed37a8f189486aee4f9064896e96c16df70205d16cd3385469cabc"
+
+[[files]]
 file = "kubejs/assets/productivebees/lang/en_us.json"
 hash = "fdec607a305f4bde8d9823aa3c7ececc15836c614bcab7dfb48dc15317665040"
 
@@ -683,6 +2323,10 @@ hash = "288878484b5df1dec9bf9c5cc5369c0a3ce9cc10695316b8e6ef1c1a57516eb6"
 [[files]]
 file = "kubejs/client_scripts/emi_info.js"
 hash = "8fe70ed1225f6f560fb7e401381b9c7f6361ce85097222b231ea9a22c7d23755"
+
+[[files]]
+file = "kubejs/client_scripts/intro_client.js"
+hash = "406235a41f5e5eab6fe5224529bcb9fb418350bcf7588a05db5b2b995f8ee14f"
 
 [[files]]
 file = "kubejs/client_scripts/spectrum_guidebook.js"
@@ -1874,7 +3518,7 @@ hash = "a2f445524e4eac9b9bbc961eae7dca483f02de9c4548d7f48088195f156f08a1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/biome/wooded_badlands.json"
-hash = "e4fd6c3dfa68fcd5f1ad193d284c22439a7669c503e03a83a1dca1688f8f7334"
+hash = "ae03b1695aaa8a7125f58b1a8e9b12ccaeb0efbc02cfa7164feddf5511703a08"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/configured_feature/flower_cherry.json"
@@ -4197,8 +5841,16 @@ file = "kubejs/server_scripts/exposure_redemptions.js"
 hash = "f5c9ba528f5eb02e95403405b96b6c54d351812b92a1c0a4ddd9f7127873502b"
 
 [[files]]
+file = "kubejs/server_scripts/forall_key_recipe.js"
+hash = "78e238e9ff5c3166caecb6532f65a6a44ec661b0dbf354f70a6898f6be4019f7"
+
+[[files]]
 file = "kubejs/server_scripts/hunter_commissions.js"
 hash = "59576e8636aa5d9907f4c66de1a981e7dec4953e44600543c5ee47495613c04f"
+
+[[files]]
+file = "kubejs/server_scripts/intro.js"
+hash = "a8b29193231f1f33e07a2581326849514293af03181b909c426eaa29d65f0b1a"
 
 [[files]]
 file = "kubejs/server_scripts/loot/archaeology_loot.js"
@@ -4227,6 +5879,14 @@ hash = "03e0cbf1ad43fa780c11e964cfecb468b37d8841927efd7e0d9a9ddd86156476"
 [[files]]
 file = "kubejs/server_scripts/loot/sealed_documents.js"
 hash = "0d7445f4c7150502d4673b96e744e06206516c4535aae89cba3a34545e3a19f7"
+
+[[files]]
+file = "kubejs/server_scripts/mail_passwords.js"
+hash = "1b681f2ee0e350b896746bfecb4f6fe61670bc1e38eea48229c9a964e81fd12f"
+
+[[files]]
+file = "kubejs/server_scripts/mail_timers.js"
+hash = "1a37f5e5fb89226a4eeddbbb06849f0f52525ba8fd75338c603a2d8665f0f633"
 
 [[files]]
 file = "kubejs/server_scripts/no_recipe_advancements.js"
@@ -4337,6 +5997,10 @@ file = "kubejs/server_scripts/starter_items.js"
 hash = "6e89a31fd8b4f73801d2e46956b3ceeabf2a741c71acc83a1910a0092038b451"
 
 [[files]]
+file = "kubejs/server_scripts/story_flow.js"
+hash = "3ac04432ac95d5be9c3feaa0acd0b8e1124b23c0402c68ada779f82749004d25"
+
+[[files]]
 file = "kubejs/server_scripts/tags/README.txt"
 hash = "143d737b038bf9dc0e7a31d0a3edf9aee0e111353d4d5b62c9c165525cbc3ab8"
 
@@ -4389,12 +6053,28 @@ file = "kubejs/server_scripts/tags/tooltip_assignments.js"
 hash = "2a61f98609eaa670d881da51130d20b54b2755ca6d2753564cb966f63ff1f954"
 
 [[files]]
+file = "kubejs/server_scripts/unread_dot.js"
+hash = "5930d6c8c2bbfa5e57bcb777eaf6cb22846ef3639196a90b817673efd188cceb"
+
+[[files]]
+file = "kubejs/startup_scripts/currency_item.js"
+hash = "43a27d3db0f53fd81ca53d84141e6370a9b4fafa137c2712380b0f43667bc390"
+
+[[files]]
 file = "kubejs/startup_scripts/dragon_egg.js"
 hash = "e83eec0cc026fcc83a28ddbfbd36fd8768e8e4119f2904b7612e0d6b8dfc98d3"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
 hash = "896c30158d15f43d3f4708ed63c2ca9634ab460b863eeed46b68f6651be4402e"
+
+[[files]]
+file = "kubejs/startup_scripts/forall_key.js"
+hash = "3bcfec08ccf6f37c79b519a358e7e2bf42647575a9b5cd24d40088a05027daa0"
+
+[[files]]
+file = "kubejs/startup_scripts/intro_items.js"
+hash = "26b20f3136634c1f3ca8a33f4de3baeef58e13af63c6f145e27dc7b84e6c54b9"
 
 [[files]]
 file = "kubejs/startup_scripts/items/aether_concentrates.js"
@@ -4861,6 +6541,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
+metafile = true
+
+[[files]]
+file = "mods/cmdcam.pw.toml"
+hash = "8b26cc025cddbad8ae3ae886f459b107317876e8d50b40d789f0f5e3402f09f7"
 metafile = true
 
 [[files]]

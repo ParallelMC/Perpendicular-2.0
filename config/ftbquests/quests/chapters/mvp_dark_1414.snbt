@@ -1,0 +1,77 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_dark_1414"
+	group: "4457B817DDF59489"
+	id: "2933E25AC059661B"
+	images: [
+		{
+			height: 50.0d
+			id: "0005496C9AAFDEA9"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "24A54A14A3432A6D"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "6878F7C085616E69"
+			image: "prep:textures/mvp/darknet.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.663391d
+			id: "6248E13C8073FDBF"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 1.640045d
+			x: -6.78783d
+			y: 6.518501d
+		}
+		{
+			click_action: "open_quest:3FC7213A3026B6E4"
+			height: 0.72973d
+			id: "3864C0C8418BB94D"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 6.074241d
+			x: -4.496974d
+			y: 4.727346d
+		}
+		{
+			height: 10.945946d
+			id: "01621A411CB7687A"
+			image: ""
+			order: 3
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: 1b
+			text_v_align: "start"
+			width: 18.222722d
+			x: 0.761583d
+			y: -0.617687d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+}

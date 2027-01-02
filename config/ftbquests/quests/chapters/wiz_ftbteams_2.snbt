@@ -1,0 +1,86 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "wiz_ftbteams_2"
+	group: "2CB7F7DF234609B5"
+	id: "564B80C56D754DD6"
+	images: [
+		{
+			height: 50.0d
+			id: "30C0A92F608DE26B"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "7FB95AAD1AF0C8E3"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "154E6CDCB887E5A3"
+			image: "prep:textures/mvp/wiz_ftbteams_2.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:6EB63BE341782378"
+			height: 0.530713d
+			id: "43B3DD3D5292CB68"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.546682d
+			x: 8.076705d
+			y: -4.740187d
+		}
+		{
+			click_action: "open_quest:23F73B6B585763EA"
+			height: 0.72973d
+			id: "6304B3B8B5866B54"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.551181d
+			x: 1.46446d
+			y: 5.694001d
+		}
+		{
+			click_action: "open_quest:2503F0B8215F7210"
+			height: 0.72973d
+			id: "21923D0B4446485E"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.551181d
+			x: 3.807381d
+			y: 5.694001d
+		}
+		{
+			click_action: "open_quest:6EB63BE341782378"
+			height: 0.72973d
+			id: "4BCEC6B3FF286116"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.551181d
+			x: 6.566822d
+			y: 5.694001d
+		}
+	]
+	order_index: 18
+	quest_links: [ ]
+	quests: [ ]
+}

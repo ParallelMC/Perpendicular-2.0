@@ -1,0 +1,488 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "mvp_triggers"
+	group: "4457B817DDF59489"
+	id: "4B644BD05A4B882D"
+	images: [
+		{
+			height: 50.0d
+			id: "7D2122C1ED8D1C9E"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.619048d
+			y: 1.666667d
+		}
+		{
+			height: 55.0d
+			id: "32AD320AEAF9EBF0"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.047619d
+			y: 1.738095d
+		}
+		{
+			height: 27.0d
+			id: "70EED0B13C558A13"
+			image: "prep:textures/home.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+	]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			id: "36BA81F276B71A34"
+			invisible: true
+			tasks: [{
+				disable_toast: true
+				id: "58E0B10AB12D9FA5"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3CBA9FCC4BC7D4F6"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"You’re welcome.\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "7D1719D17355ABF1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "4F3865437D344687"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "26994FFB03D3C39B"
+				type: "custom"
+			}]
+			x: -5.460175d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3F735068B587F5EC"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"About your things\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "50E23472EBF037A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "67A9C9FE2C2135DC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "1A8D1E88D782BF0F"
+				type: "custom"
+			}]
+			x: -3.898227d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "024A9A2FEA702972"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"Connection restored\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "7AA124465D1DA15E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "5F8199ECEF7F8FB8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "38150E132D25E626"
+				type: "custom"
+			}]
+			x: -2.336279d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "33DE65C3B3626F17"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"Are you getting these?\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "29D7A319C50533D7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "4AC6C67E99B1C651"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "1EEF980A11B5160B"
+				type: "custom"
+			}]
+			x: -0.774332d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6B8DF944DC73848B"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"You’re alive!\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "1B32DCE9E5373FEC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "6C8B189AF970A75D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "5B02938E1D6BBE3A"
+				type: "custom"
+			}]
+			x: 0.787616d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3B1748B70E88131A"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"You made it\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "705DE3D9A9606AB2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "6E4623BD96B0F931"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "70C5A1C07672C0D6"
+				type: "custom"
+			}]
+			x: 2.349563d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "23CE7B242CF97BC1"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"Try something for me\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "2EF9040EE8DB53E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "54B7888825B9D505"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "0010A8D2AB229730"
+				type: "custom"
+			}]
+			x: 3.911511d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "33A3B09CDBF7A905"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"It heard you\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "175E223F65BE72F7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "61908F80E0F10C04"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "106CFA61DCFF45B0"
+				type: "custom"
+			}]
+			x: 5.473459d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3F70175A024C1D16"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"The tunnel works!\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "72AECC1C5406D6B6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "52BB272AABAA1086"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "2D6C11723CBC7D9B"
+				type: "custom"
+			}]
+			x: 7.035406d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "118E9083640BDFE1"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"A welcome accident\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "6DD6488E18F1F2E8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "0126EB6F52919755"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				id: "247FE5EADB6C508B"
+				type: "custom"
+			}]
+			x: 8.597354d
+			y: -1.214739d
+		}
+		{
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "76C9AEEBDE0971E3"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/tellraw {p} [{\"text\":\"2709 You've got mail! \",\"color\":\"gold\",\"bold\":true},{\"text\":\"We felt that\",\"color\":\"yellow\",\"bold\":false}]"
+					id: "4BC7C19E7D228A44"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/execute at {p} run playsound prep:youve_got_mail master {p} ~ ~ ~ 1 1"
+					id: "237F6883EB54D3D2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				disable_toast: true
+				id: "305A6177975E979E"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 10.159302d
+			y: -1.214739d
+		}
+	]
+}

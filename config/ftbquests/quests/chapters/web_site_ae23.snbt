@@ -1,0 +1,173 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_ae23"
+	group: "6972C8DBAD1E4CB3"
+	id: "4DC46B1C54A6B578"
+	images: [
+		{
+			height: 50.0d
+			id: "5854220790E4385E"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "165E9BD58D2431DB"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "61729A51AAD56401"
+			image: "prep:textures/sites/site_ae2_3.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "0B850BAB998143DA"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "486BFEC72C180823"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:19C218833E599485"
+			height: 0.663391d
+			id: "5C325274BC91876E"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 2.056511d
+			id: "72C394AC5ABBA066"
+			image: "item:ae2:pattern_provider"
+			order: 1
+			rotation: 0.0d
+			width: 1.883015d
+			x: -5.668434d
+			y: -1.953946d
+		}
+		{
+			height: 2.056511d
+			id: "36E6147F4AF5DF5B"
+			image: "item:ae2:molecular_assembler"
+			order: 1
+			rotation: 0.0d
+			width: 1.883015d
+			x: -3.689967d
+			y: -1.953946d
+		}
+		{
+			height: 2.189189d
+			id: "696D77622EE746BE"
+			image: "item:extendedae:assembler_matrix_pattern"
+			order: 1
+			rotation: 0.0d
+			width: 2.004499d
+			x: -0.22765d
+			y: -1.897084d
+		}
+		{
+			height: 1.857494d
+			id: "763EEDE89B7CB6A5"
+			image: "item:extendedae:assembler_matrix_crafter"
+			order: 1
+			rotation: 0.0d
+			width: 1.700787d
+			x: 1.438427d
+			y: -1.726498d
+		}
+		{
+			height: 2.653563d
+			id: "61A72A61C09E2078"
+			image: "item:advanced_ae:quantum_core"
+			order: 1
+			rotation: 0.0d
+			width: 2.429696d
+			x: 5.889978d
+			y: -1.897084d
+		}
+		{
+			height: 0.597052d
+			id: "5F92AE19CF66B8C7"
+			image: "item:megacells:item_storage_cell_1m"
+			order: 1
+			rotation: 0.0d
+			width: 0.546682d
+			x: -6.839895d
+			y: 3.419519d
+		}
+		{
+			height: 0.597052d
+			id: "08E7A0F5BD11CE37"
+			image: "item:appflux:fe_1k_cell"
+			order: 1
+			rotation: 0.0d
+			width: 0.546682d
+			x: -6.839895d
+			y: 3.988139d
+		}
+		{
+			height: 0.597052d
+			id: "490DD1075BA2EB81"
+			image: "item:ae2:wireless_terminal"
+			order: 1
+			rotation: 0.0d
+			width: 0.546682d
+			x: -6.839895d
+			y: 4.55676d
+		}
+		{
+			height: 1.658477d
+			id: "3A804A76B990AA7C"
+			image: "prep:textures/sites/gif/skull-5.apng.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.012373d
+			x: 7.295731d
+			y: 4.073432d
+		}
+		{
+			click_action: "open_quest:5BD6950B7CF84C39"
+			height: 0.597052d
+			id: "73668FBE291F588A"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 5.709786d
+			x: -4.783331d
+			y: 5.210673d
+		}
+	]
+	order_index: 13
+	quest_links: [ ]
+	quests: [ ]
+}

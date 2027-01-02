@@ -1,0 +1,132 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_morphtool"
+	group: "6972C8DBAD1E4CB3"
+	id: "34B819345B9AFF63"
+	images: [
+		{
+			height: 50.0d
+			id: "432BAA3FB721C1F5"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "618D72354D48C04D"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "7DD6C9A2FF7B802B"
+			image: "prep:textures/sites/site_morphtool.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "466FF0B1E3CE7777"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "383F74D2BAA9FA55"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:673982EF254B764E"
+			height: 0.663391d
+			id: "24C16D20A63D1E1A"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 1.061425d
+			id: "4C1FDA6CE0C1AEBC"
+			image: "item:morphtool:tool"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -5.876694d
+			y: -1.726498d
+		}
+		{
+			height: 1.061425d
+			id: "7BF612FBE893D01A"
+			image: "item:minecraft:emerald"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: 1.985109d
+			y: -1.726498d
+		}
+		{
+			height: 1.061425d
+			id: "456B16DB59E26958"
+			image: "item:minecraft:chest"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -5.876694d
+			y: 0.263674d
+		}
+		{
+			height: 1.061425d
+			id: "12CBA8A3CA6E5E8D"
+			image: "item:dummmmmmy:target_dummy"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: 1.985109d
+			y: 0.263674d
+		}
+		{
+			height: 1.061425d
+			id: "509CBCEFEA5D0682"
+			image: "item:minecraft:crafting_table"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -5.876694d
+			y: 2.253846d
+		}
+		{
+			height: 1.061425d
+			id: "0C1455A60108EDF3"
+			image: "item:minecraft:phantom_membrane"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: 1.985109d
+			y: 4.244018d
+		}
+	]
+	order_index: 31
+	quest_links: [ ]
+	quests: [ ]
+}

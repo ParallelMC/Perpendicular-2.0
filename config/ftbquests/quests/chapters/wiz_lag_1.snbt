@@ -1,0 +1,75 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "wiz_lag_1"
+	group: "2CB7F7DF234609B5"
+	id: "598B07D75E4907F3"
+	images: [
+		{
+			height: 50.0d
+			id: "44E1F0799FB41AEB"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "382842DF45EC805F"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "4DC6B1E1DE5F535C"
+			image: "prep:textures/mvp/wiz_lag_1.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:4760BEF7542EE4FC"
+			height: 0.530713d
+			id: "24895A0B6A0F7BB9"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 0.546682d
+			x: 8.076705d
+			y: -4.740187d
+		}
+		{
+			click_action: "open_quest:445210F06A67FA9E"
+			height: 0.72973d
+			id: "583D935EC58BDF73"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.551181d
+			x: 3.807381d
+			y: 5.694001d
+		}
+		{
+			click_action: "open_quest:4760BEF7542EE4FC"
+			height: 0.72973d
+			id: "272900A8F86EF323"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.551181d
+			x: 6.566822d
+			y: 5.694001d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [ ]
+}

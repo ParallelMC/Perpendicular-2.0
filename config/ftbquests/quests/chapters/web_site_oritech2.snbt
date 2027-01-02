@@ -1,0 +1,165 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_oritech2"
+	group: "6972C8DBAD1E4CB3"
+	id: "45756608D3828AA7"
+	images: [
+		{
+			height: 50.0d
+			id: "315C825F327F5625"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "7B3DE6B716D49818"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "604453FF639FD873"
+			image: "prep:textures/sites/site_oritech_2.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "57360FC822EC9CF3"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "5E5BBD724FBF0666"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:020B14F06016050E"
+			height: 0.663391d
+			id: "18128F0436ECB9FC"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 0.928747d
+			id: "117A0B5649A6652B"
+			image: "item:oritech:motor"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -6.709733d
+			y: -1.584342d
+		}
+		{
+			height: 0.928747d
+			id: "62D295541B13FA0E"
+			image: "item:oritech:steel_ingot"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -6.709733d
+			y: -0.617687d
+		}
+		{
+			height: 0.928747d
+			id: "5292A7BC6D532358"
+			image: "item:oritech:enderic_lens"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -6.709733d
+			y: 0.348967d
+		}
+		{
+			height: 0.928747d
+			id: "0796579530F5806D"
+			image: "item:oritech:ion_thruster"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -6.709733d
+			y: 1.315622d
+		}
+		{
+			height: 0.928747d
+			id: "3E45536D7A5E03A5"
+			image: "item:oritech:processing_unit"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -6.709733d
+			y: 2.282277d
+		}
+		{
+			height: 3.648649d
+			id: "1F3DF1416BD1331E"
+			image: "item:oritech:augment_application_block"
+			order: 1
+			rotation: 0.0d
+			width: 3.340832d
+			x: 5.213134d
+			y: -0.191222d
+		}
+		{
+			click_action: "open_quest:020B14F06016050E"
+			height: 0.663391d
+			id: "7AD1314773382D8E"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.555681d
+			x: -5.434142d
+			y: -3.887256d
+		}
+		{
+			click_action: "open_quest:51E1AC0E506B206B"
+			height: 0.663391d
+			id: "451FACA9EDBA4D9D"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.555681d
+			x: 2.531791d
+			y: -3.887256d
+		}
+		{
+			click_action: "open_quest:0C978DCC4B218AC5"
+			height: 0.663391d
+			id: "2C81300DBC04A5A6"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.555681d
+			x: 6.514757d
+			y: -3.887256d
+		}
+	]
+	order_index: 16
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -1,0 +1,184 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_productivebees"
+	group: "6972C8DBAD1E4CB3"
+	id: "4E0A892B3069F1EE"
+	images: [
+		{
+			height: 50.0d
+			id: "6E5A9007262CE41A"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "125176E9142B3D5A"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "310A68C6EE0BFC33"
+			image: "prep:textures/sites/site_productivebees.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "4FEA6B92A7D9B8AE"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "615EAF3F063A4170"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:7F5591E0A2E85745"
+			height: 0.663391d
+			id: "09ACC0E9A3FC76B1"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 1.061425d
+			id: "59428170F63BCF81"
+			image: "item:minecraft:tnt"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -6.605603d
+			y: -2.892170d
+		}
+		{
+			height: 1.061425d
+			id: "0EEDA6F55C1BCA81"
+			image: "item:minecraft:iron_block"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -6.605603d
+			y: -1.356894d
+		}
+		{
+			height: 1.061425d
+			id: "4DBB2C9E19AAB09D"
+			image: "item:minecraft:rotten_flesh"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -6.605603d
+			y: 0.178381d
+		}
+		{
+			height: 1.061425d
+			id: "30F7DD7BCC8A4E76"
+			image: "item:minecraft:oak_log"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -6.605603d
+			y: 1.713657d
+		}
+		{
+			height: 1.061425d
+			id: "18B8AB10DF23DABC"
+			image: "item:minecraft:wheat"
+			order: 1
+			rotation: 0.0d
+			width: 0.971879d
+			x: -6.605603d
+			y: 3.248932d
+		}
+		{
+			height: 0.995086d
+			id: "69D80055169A1233"
+			image: "item:productivebees:bee_cage"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -2.856929d
+			y: 4.755777d
+		}
+		{
+			height: 0.995086d
+			id: "65768FC4B45EFF72"
+			image: "item:productivebees:advanced_oak_beehive"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -0.045423d
+			y: 4.755777d
+		}
+		{
+			height: 0.995086d
+			id: "09C48EEA19E83F72"
+			image: "item:productivebees:centrifuge"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 2.766083d
+			y: 4.755777d
+		}
+		{
+			height: 0.995086d
+			id: "089069C29E539C77"
+			image: "item:productivebees:breeding_chamber"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 5.577589d
+			y: 4.755777d
+		}
+		{
+			click_action: "open_quest:47A2D4E77213CCA3"
+			height: 0.729730d
+			id: "647416DB7B5E2A40"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.308211d
+			x: 5.265199d
+			y: -4.654894d
+		}
+		{
+			click_action: "open_quest:6A97E59AB074D9EA"
+			height: 0.729730d
+			id: "774F33F91FC4659D"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 2.308211d
+			x: 7.347796d
+			y: -4.654894d
+		}
+	]
+	order_index: 42
+	quest_links: [ ]
+	quests: [ ]
+}

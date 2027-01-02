@@ -8,6 +8,7 @@
 	images: [
 		{
 			height: 50.0d
+			id: "6E0794FF698D5C89"
 			image: "ae2:part/formation_plane_on"
 			order: -1
 			rotation: 0.0d
@@ -17,7 +18,8 @@
 		}
 		{
 			height: 27.0d
-			image: "prep:textures/basicsftb.png"
+			id: "6B0B853D43433236"
+			image: "prep:textures/basicsftb2.png"
 			rotation: 0.0d
 			width: 27.0d
 			x: 0.904761904761898d
@@ -25,6 +27,7 @@
 		}
 		{
 			height: 55.0d
+			id: "2F3B1E65530AC155"
 			image: "tfmg:block/aluminum_frame"
 			order: -1
 			rotation: 0.0d
@@ -33,9 +36,9 @@
 			y: 1.738095238095255d
 		}
 		{
-			click: "#5C18F67189D50848"
+			click_action: "open_quest:5C18F67189D50848"
 			height: 1.0d
-			hover: ["Start"]
+			id: "10494213BFBCBDED"
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
@@ -43,66 +46,39 @@
 			y: 6.462585034013621d
 		}
 		{
-			click: "#4760BEF7542EE4FC"
+			click_action: "open_quest:4760BEF7542EE4FC"
 			height: 0.5d
-			hover: ["Close"]
+			id: "12E1B5FE0DE309C8"
 			image: ""
 			rotation: 0.0d
 			width: 0.5d
 			x: 0.3690476190476062d
 			y: -3.422619047619037d
 		}
+		{
+			click_action: "open_quest:476AFB9EF901FBBB"
+			height: 2.255528d
+			id: "7A0D1BD2D572E137"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -4.783331d
+			y: 1.543071d
+		}
+		{
+			click_action: "open_quest:23F73B6B585763EA"
+			height: 2.255528d
+			id: "00B9849ACDC19270"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 1.883015d
+			x: -4.783331d
+			y: -1.499049d
+		}
 	]
 	order_index: 1
 	quest_links: [ ]
-	quests: [
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "415F1B075E480739"
-			tasks: [{
-				id: "08EEA5C54D5B53F6"
-				type: "checkmark"
-			}]
-			x: -4.761904761904773d
-			y: -1.6547619047618838d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "555A52DF68892864"
-			tasks: [{
-				id: "27775CEFC4184565"
-				type: "checkmark"
-			}]
-			x: -1.8571428571428754d
-			y: -1.7023809523809348d
-		}
-		{
-			entity_vis_size: 1.0f
-			icon: {
-				components: {
-					"ftbquests:icon": "ftbquests:textures/shapes/none/background.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "50F4AF8C57C6E523"
-			tasks: [{
-				id: "7DADC11BD3793C35"
-				type: "checkmark"
-			}]
-			x: -4.785714285714299d
-			y: 1.3928571428571601d
-		}
-	]
+	quests: [ ]
 }

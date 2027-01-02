@@ -1,0 +1,96 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_dex24"
+	group: "6972C8DBAD1E4CB3"
+	id: "59BC4FE98613BB91"
+	images: [
+		{
+			height: 50.0d
+			id: "7C2EF55FE3B963BB"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "7F2CA4C20FEFC206"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "591322BC9985F22F"
+			image: "prep:textures/sites/site_dex_24.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "5378679BED02CF9E"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "1D37357AAD97B818"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:3840E829F12C6FEF"
+			height: 0.663391d
+			id: "21891A5FE19E29D4"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			click_action: "open_quest:3840E829F12C6FEF"
+			height: 0.995086d
+			id: "5686501F784A9978"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 4.130484d
+			x: 6.670952d
+			y: 5.011656d
+		}
+		{
+			entity_vis_enabled: true
+			entity_vis_entity: "bosses_of_mass_destruction:void_blossom"
+			entity_vis_size: 1.0f
+			height: 4.710074d
+			id: "5EC3B20ACF954AEC"
+			image: ""
+			order: 1
+			rotation: 0.0d
+			width: 4.312711d
+			x: -4.809363d
+			y: -1.413756d
+		}
+	]
+	order_index: 92
+	quest_links: [ ]
+	quests: [ ]
+}

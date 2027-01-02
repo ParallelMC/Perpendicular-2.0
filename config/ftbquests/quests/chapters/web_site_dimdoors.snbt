@@ -1,0 +1,143 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "web_site_dimdoors"
+	group: "6972C8DBAD1E4CB3"
+	id: "407FB6909015F0DA"
+	images: [
+		{
+			height: 50.0d
+			id: "3F2B7611DE9CBFBF"
+			image: "ae2:part/formation_plane_on"
+			order: -1
+			rotation: 0.0d
+			width: 50.0d
+			x: 1.6190476190476204d
+			y: 1.6666666666666785d
+		}
+		{
+			height: 55.0d
+			id: "041FC71AB9DEED25"
+			image: "tfmg:block/aluminum_frame"
+			order: -1
+			rotation: 0.0d
+			width: 55.0d
+			x: 1.0476190476190368d
+			y: 1.738095238095255d
+		}
+		{
+			height: 27.0d
+			id: "62816F9FE8664685"
+			image: "prep:textures/sites/site_dimdoors.png"
+			rotation: 0.0d
+			width: 27.0d
+			x: 0.904762d
+			y: 1.827381d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 1.0d
+			id: "057CCFD0A1F982F5"
+			image: ""
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.727891156462604d
+			y: 6.462585034013621d
+		}
+		{
+			click_action: "open_quest:5C18F67189D50848"
+			height: 0.5d
+			id: "2619B51648B586EA"
+			image: ""
+			rotation: 0.0d
+			width: 0.5d
+			x: 8.904761904761898d
+			y: -6.523809523809504d
+		}
+		{
+			click_action: "open_quest:149E277A70B7222F"
+			height: 0.663391d
+			id: "360F8C6D8BBED96A"
+			image: ""
+			rotation: 0.0d
+			width: 0.728909d
+			x: 4.171836d
+			y: -5.792135d
+		}
+		{
+			height: 0.928747d
+			id: "23A47F015BD1DA29"
+			image: "item:minecraft:iron_door"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -1.242916d
+			y: -1.101015d
+		}
+		{
+			height: 0.928747d
+			id: "27E544B4029EDDFA"
+			image: "item:dimdoors:unstable_dimensional_door"
+			order: 1
+			rotation: 0.0d
+			width: 0.850394d
+			x: -1.242916d
+			y: -0.134360d
+		}
+		{
+			height: 0.995086d
+			id: "33108C69EAC9ACC8"
+			image: "item:dimdoors:rift_blade"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -6.787830d
+			y: 1.543071d
+		}
+		{
+			height: 0.995086d
+			id: "3CFAFF52EA319948"
+			image: "item:minecraft:tnt"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 1.073973d
+			y: 1.543071d
+		}
+		{
+			height: 0.995086d
+			id: "4BFCB9A71E2FD877"
+			image: "item:dimdoors:rift_remover"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: -6.787830d
+			y: 2.964622d
+		}
+		{
+			height: 0.995086d
+			id: "45487BE123A28EC6"
+			image: "item:dimdoors:quartz_door"
+			order: 1
+			rotation: 0.0d
+			width: 0.911136d
+			x: 1.073973d
+			y: 2.964622d
+		}
+		{
+			click_action: "open_quest:4671C87B6438F013"
+			height: 0.796069d
+			id: "72B3A7283038F0DE"
+			image: ""
+			order: 2
+			rotation: 0.0d
+			width: 6.074241d
+			x: 5.785848d
+			y: 4.983225d
+		}
+	]
+	order_index: 25
+	quest_links: [ ]
+	quests: [ ]
+}
