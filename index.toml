@@ -457,6 +457,10 @@ file = "config/thaumaturge-client.toml"
 hash = "8c32d82973099d832355b9c949e1357156ed191e455eb95194c79ee6c3805217"
 
 [[files]]
+file = "config/the_beyond-common.toml"
+hash = "5bbceb6e06ae32725ada72061a9dc6572e410db89d9673faa3a27c25f89e02fb"
+
+[[files]]
 file = "config/vista-client.toml"
 hash = "bf041a23e167e33d0b436dc1ae5f9a7acdcb4f9e1da9223f9f76c7759ef31ad8"
 
@@ -3258,7 +3262,7 @@ hash = "7e1baa72c83f252eb23da32e5a674c1555b878ddc7dd1f4316b060afd1349655"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/deletion.js"
-hash = "c571875a8ea09e5d0db027e7d42c3d39aa63cdb0080bb5c0165cdd985cefa884"
+hash = "153d19deb0f1513caa2d0534c9122719da003f3ca2a53b7a55a94e422a6e8dc3"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/disk_coloring.js"
