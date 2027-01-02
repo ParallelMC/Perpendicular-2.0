@@ -146,7 +146,7 @@ hash = "5f93aa9eb9a98807b0d7e772d260349ac95917fff67fb8c70ad280d7640214b2"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
-hash = "998863321d65f6ab53ec60a58b3e354f228fd789c29db43f00f4e0c6144ee71d"
+hash = "c98ef3b70c7f4ee394ccc7d030a062e8ae16082fdbac63e1bc1ef0e6fea9db9d"
 
 [[files]]
 file = "config/elytra-trims.json"
@@ -6050,7 +6050,7 @@ hash = "314ba32c128268e05722d5e0dd7d5a6b71b1fe55fb6eeb23730126222e891565"
 
 [[files]]
 file = "kubejs/server_scripts/tags/tooltip_assignments.js"
-hash = "2a61f98609eaa670d881da51130d20b54b2755ca6d2753564cb966f63ff1f954"
+hash = "1e739aac16ce0e2ee8fbe31b7c738d390090dd0375ae3747b9e6a54fb6b2aa48"
 
 [[files]]
 file = "kubejs/server_scripts/unread_dot.js"
@@ -6066,7 +6066,7 @@ hash = "e83eec0cc026fcc83a28ddbfbd36fd8768e8e4119f2904b7612e0d6b8dfc98d3"
 
 [[files]]
 file = "kubejs/startup_scripts/eccentric_tome.js"
-hash = "896c30158d15f43d3f4708ed63c2ca9634ab460b863eeed46b68f6651be4402e"
+hash = "610165021d299a120e4d12a73c0d0bf60f0b727ce8ee02171b907559442fdc92"
 
 [[files]]
 file = "kubejs/startup_scripts/forall_key.js"

@@ -27,6 +27,7 @@ ServerEvents.tags('item', event => {
         'essentials:guide_book',
         'ftbquests:book',
         'guided:guide_book',
+        'icys-better-horses:stable_handbook',
         'modonomicon:modonomicon',
         'moresnifferflowers:beroot_cook_book',
         'neovitae:guide_book',

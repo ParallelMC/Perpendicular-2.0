@@ -45,12 +45,9 @@ global.ECCENTRIC_TOME_DATA = {
                 "count": 1,
                 "id": "ftbquests:book"
             }],
-            "modonomicon": [{
-                components: {
-                    "modonomicon:book_id": "icys-better-horses:stable_handbook"
-                },
-                count: 1,
-                id:"modonomicon:modonomicon"
+            "icys-better-horses": [{
+                "count": 1,
+                "id": "icys-better-horses:stable_handbook"
             }],
             "moresnifferflowers": [{
                 "count": 1,
