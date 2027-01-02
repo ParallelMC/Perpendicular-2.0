@@ -502,7 +502,7 @@
 
 [tweaks]
 	"Armed Armor Stands" = true
-	"Automatic Recipe Unlock" = true
+	"Automatic Recipe Unlock" = false
 	"Better Elytra Rocket" = true
 	"Campfires Boost Elytra" = true
 	"Compasses Work Everywhere" = true
@@ -557,7 +557,7 @@
 		# - nerb
 		#This is done to prevent content overlap.
 		#You can turn this on to force the feature to be loaded even if the above mods are also loaded.
-		"Ignore Anti Overlap" = true
+		"Ignore Anti Overlap" = false
 
 	[tweaks.campfires_boost_elytra]
 		"Boost Strength" = 0.5

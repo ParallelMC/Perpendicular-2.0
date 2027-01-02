@@ -378,6 +378,8 @@ hash = "24b5820843186acba632612e597a8a6be4fc14e5fa2303a9ad81af5a40df1118"
 
 [[files]]
 file = "config/quark-common.toml"
+hash = "c241ca97d75b6c2b4dfff4790d4e416df6854992d80e12989459a1bff9d5c37d"
+
 [[files]]
 file = "config/reliable_replacer/betterarcheology_loot_vases.json"
 hash = "7c47969b85eabdef1277041c881e0cb91ea80e8312b5fa972dcf982aa12c396e"
@@ -1645,6 +1647,10 @@ hash = "7671c7bfd94199255631eb645b548717d868580a27776c0f7606394b768e7cb5"
 [[files]]
 file = "kubejs/data/netherman/worldgen/structure_set/pipes.json"
 hash = "08236caf40e4d253c0413285882f1168074e49c9dfa0919c376531c450b7f5a4"
+
+[[files]]
+file = "kubejs/data/no_recipe_advancements.zip"
+hash = "fc5ab94829d9b773c7c1d8a6476657ef9addab76cc4772071b7939056b82f1a3"
 
 [[files]]
 file = "kubejs/data/nomansland/kubejs/recipe_schema/cauldron_interaction.json"
@@ -3229,6 +3235,9 @@ hash = "d9d2815ed203f416c67b7a23d7b82fb8f56eab017bbcfdec5e1b87f621ff6260"
 [[files]]
 file = "kubejs/server_scripts/loot/reward_loot.js"
 hash = "03e0cbf1ad43fa780c11e964cfecb468b37d8841927efd7e0d9a9ddd86156476"
+[[files]]
+file = "kubejs/server_scripts/no_recipe_advancements.js"
+hash = "a3ff27530b29babd734b418614b13763001d716f6eca05c5fcabf064dbca2114"
 
 [[files]]
 file = "kubejs/server_scripts/ore_processing/duplicates.js"
