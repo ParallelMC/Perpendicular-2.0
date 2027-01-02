@@ -605,6 +605,11 @@ file = "kubejs/assets/ae2/lang/en_us.json"
 hash = "69d5af9b9dcfece16360f55a6e1093e49ff4d63614444025e21c6340dff79641"
 
 [[files]]
+file = "kubejs/assets/betterarcheology/lang/en_us.json"
+hash = "8a562b82d091eb3245bd5148a9a0e339f0ad8afa865623b8c782bdc22d0281cf"
+
+
+[[files]]
 file = "kubejs/assets/enderio/lang/en_us.json"
 hash = "8f8fa6efab99dc14ce192d24e8b11d672aef8268149d5e7e8775ebbe180b2041"
 
