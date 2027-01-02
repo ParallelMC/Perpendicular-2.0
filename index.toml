@@ -1097,6 +1097,10 @@ file = "config/supplementaries-common.toml"
 hash = "e14a3dfbedc5314325940f1b0cb395290c42b725ca7b4282e7eb7390d8978b37"
 
 [[files]]
+file = "config/swiftboot.properties"
+hash = "041f0bf461f0d7877c6c5fafccb2c92c65761690fc1c4825406d3947a2c72ba6"
+
+[[files]]
 file = "config/tfmg-common.toml"
 hash = "1192ce2522a75b80f87afbef3f467b49fcdd22001db34d0896d94a4174486078"
 
@@ -8146,6 +8150,11 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "27de993750a4553ecc08b62f88f79ac476f11d934167ce74ca1201a0c87bbf23"
+metafile = true
+
+[[files]]
+file = "mods/swiftboot.pw.toml"
+hash = "7eb2059666f6f38f60e3701a1c31b62d61c9aa56e9de00fce1dfd6b707b495c1"
 metafile = true
 
 [[files]]

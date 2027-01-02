@@ -1,0 +1,13 @@
+name = "Swiftboot"
+filename = "swiftboot-0.5.43-neoforge.1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7af7e4b0f31b6bbcc3023bdcaf30741b5777fa91"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10816626
+project-id = 1907140
