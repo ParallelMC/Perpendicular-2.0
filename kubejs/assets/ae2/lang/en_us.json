@@ -1,0 +1,5 @@
+{
+  "ae2.rei_jei_integration.charger_required_power": "%d turns or %d FE",
+  "ae2.rei_jei_integration.entropy_manipulator_cool": "Cool (%d FE)",
+  "ae2.rei_jei_integration.entropy_manipulator_heat": "Heat (%d FE)"
+}

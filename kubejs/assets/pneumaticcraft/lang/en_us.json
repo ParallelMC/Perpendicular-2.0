@@ -1,0 +1,13 @@
+{
+  "gui.tooltip.block.pneumaticcraft.flux_compressor": "Converts Forge Energy into compressed air. It has a base efficiency of 40%%, i.e. it takes 100 FE to generate 40 mL of compressed air. Speed Upgrades will reduce this efficiency slightly.\nThis Compressor generates heat, which must be dissipated to avoid efficiency loss.",
+  "gui.tooltip.block.pneumaticcraft.pneumatic_dynamo": "Converts compressed air into Forge Energy. It has a base efficiency of 40%%, i.e. 100mL of air be used to generate 40 FE. Speed Upgrades will reduce this efficiency slightly.\nThis Dynamo generates heat, which must be dissipated to avoid efficiency loss.",
+  "pneumaticcraft.advancement.flux_compressor": "FE",
+  "pneumaticcraft.gui.tab.info.aerialInterface.interfacingRF.info": "The Aerial Interface accepts Forge Energy. The energy stored in its internal buffer (100,000 FE) is used to charge any chargeable item in the player's inventory at up to 1,000 FE/tick.\nNote: Energy is always interfaced regardless of whether or not a Dispenser Upgrade is inserted.",
+  "pneumaticcraft.gui.tab.info.item.drone.inventoryUpgrade": "§0By default the Drone can carry one stack of items. For every Inventory Upgrade inserted, the Drone gains an additional slot in its internal storage.\n\nIt will also increase the internal liquid tank by 16000mB per upgrade, and 100,000 FE storage per upgrade (if installed). It also increases the rate at which the Drone can transfer FE (transfer = max storage / 100).",
+  "pneumaticcraft.gui.tab.upgrades.pneumatic_dynamo.speed": "Increases the FE production and output rate, but reduces conversion efficiency.",
+  "pneumaticcraft.gui.tab.upgrades.programmable_controller.inventory": "By default the Programmable Controller can carry one stack of items. For every Inventory Upgrade inserted, the Drone can transfer one additional stack.\n\nIt will also increase the internal liquid tank by 16000mB per upgrade, and 100,000 FE storage per upgrade (if installed). It also increases the rate at which the Drone can transfer FE (transfer = max storage / 100).",
+  "programmingPuzzle.pneumaticcraft.condition_rf.name": "Condition: FE",
+  "programmingPuzzle.pneumaticcraft.drone_condition_rf.name": "Drone Condition: FE",
+  "programmingPuzzle.pneumaticcraft.rf_export.name": "Export FE",
+  "programmingPuzzle.pneumaticcraft.rf_import.name": "Import FE"
+}
